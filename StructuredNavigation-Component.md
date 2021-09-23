@@ -1,10 +1,12 @@
 When there is structure present in the IIIF manifest, the relevant data is fed to the `StructuredNavigation` component via the central state management system. Therefore this component must always be wrapped by `IIIFPlayer`.
 
-### How to use the component?
+### How to use the StructuredNavigation component?
 
 Using with the IIIFPlayer:
 ```
 import { StructuredNavigation } from 'iiif-react-media-player';
+import 'video.js/dist/video-js.css';
+import '@samvera/iiif-react-media-player/dist/iiif-react-media-player.css';
 
 <IIIFPlayer manifestUrl=manifestUrl manifest=manifest>
     <MediaPlayer />
