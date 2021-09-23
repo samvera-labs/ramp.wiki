@@ -10,7 +10,7 @@ Here `manifest` props takes precedence of the `manifestUrl` if both are provided
 
 ### How to use the IIIFPlayer component?
 ```
-import { IIIFPlayer } from 'iiif-react-media-player';
+import { IIIFPlayer, MediaPlayer } from 'iiif-react-media-player';
 import 'video.js/dist/video-js.css';
 import '@samvera/iiif-react-media-player/dist/iiif-react-media-player.css';
 
