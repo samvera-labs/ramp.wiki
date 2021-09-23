@@ -1,6 +1,6 @@
 IIIFPlayer is the main component of this component library, while the other 2 components are supporting components. The other components needs to be wrapped by the parent IIIFPlayer component, with the exception of Transcript component (more details in the Transcript component document).
 
-## Props explained:
+### Props explained:
 
 There are 2 props that goes into the `IIIFPlayer` component;
 1. manifestUrl: URL of a manifest in the wild to be fetched
@@ -8,9 +8,15 @@ There are 2 props that goes into the `IIIFPlayer` component;
 
 Here `manifest` props takes precedence of the `manifestUrl` if both are provided. At least one of the props should be provided when rendering the component.
 
-### How to import the component?
+### How to use the IIIFPlayer component?
 ```
 import { IIIFPlayer } from 'iiif-react-media-player';
+import 'video.js/dist/video-js.css';
+import '@samvera/iiif-react-media-player/dist/iiif-react-media-player.css';
+
+<IIIFPlayer manifestUrl="http://example.com/manifest.json" manifest={manifest}>
+  <MediaPlayer />
+</IIIFPlayer>
 ```
 
 ### Cross-site Requests for Manifests
