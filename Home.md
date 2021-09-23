@@ -1,0 +1,16 @@
+## Welcome to the iiif-react-media-player wiki!
+
+### What is IIIF React Media Player?
+
+It is a component library written in ReactJS, which consumes a [IIIF 3.0 Presentation](https://iiif.io/api/presentation/3.0/) manifest to render Audio/Video content.
+It is written using ReactJS, a free and open-source front-end JavaScript library for building user interfaces or UI components. One of the reasons to use ReactJS in developing this is because of its simplicity and flexibility along with its better performance, and user experience with the use of Virtual DOM.
+This is shipped as a NPM package, so that it can easily be used by developers out there.
+
+### Components
+
+Currently the component library has 3 component, that it exports;
+1. IIIFPlayer: the media player created using a VideoJS player
+2. StructuredNavigation: renders the structure from a IIIF manifest
+3. Transcript: renders transcript data related to the A/V content
+
+
