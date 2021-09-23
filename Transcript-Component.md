@@ -12,7 +12,7 @@ so it starts from 0.
         * Plain text file
         * WebVTT file
 
-### How to use Transcript component?
+### How to use the Transcript component?
 
 This component can be used,
 
