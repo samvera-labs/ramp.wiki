@@ -4,8 +4,11 @@ When there is structure present in the IIIF manifest, the relevant data is fed t
 
 Using with the IIIFPlayer:
 ```
-import { StructuredNavigation } from 'iiif-react-media-player';
-import 'video.js/dist/video-js.css';
+import {
+  IIIFPlayer,
+  MediaPlayer,
+  StructuredNavigation
+} from '@samvera/iiif-react-media-player';import 'video.js/dist/video-js.css';
 import '@samvera/iiif-react-media-player/dist/iiif-react-media-player.css';
 
 <IIIFPlayer manifestUrl=manifestUrl manifest=manifest>
