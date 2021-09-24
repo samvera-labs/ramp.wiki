@@ -4,8 +4,7 @@ Renders transcript data related to the A/V content. This component is implemente
 Since this component is disconnected from the central state management system, it requires a couple of props. They are;
 * `playerID`: `id` of the player used with the Transcript component. When using with `IIIFPlayer`, `playerID='iiif-media-player'`. For a different player pass the ID of that particular element.
 * `transcripts`: a list of transcript data objects for each canvas. This accommodates IIIF manifests with multiple canvases. And each transcript object has the following properties.
-    * `canvasId`: a number identifying the canvas. In IIIF manifests canvasIds starts from 1, but this property here is more like an index, 
-so it starts from 0.
+    * `canvasId`: a number identifying the canvas. This property works as an index for the canvases in the IIIF manifest and starts from 0.
     * `items`: a list of transcript data items for the relevant Canvas. Each item has a `title` (the name of the transcript file appears on the dropdown menu), and a `url` (url of the file). The `url` prop accepts the following file types:
         * IIIF Manifest: with transcript data as a list of annotations or an external resource linked through `rendering` property either at Canvas level or at Manifest level
         * Microsoft Word Document
