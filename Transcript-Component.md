@@ -1,6 +1,6 @@
 Renders transcript data related to the A/V content. This component is implemented in a different way than the other 2 components, so that it can be used independent of the `IIIFPlayer` component. In other words, this is not connected to the central state management system.
 
-### Props Explained:
+### Props Explained
 Since this component is disconnected from the central state management system, it requires a couple of props. They are;
 * `playerID`: `id` of the player used with the Transcript component. When using with `IIIFPlayer`, `playerID='iiif-media-player'`. For a different player pass the ID of that particular element.
 * `transcripts`: a list of transcript data objects for each canvas. This accommodates IIIF manifests with multiple canvases. And each transcript object has the following properties.
