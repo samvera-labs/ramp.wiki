@@ -2,11 +2,11 @@ IIIFPlayer is the main component of this component library, while the other 2 co
 
 ### Props explained
 
-There are 2 props that goes into the `IIIFPlayer` component;
+There are 2 props that go into the `IIIFPlayer` component;
 1. `manifestUrl`: URL of a manifest in the wild to be fetched
 2. `manifest` : local manifest data in a JSON format
 
-Here `manifest` props takes precedence of the `manifestUrl` if both are provided. At least one of the props should be provided when rendering the component.
+Here `manifest` prop takes precedence over the `manifestUrl` if both are provided. At least one of the props should be provided when rendering the component.
 
 ### How to use the IIIFPlayer component?
 ```
