@@ -9,7 +9,7 @@ This is shipped as a NPM package, so that it can easily be used by developers ou
 ### Components
 
 Currently the component library has 3 component, that it exports;
-1. [IIIFPlayer](https://github.com/samvera-labs/iiif-react-media-player/wiki/IIIFPlayer-Component): the media player created using a VideoJS HTML5 player framework
+1. [IIIFPlayer](https://github.com/samvera-labs/iiif-react-media-player/wiki/IIIFPlayer-Component): the media player created using the VideoJS HTML5 player framework
 2. [StructuredNavigation](https://github.com/samvera-labs/iiif-react-media-player/wiki/StructuredNavigation-Component): renders the content structure from a IIIF Presentation 3.0 manifest
 3. [Transcript](https://github.com/samvera-labs/iiif-react-media-player/wiki/StructuredNavigation-Component): renders transcript data related to the A/V content
 
