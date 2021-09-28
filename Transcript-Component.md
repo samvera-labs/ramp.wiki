@@ -6,7 +6,7 @@ Since this component is disconnected from the central state management system, i
 * `transcripts`: a list of transcript data objects for each canvas. This accommodates IIIF manifests with multiple canvases. And each transcript object has the following properties.
     * `canvasId`: a number identifying the canvas. This property works as an index for the canvases in the IIIF manifest and starts from 0.
     * `items`: a list of transcript data items for the relevant Canvas. Each item has a `title` (the name of the transcript file appears on the dropdown menu), and a `url` (url of the file). The `url` prop accepts the following file types:
-        * IIIF Manifest: with transcript data as a list of annotations or an external resource linked through `rendering` property either at Canvas level or at Manifest level
+        * IIIF Manifest: with transcript data as a list of annotations or an external resource linked through `rendering` property either at Canvas level or at Manifest level. Note: We know this is not the IIIF expected behavior and are fixing it. The fix will be in place before we release the new version.
         * Microsoft Word Document
         * Plain text file
         * WebVTT file
