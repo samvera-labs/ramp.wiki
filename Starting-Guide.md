@@ -8,15 +8,17 @@ In order to use this in an application you should have the following;
 ## Install from NPM
 
 Depending on your environment use either of the following commands to fetch the package from NPM:
-
+```
 yarn add @samvera/iiif-react-media-player
+OR
 npm install @samvera/iiif-react-media-player
+```
 
 ## Install dependencies
-
-* yarn add video.js/npm install video.js
-* yarn add videojs-hotkeys/npm install videojs-hotkeys
-
+```
+yarn add video.js
+yarn add videojs-hotkeys
+```
 ## Sample usage
 ###  When using the entire set of components
 
