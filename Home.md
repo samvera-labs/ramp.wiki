@@ -18,4 +18,5 @@ Currently the component library has 3 component, that it exports;
     * [StructuredNavigation](https://github.com/samvera-labs/iiif-react-media-player/wiki/StructuredNavigation-Component)
     * [Transcript](https://github.com/samvera-labs/iiif-react-media-player/wiki/Transcript-Component)
 3. [Known Issues](https://github.com/samvera-labs/iiif-react-media-player/wiki/Known-Issues)
+4. [Implementation Details](https://github.com/samvera-labs/iiif-react-media-player/wiki/Implementation-Details)
 
