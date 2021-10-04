@@ -11,5 +11,9 @@ This component library is written using [ReactJS](https://reactjs.org/), a free 
 The `IIIFPalayer` component uses [VideoJS](https://videojs.com/) underneath the ReactJS component. VideoJS is an open source HTML5 player framework, made available via NPM. It exports an HTML5 player with basic player functionality. There is a lot of plugins out there, that can be integrated via NPM to add additional functionality to the basic player. And VideoJS is designed in a way, that it makes it easier build custom components and integrate them into the player.
 
 ### State Management
-State management provides a single source of truth and helps the components to communicate.
-Most of the ReactJS applications use [React Redux](https://react-redux.js.org/) in their applications for state management. 
+State management provides a single source of truth and helps the components to communicat, with each other. The most common way to implement this is by using [React Redux](https://react-redux.js.org/).
+
+Since one of the goals of this component library was to make it as light-weight as possible, and one step towards achieving that was to use third party libraries as less as possible. And recently [React Contexts](https://reactjs.org/docs/context.html) were introduced, which also provides mechanism to share state between components even when they are not directly connected. The important thing is this is built into ReactJS, hence do not require a third-party library.
+
+And with its ability to trigger a re-render on updates, it was very feasible to replace Redux’s functionality with contexts. Once these consuming components are wrapped under a context provider/providers, the consumers can access and update the data (i.e. state) in the context, which acts as the single source of truth. And the subscribing consumers will re-render when state changes in the context.
+One other advantage is that, this reduces complex code considerably making it easier to understand the code and maintain.
