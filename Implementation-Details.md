@@ -15,5 +15,7 @@ State management provides a single source of truth and helps the components to c
 
 Since one of the goals of this component library was to make it as light-weight as possible, and one step towards achieving that was to use third party libraries as less as possible. And recently [React Contexts](https://reactjs.org/docs/context.html) were introduced, which also provides mechanism to share state between components even when they are not directly connected. The important thing is this is built into ReactJS, hence do not require a third-party library.
 
+![State management with ReactJS contexts](https://raw.githubusercontent.com/wiki/samvera-labs/iiif-react-media-player/iiif-context-new.png)
+
 And with its ability to trigger a re-render on updates, it was very feasible to replace Redux’s functionality with contexts. Once these consuming components are wrapped under a context provider/providers, the consumers can access and update the data (i.e. state) in the context, which acts as the single source of truth. And the subscribing consumers will re-render when state changes in the context.
 One other advantage is that, this reduces complex code considerably making it easier to understand the code and maintain.
