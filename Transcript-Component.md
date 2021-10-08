@@ -2,14 +2,22 @@ Renders transcript data related to the A/V content. This component is implemente
 
 ### Props Explained
 Since this component is disconnected from the central state management system, it requires a couple of props. They are;
-* `playerID`: `id` of the player used with the Transcript component. When using with `IIIFPlayer`, `playerID='iiif-media-player'`. For a different player pass the ID of that particular element.
-* `transcripts`: a list of transcript data objects for each canvas. This accommodates IIIF manifests with multiple canvases. And each transcript object has the following properties.
-    * `canvasId`: a number identifying the canvas. This property works as an index for the canvases in the IIIF manifest and starts from 0.
-    * `items`: a list of transcript data items for the relevant Canvas. Each item has a `title` (the name of the transcript file appears on the dropdown menu), and a `url` (url of the file). The `url` prop accepts the following file types:
-        * IIIF Manifest: with transcript data as a list of annotations either at Canvas level or at Manifest level. These annotations can either point to an external resource or list multiple annotations for each transcript fragment. **Note**: We know this is not the IIIF expected behavior and are fixing it. The fix will be in place before we release the new version.
-        * Microsoft Word Document
-        * Plain text file
-        * WebVTT file
+
+* _playerID_: `id` of the player used with the Transcript component. When using with `IIIFPlayer`, `playerID='iiif-media-player'`. For a different player pass the ID of that particular element.
+
+* _transcripts_: a list of transcript data objects for each canvas. This accommodates IIIF manifests with multiple canvases. And each transcript object has the following properties.
+    * _canvasId_: a number identifying the canvas. This property works as an index for the canvases in the IIIF manifest and starts from 0.
+    * _items_: a list of transcript data items for the relevant Canvases. Each item has a,
+        * _title_: the name of the transcript file appears on the dropdown menu
+        * _url_: url of the file. The `url` prop accepts the following file types:
+             1.  IIIF Manifest: with transcript data presented as an annotation with `supplementing` motivation. This can be in the following formats:
+                  * list of annotations for each transcript fragment
+                  * annotation pointing to an external transcript, which can be one of the following file types or a `.json` file with list of annotations
+             2. Microsoft Word Document
+             3. Plain text file
+             4. [WebVTT](https://w3c.github.io/webvtt/) file
+
+**Note**: Both Microsoft word documents and plain text files are rendered using Google Doc Viewer in an iframe, which fails randomly. This is identified as a [known issue](https://github.com/samvera-labs/iiif-react-media-player/wiki/Known-Issues#in-transcript-component).
 
 ### How to use the Transcript component?
 
