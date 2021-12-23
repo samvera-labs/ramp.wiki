@@ -23,7 +23,7 @@ Since this component is disconnected from the central state management system, i
 
 This component can be used,
 
-1. With the IIIFPlayer;
+1. With the IIIFPlayer (from this component library);
 ```
 import React from 'react';
 import { IIIFPlayer, MediaPlayer, Transcript } from "@samvera/iiif-react-media-player";
