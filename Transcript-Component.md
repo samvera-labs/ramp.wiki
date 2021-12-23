@@ -85,5 +85,5 @@ export default App;
 
 #### **NOTE**:
 When using with an external player, the player element should have,
-* an `id` attribute
-* a `dataset` attribute, called `data-canvasindex` which identifies the current Canvas rendered on the player. This value needs to change when the player switches between the canvases. This is how the Transcript component keeps track of the current canvas, and renders the relevant set of transcript data.
+* an `id` attribute, which is passed into `playerID` prop in the component
+* a `dataset` attribute, called `data-canvasindex` which identifies the current Canvas rendered on the player. There should be a mechanism to update this value when the player switches between the canvases. This is how the Transcript component keeps track of the current canvas, and renders the relevant set of transcript data.
