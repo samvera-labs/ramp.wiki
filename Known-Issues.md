@@ -10,3 +10,5 @@ VIDEOJS: ERROR: TypeError: Cannot read property 'currentTime' of null at Html5.<
 * Google Doc Viewer randomly failing: Word documents and Plain text files are accepted as transcript files in the Transcript component. To render these file types within the component, the component uses an iframe embedding a Google Doc Viewer. Occasionally this fails; when this happens, a full reload of the page is required to restore the service. 
   
   *Solution in v1.2.1*: we have removed the Google Doc Viewer. Instead the transcript component is using [mammoth](https://www.npmjs.com/package/mammoth), an external HTML parser to convert the MS Word documents to HTML to view on page.
+
+* WebVTT transcript files: WebVTT files can have multiple time formats in the timestamp. Right now the parser can only handle the `hh:mm:ss.tt` format. Therefore all the other time formats, the parser fails to read the transcripts, and shows the warning `Invalid transcript(s)` in the Transcript component.
