@@ -8,8 +8,9 @@ import {
   IIIFPlayer,
   MediaPlayer,
   StructuredNavigation
-} from '@samvera/iiif-react-media-player';import 'video.js/dist/video-js.css';
-import '@samvera/iiif-react-media-player/dist/iiif-react-media-player.css';
+} from '@samvera/ramp';
+import 'video.js/dist/video-js.css';
+import '@samvera/ramp/dist/ramp.css';
 
 <IIIFPlayer manifestUrl=manifestUrl manifest=manifest>
     <MediaPlayer />
