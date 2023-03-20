@@ -10,9 +10,9 @@ Here `manifest` prop takes precedence over the `manifestUrl` if both are provide
 
 ### How to use the IIIFPlayer component?
 ```
-import { IIIFPlayer, MediaPlayer } from 'iiif-react-media-player';
+import { IIIFPlayer, MediaPlayer } from '@samvera/ramp';
 import 'video.js/dist/video-js.css';
-import '@samvera/iiif-react-media-player/dist/iiif-react-media-player.css';
+import '@samvera/ramp/dist/ramp.css';
 
 <IIIFPlayer manifestUrl="http://example.com/manifest.json" manifest={manifest}>
   <MediaPlayer />
