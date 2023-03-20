@@ -26,9 +26,9 @@ This component can be used,
 1. With the IIIFPlayer (from this component library);
 ```
 import React from 'react';
-import { IIIFPlayer, MediaPlayer, Transcript } from "@samvera/iiif-react-media-player";
+import { IIIFPlayer, MediaPlayer, Transcript } from "@samvera/ramp";
 import 'video.js/dist/video-js.css';
-import "@samvera/iiif-react-media-player/dist/iiif-react-media-player.css";
+import "@samvera/ramp/dist/ramp.css";
 
 const App = () => {
   // Get your manifest from somewhere
@@ -62,8 +62,8 @@ export default App;
 
 ```
 import React from 'react';
-import { Transcript } from "@samvera/iiif-react-media-player";
-import "@samvera/iiif-react-media-player/dist/iiif-react-media-player.css";
+import { Transcript } from "@samvera/ramp";
+import "@samvera/ramp/dist/ramp.css";
 
 const App = () => {
   return (
