@@ -6,17 +6,19 @@ This is shipped as a NPM package, so that it can easily be used by other project
 
 ### Components
 
-Currently the component library has 3 component, that it exports;
+Currently the component library has 4 component, that it exports;
 1. IIIFPlayer: the media player created using the VideoJS HTML5 player framework
-2. StructuredNavigation: renders the content structure from a IIIF Presentation 3.0 manifest
-3. Transcript: renders transcript data related to the A/V content
+2. MetadataDisplay: lists metadata in the IIIF Manifest
+3. StructuredNavigation: renders the content structure from a IIIF Presentation 3.0 Manifest
+4. Transcript: renders transcript data related to the A/V content
 
 ### Content
-1. [Starting Guide](https://github.com/samvera-labs/iiif-react-media-player/wiki/Starting-Guide)
+1. [Starting Guide](https://github.com/samvera-labs/ramp/wiki/Starting-Guide)
 2. Components
-    * [IIIFPlayer](https://github.com/samvera-labs/iiif-react-media-player/wiki/IIIFPlayer-Component)
-    * [StructuredNavigation](https://github.com/samvera-labs/iiif-react-media-player/wiki/StructuredNavigation-Component)
-    * [Transcript](https://github.com/samvera-labs/iiif-react-media-player/wiki/Transcript-Component)
-3. [Known Issues](https://github.com/samvera-labs/iiif-react-media-player/wiki/Known-Issues)
-4. [Implementation Details](https://github.com/samvera-labs/iiif-react-media-player/wiki/Implementation-Details)
+    * [IIIFPlayer](https://github.com/samvera-labs/ramp/wiki/IIIFPlayer-Component)
+    * [MetadataDisplay](https://github.com/samvera-labs/ramp/wiki/MetadataDisplay-Component)
+    * [StructuredNavigation](https://github.com/samvera-labs/ramp/wiki/StructuredNavigation-Component)
+    * [Transcript](https://github.com/samvera-labs/ramp/wiki/Transcript-Component)
+3. [Known Issues](https://github.com/samvera-labs/ramp/wiki/Known-Issues)
+4. [Implementation Details](https://github.com/samvera-labs/ramp/wiki/Implementation-Details)
 
