@@ -1,7 +1,12 @@
 When there is a list of metadata available in a given IIIF Manifest, Ramp parses the metadata feed the values from the Manifest to the `MetadataDisplay` component via the central state management system using Contexts. Therefore this component must _always_ be wrapped by `IIIFPlayer` component.
+If the metadata fields include any HTML tags, this component renders them accordingly allowing only accepted HTML tags and attributes as specified in the IIIF Presentation 3.0 spec to avoid HTML or script injection attacks.
+
+From IIIF Presentation 3.0 spec;
+- Allow HTML tags, `a`, `b`, `br`, `i`, `img`, `p`, `small`, `span`, `sub`, and `sup`
+- Disallow attributes other than `href` on the `a` tag, `src` and `alt` on the `img` tag
 
 ### Props Explained
-There are 2 props the component accepts to adjust the display according to the user prefrence;
+There are 2 props the component accepts to adjust the display according to the user preference;
 
 * _displayTitle_: accepts a Boolean value, which has a default value of `true` and is _not required_. This allows to hide the title in the `MetadataDisplay` component if it's included in the metadata of the IIIF manifest. In some use-cases where the title is already visible in some other part of the page, this can  be used to avoid displaying the title in multiple places.
 
