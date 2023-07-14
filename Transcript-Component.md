@@ -23,11 +23,12 @@ This component accepts and display the following file types as transcripts:
 ### Using with machine generated transcripts
 
 Transcript component can identify machine generated transcripts and display a message when it is indicated in the data passed into the component.
-![Screenshot from 2023-07-14 15-02-16](https://github.com/samvera-labs/ramp/assets/1331659/276d0d9f-6c06-417c-ae91-7ee09d605c75)
+* With a IIIF Manifest: the component looks for `(machine generated)` suffix to the label of the `supplementing` Annotation to identify the transcript as machine generated.
+* With individual transcript files: when the transcripts are listed in the props adding `(machine generated)` to the end of the `title` will indicate the transcript component the file is machine generated. 
 
-In IIIF Manifests: the component looks for `(machine generated)` suffix to the label of the `supplementing` Annotation to identify the transcript as machine generated.
+In both cases, the component strips the `(machine generated)` text from the label/title before displaying it on the page as below.
 
-In other transcript files: when the transcripts are listed in the props adding `(machine generated)` to the end of the `title` will indicate the transcript component the file is machine generated. Example;
+Example code for the latter use-case;
 > ```
 > <Transcript
 >   playerID="iiif-media-player"
@@ -36,7 +37,7 @@ In other transcript files: when the transcripts are listed in the props adding `
 >       canvasId: 0,
 >       items: [
 >         {
->           title: 'WebVTT Transcript (machine generated)',
+>           title: 'Text Transcript (machine generated)',
 >           url: 'http://example.com/sample.vtt',
 >         }
 >      ]
@@ -44,6 +45,8 @@ In other transcript files: when the transcripts are listed in the props adding `
 >   ]}
 > />
 > ```
+![Screenshot from 2023-07-14 15-07-12](https://github.com/samvera-labs/ramp/assets/1331659/6854bcfa-05a1-4e38-863f-2ef980199ef4)
+
 
 ### How to use the Transcript component?
 
