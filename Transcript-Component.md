@@ -3,21 +3,47 @@ Renders transcript data related to the A/V content. This component is implemente
 ### Props Explained
 Since this component is disconnected from the central state management system, it requires a couple of props. They are;
 
-* _playerID_: `id` of the player used with the Transcript component. When using with `IIIFPlayer`, `playerID='iiif-media-player'`. For a different player pass the ID of that particular element.
+* _playerID (String)_: `id` of the player used with the Transcript component. When using with `IIIFPlayer`, `playerID='iiif-media-player'`. For a different player pass the ID of that particular element.
 
-* _transcripts_: a list of transcript data objects for each canvas. This accommodates IIIF manifests with multiple canvases. And each transcript object has the following properties.
-    * _canvasId_: a number identifying the canvas. This property works as an index for the canvases in the IIIF manifest and starts from 0.
-    * _items_: a list of transcript data items for the relevant Canvases. Each item has a,
-        * _title_: the name of the transcript file appears on the dropdown menu
-        * _url_: url of the file. The `url` prop accepts the following file types:
-             1.  IIIF Manifest: with transcript data presented as an annotation with `supplementing` motivation. This can be in the following formats:
-                  * list of annotations for each transcript fragment
-                  * annotation pointing to an external transcript, which can be one of the following file types or a `.json` file with list of annotations
-             2. Microsoft Word Document
-             3. Plain text file
-             4. [WebVTT](https://w3c.github.io/webvtt/) file
+* _transcripts (Array)_: a list of JSON objects consisting the following properties for each canvas. This accommodates IIIF manifests with multiple canvases.
+    * _canvasId (Number)_: index of the Canvas in the Manifest. This  starts from 0.
+    * _items (Array)_: a list of transcript files for the relevant Canvases. Each item has a,
+        * _title (String)_: the name of the transcript file to appear on the select menu. This is used as the filename when downloading the file
+        * _url (URL)_: url of the transcript file.
 
-**Note**: Both Microsoft word documents and plain text files are rendered using Google Doc Viewer in an iframe, which fails randomly. This is identified as a [known issue](https://github.com/samvera-labs/iiif-react-media-player/wiki/Known-Issues#in-transcript-component).
+
+This component accepts and display the following file types as transcripts:
+1. IIIF Manifest: with transcript data presented as an annotation with `supplementing` motivation. This can be in the following formats:
+   * list of annotations for each transcript fragment
+   * annotation pointing to an external transcript, which can be one of the following file types or a `.json` file with list of annotations
+2. Microsoft Word Document
+3. Plain text file
+4. [WebVTT](https://w3c.github.io/webvtt/) file
+
+### Using with machine generated transcripts
+
+Transcript component can identify machine generated transcripts and display a message when it is indicated in the data passed into the component.
+![Screenshot from 2023-07-14 15-02-16](https://github.com/samvera-labs/ramp/assets/1331659/276d0d9f-6c06-417c-ae91-7ee09d605c75)
+
+In IIIF Manifests: the component looks for `(machine generated)` suffix to the label of the `supplementing` Annotation to identify the transcript as machine generated.
+
+In other transcript files: when the transcripts are listed in the props adding `(machine generated)` to the end of the `title` will indicate the transcript component the file is machine generated. Example;
+> ```
+> <Transcript
+>   playerID="iiif-media-player"
+>   transcripts={[
+>     {
+>       canvasId: 0,
+>       items: [
+>         {
+>           title: 'WebVTT Transcript (machine generated)',
+>           url: 'http://example.com/sample.vtt',
+>         }
+>      ]
+>     }
+>   ]}
+> />
+> ```
 
 ### How to use the Transcript component?
 
