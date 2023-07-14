@@ -9,9 +9,9 @@ From [IIIF Presentation 3.0 spec](https://iiif.io/api/presentation/3.0/#45-html-
 ### Props Explained
 There are 2 props the component accepts to adjust the display according to the user preference;
 
-* _displayTitle_: accepts a Boolean value, which has a default value of `true` and is _not required_. This allows to hide the title in the `MetadataDisplay` component if it's included in the metadata of the IIIF manifest. In some use-cases where the title is already visible in some other part of the page, this can  be used to avoid displaying the title in multiple places.
+* _displayTitle (Boolean)_: this has a default value of `true` and is _not required_. This allows to hide the title in the `MetadataDisplay` component if it's included in the metadata of the IIIF manifest. In some use-cases where the title is already visible in some other part of the page, this can  be used to avoid displaying the title in multiple places.
 
-* _showHeading_: accepts a Boolean value, which has a default value of `true` and is _not required_. This enables to hide the `Details` heading on top of the component allowing to customize the user interface.
+* _showHeading (Boolean)_: this has a default value of `true` and is _not required_. This enables to hide the `Details` heading on top of the component allowing to customize the user interface.
 
 ### How to use the MetadataDisplay component?
 
