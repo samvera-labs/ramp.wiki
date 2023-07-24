@@ -11,7 +11,7 @@ The component library has 5 component, that it exports;
 2. MetadataDisplay: lists metadata in the IIIF Manifest
 3. StructuredNavigation: renders the content structure from a IIIF Presentation 3.0 Manifest
 4. Transcript: renders transcript data related to the A/V content
-5. SupplementalFiles: renders supplemental files with alternate representations of the resource
+5. SupplementalFiles: renders supplemental files with alternate representations of the resource (available in future release)
 
 ### Content
 1. [Starting Guide](https://github.com/samvera-labs/ramp/wiki/Starting-Guide)
