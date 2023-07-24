@@ -1,4 +1,5 @@
-When there is a list of metadata available in a given IIIF Manifest, Ramp parses the metadata feed the values from the Manifest to the `MetadataDisplay` component via the central state management system using Contexts. Therefore this component must _always_ be wrapped by `IIIFPlayer` component.
+This component displays any metadata associated with the resource presented in a given IIIF Manifest via the `metadata` property. This component reads Manifest information from the central state provided by the Contexts, therefore it needs be _always_ wrapped by `IIIFPlayer` component, which implements the state providers.
+
 If the metadata fields include any HTML tags, this component renders them accordingly displaying only the accepted HTML tags and attributes as specified in the IIIF Presentation 3.0 spec to avoid HTML or script injection attacks.
 
 From [IIIF Presentation 3.0 spec](https://iiif.io/api/presentation/3.0/#45-html-markup-in-property-values);
