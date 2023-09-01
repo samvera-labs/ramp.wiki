@@ -12,6 +12,7 @@ The component library has 5 component, that it exports;
 3. StructuredNavigation: renders the content structure from a IIIF Presentation 3.0 Manifest
 4. Transcript: renders transcript data related to the A/V content
 5. SupplementalFiles: renders supplemental files with alternate representations of the resource (available in future release)
+6. MarkersDisplay: renders `highlighting` annotations in a Canvas
 
 ### Content
 1. [Starting Guide](https://github.com/samvera-labs/ramp/wiki/Starting-Guide)
@@ -21,6 +22,7 @@ The component library has 5 component, that it exports;
     * [StructuredNavigation](https://github.com/samvera-labs/ramp/wiki/StructuredNavigation-Component)
     * [Transcript](https://github.com/samvera-labs/ramp/wiki/Transcript-Component)
     * [SupplementalFiles](https://github.com/samvera-labs/ramp/wiki/SupplementalFiles-Component)
+    * [MarkersDisplay](https://github.com/samvera-labs/ramp/wiki/MarkersDisplay-Component)
 3. [Known Issues](https://github.com/samvera-labs/ramp/wiki/Known-Issues)
 4. [Implementation Details](https://github.com/samvera-labs/ramp/wiki/Implementation-Details)
 
