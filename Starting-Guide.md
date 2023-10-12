@@ -24,11 +24,11 @@ yarn add videojs-hotkeys
 
 ```
 import React from 'react';
-import { IIIFPlayer, MediaPlayer, StructuredNavigation, Transcript } from "@samvera/iiif-react-media-player";
+import { IIIFPlayer, MediaPlayer, StructuredNavigation, Transcript } from "@samvera/ramp";
 import 'video.js/dist/video-js.css';
 
 // Import starter styles (in the future this will be optional)
-import "@samvera/iiif-react-media-player/dist/iiif-react-media-player.css";
+import "@samvera/ramp/dist/ramp.css";
 
 const App = () => {
   // Get your manifest from somewhere
