@@ -18,6 +18,17 @@ There are 2 props the component accepts to adjust the display according to the u
 
 * _displayAllMetadata (Boolean)_: this has a default value of `false` and is _not required_. Setting this to `true` indicates Ramp to read and display metadata relevant for both current Canvas and Manifest.
 
+Customizing display of Metadata in the component:
+| Prop values  | Display in UI |
+| ------------- | ------------- |
+| default prop values  | only Manifest metadata  |
+| `displayOnlyCanvasMetadata=true` with other default props  | only Canvas metadata  |
+| `displayOnlyCanvasMetadata=true && displayTitle=false` with other default props  | only Canvas metadata  |
+| `displayOnlyCanvasMetadata=true` with other default props  |  only Canvas metadata w/o title  |
+| `displayOnlyCanvasMetadata=true && displayAllMetadata=true` with other default props | both Canvas and Manifest metadata  |
+| `displayAllMetadata=true` with other default props  | both Canvas and Manifest metadata  |
+| `displayAllMetadata=true && displayTitle=false` with other default props  | both Canvas and Manifest metadata w/o displaying title in Manifest metadata  |
+
 ### How to use the MetadataDisplay component?
 
 Using with the IIIFPlayer:
