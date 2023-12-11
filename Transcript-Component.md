@@ -16,7 +16,7 @@ This component accepts and display the following file types as transcripts:
 1. IIIF Manifest: with transcript data presented as an annotation with `supplementing` motivation. This can be in the following formats:
    * list of annotations for each transcript fragment
    * annotation pointing to an external transcript, which can be one of the following file types or a `.json` file with list of annotations
-2. Microsoft Word Document
+2. Microsoft Word Document (.docx)
 3. Plain text file
 4. [WebVTT](https://w3c.github.io/webvtt/) file
 
