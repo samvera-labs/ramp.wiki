@@ -27,7 +27,7 @@ Customizing display of Metadata in the component:
 | `displayOnlyCanvasMetadata=true` with other default props  |  only Canvas metadata w/o title  |
 | `displayOnlyCanvasMetadata=true && displayAllMetadata=true` with other default props | both Canvas and Manifest metadata  |
 | `displayAllMetadata=true` with other default props  | both Canvas and Manifest metadata  |
-| `displayAllMetadata=true && displayTitle=false` with other default props  | both Canvas and Manifest metadata w/o displaying title in Manifest metadata  |
+| `displayAllMetadata=true && displayTitle=false` with other default props  | both Canvas and Manifest metadata w/o displaying title in both Manifest and Canvas metadata  |
 
 ### How to use the MetadataDisplay component?
 
