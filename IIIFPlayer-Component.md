@@ -5,8 +5,15 @@ IIIFPlayer is the main component of this component library, while the other 2 co
 There are 2 props that go into the `IIIFPlayer` component;
 * _manifestUrl (URL)_: URL of a manifest in the wild to be fetched
 * _manifest (JSON)_ : local manifest data in a JSON format
+ `manifest` : accepts a JSON object representing data in a IIIF Manifest
 
-Here `manifest` prop takes precedence over the `manifestUrl` if both are provided. At least one of the props should be provided when rendering the component.
+** __Either `manifestUrl` or `manifest` is REQUIRED. If both props are given then `manifest` takes *precedence* over `manifestUrl`. At least one of the props should be provided when initializing the component__
+
+- `customErrorMessage`: accepts a messagge to display to the user in the unlikely event of the component crashing, this has a default error message and it is _not required_. The message can include HTML markup.
+- `startCanvasId`: accepts a valid Canvas ID that exists within the given Manifest, this can specify the Canvas to show in Ramp on initialization. This can be mapped to the [`start` property](https://iiif.io/api/presentation/3.0/#start) in a IIIF Manifest.
+- `startCanvasTime`: accepts a valid number for a time in seconds to start playback  in the  Canvas shown in Ramp on initialization.
+
+** __If the given Manifest has a `start` property defined in it, then it takes *precedence* over `startCanvasId` and `startCanvasTime` props__
 
 ### How to use the IIIFPlayer component?
 ```
