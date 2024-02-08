@@ -13,6 +13,7 @@ The component library has 5 component, that it exports;
 4. Transcript: renders transcript data related to the A/V content
 5. SupplementalFiles: renders supplemental files with alternate representations of the resource (available in future release)
 6. MarkersDisplay: renders `highlighting` annotations in a Canvas
+7. AutoAdvanceToggle: renders `behavior` property of a given Manifest
 
 ### Content
 1. [Starting Guide](https://github.com/samvera-labs/ramp/wiki/Starting-Guide)
@@ -23,6 +24,7 @@ The component library has 5 component, that it exports;
     * [Transcript](https://github.com/samvera-labs/ramp/wiki/Transcript-Component)
     * [SupplementalFiles](https://github.com/samvera-labs/ramp/wiki/SupplementalFiles-Component)
     * [MarkersDisplay](https://github.com/samvera-labs/ramp/wiki/MarkersDisplay-Component)
+    * [AutoAdvanceToggle](https://github.com/samvera-labs/ramp/wiki/AutoAdvanceToggle-Component)
 3. [Known Issues](https://github.com/samvera-labs/ramp/wiki/Known-Issues)
 4. [Implementation Details](https://github.com/samvera-labs/ramp/wiki/Implementation-Details)
 
