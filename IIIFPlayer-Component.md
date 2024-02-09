@@ -25,3 +25,5 @@ import '@samvera/ramp/dist/ramp.css';
   <MediaPlayer />
 </IIIFPlayer>
 ```
+
+The IIIFPlayer component uses Video.js a HTML5 player framework underneath it and it has a couple of custom Video.js component implementations to add some extra functionality to the player. Please read more on these custom components [here](https://github.com/samvera-labs/ramp/wiki/Video.js-Player-Interface-Customizations).
