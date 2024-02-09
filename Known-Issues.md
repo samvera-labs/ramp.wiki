@@ -12,7 +12,6 @@ The above error has been fixed in `@samvera/ramp@3.0.0` with the work completed 
 
 The above issue has been fixed in `@samvera/ramp@2.0.0` with the work completed in [Update WebVTT parser](https://github.com/samvera-labs/ramp/issues/114)
 
-### Resolved
 > * Go ogle Doc Viewer randomly failing: Word documents and Plain text files are accepted as transcript files in the Transcript component. To render these file types within the component, the component uses an iframe embedding a Google Doc Viewer. Occasionally this fails; when this happens, a full reload of the page is required to restore the service. 
   
 The above error has been resolved in `@samvera/iiif-react-media-player@1.2.1` also carried over to the renamed NPM package `@samvera/ramp@2.0.0` by replacing the Google Doc Viewer in the transcript component with [mammoth](https://www.npmjs.com/package/mammoth), an external HTML parser to convert the MS Word documents to HTML to view on page.
