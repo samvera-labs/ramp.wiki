@@ -25,15 +25,3 @@ import '@samvera/ramp/dist/ramp.css';
   <MediaPlayer />
 </IIIFPlayer>
 ```
-
-### Cross-site Requests for Manifests
-
-_This info pulled from the [Diva.js](https://github.com/ddmal/diva.js) package_
-
-You may receive an error that looks something like this:
-```
-XMLHttpRequest cannot load http://example.com/demo/imagefiles.json. No 'Access-Control-Allow-Origin' header is present on the requested resource. Origin 'http://localhost:8000' is therefore not allowed access.
-```
-This is a security precaution that all browsers use to prevent cross-site request forgeries. If you receive this message it is because your `manifestUrl` prop and the server used to serve the OpenSeadragon React Viewer are not at the same server address.
-
-To fix this you must ensure that the OpenSeadragon React Viewer host's React application, and the location pointed to by the `manifestUrl` prop are being served by the same server, or you must create an exception using the Access-Control-Allow-Origin header on your server to explicitly white-list the `manifestUrl` location.
