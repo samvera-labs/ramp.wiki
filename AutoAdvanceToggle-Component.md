@@ -4,7 +4,7 @@ When behavior is not specified in the Manifest, this is set to not auto-advance 
 
 ### Props Explained
 
-_label (String)_: this has a default value of `'Autoplay` and is _not required_. This allows to customize the text of the label appears next to the auto advance toggle.
+* _label (String)_: this has a default value of `'Autoplay` and is _not required_. This allows to customize the text of the label appears next to the auto advance toggle.
 
 * _showLabel (Boolean)_: this has a default value of `true` and is _not required_. This allows to show/hide the label associated with the auto advance toggle.
 
