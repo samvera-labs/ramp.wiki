@@ -1,0 +1,28 @@
+# Upgrading from v2.0.0 to v3.0.0
+
+This upgrade carries a lot of new components and changes to the player. This upgrade is backward compatible with `v2.0.0` while there are some new props added to the existing components to make them more customizable.
+
+## New components
+- AutoAdvanceToggle component: [related documentation](https://github.com/samvera-labs/ramp/wiki/AutoAdvanceToggle-Component)
+- MetadataDisplay component: [related documentation](https://github.com/samvera-labs/ramp/wiki/MetadataDisplay-Component)
+- MarkersDisplay component: [related documentation](https://github.com/samvera-labs/ramp/wiki/MarkersDisplay-Component)
+- SupplementalFiles component: [related documentation](https://github.com/samvera-labs/ramp/wiki/SupplementalFiles-Component)
+
+## Changes to the existing components
+- ### IIIFPlayer component: 
+  #### Props:
+  - 3 new props added to it; they are `customErrorMessage`, `startCanvasId`, and `startCanvasTime`. These are explained in detail in the documentation [here](https://github.com/samvera-labs/ramp/wiki/IIIFPlayer-Component).
+
+- ### MediaPlayer component:
+  #### Props:
+  - One new prop for disabling `Picture-In-Picture` in the player called `enablePIP`, this prop has a default value of `false`.
+
+  ** **CHANGED DEFAULT BEHAVIOR:** **__This prop changes the default behavior of `v2.0.0`, which had `Picture-In-Picture` enabled by DEFAULT.__**
+
+- ### Transcript component: 
+  #### Props:
+  - One new prop for providing a `manifestUrl`, which is the same Manifest url given to IIIFPlayer component. The component will parse the `supplementing` annotation for each Canvas in the Manifest and generate a transcripts list. More information is available in the [documentation](https://github.com/samvera-labs/ramp/wiki/Transcript-Component).
+  #### Functionality changes:
+  * Transcripts component used to always auto-scroll with playback when there are transcripts with time information. In `v3.0.0` the auto-scrolling can be turned on/off using the check box in the component. This only works with transcripts with time information (e.g. WebVTT)
+  * Indicates `machine generated` transcripts in the component. More information can be found in the [documentation](https://github.com/samvera-labs/ramp/wiki/Transcript-Component#using-with-machine-generated-transcripts).
+![Screenshot 2024-02-14 at 4 41 27 PM](https://github.com/samvera-labs/ramp/assets/1331659/41e857cc-5b87-4cac-a352-f6c570af140f).
