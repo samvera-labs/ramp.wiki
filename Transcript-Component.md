@@ -1,4 +1,4 @@
-Renders transcript data related to the A/V content. This component is implemented in a different way than the other 2 components, so that it can be used independent of the `IIIFPlayer` component. In other words, this is not connected to the central state management system.
+Renders transcript data related to the A/V content. This component is implemented in a different way than the other components, so that it can be used independent of the `IIIFPlayer` component. In other words, this is not connected to the central state management system.
 
 ### Props Explained
 Since this component is disconnected from the central state management system, it requires a couple of props. They are;
@@ -10,7 +10,9 @@ Since this component is disconnected from the central state management system, i
     * _items (Array)_: a list of transcript files for the relevant Canvases. Each item has a,
         * _title (String)_: the name of the transcript file to appear on the select menu. This is used as the filename when downloading the file
         * _url (URL)_: url of the transcript file.
+* _manifestUrl (URL)_: URL of the IIIF Manifest used with the player pointed by the `playerID` prop. `Supplementing` annotations within the Manifest for each Canvas are parsed into a list of transcripts by the component. 
 
+** __Either `manifestUrl` or `transcripts` is REQUIRED in the props. If both props are given then `transcripts` prop takes *precedence* over `manifestUrl`__.
 
 This component accepts and display the following file types as transcripts:
 1. IIIF Manifest: with transcript data presented as an annotation with `supplementing` motivation. This can be in the following formats:
@@ -24,11 +26,30 @@ This component accepts and display the following file types as transcripts:
 
 Transcript component can identify machine generated transcripts and display a message when it is indicated in the data passed into the component.
 * With a IIIF Manifest: the component looks for `(machine generated)` suffix to the label of the `supplementing` Annotation to identify the transcript as machine generated.
+> ```
+> "annotations": [
+>   {
+>     "id": "https://.../lunchroom_manners/canvas/1/page/2",
+>     "type": "AnnotationPage",
+>     "items": [
+>       {
+>         "id": "https://.../lunchroom_manners/canvas/1/annotation/webvtt",
+>         "type": "Annotation",
+>         "motivation": "supplementing",
+>         "body": {
+>           "id": "https://.../lunchroom_manners/lunchroom_manners.vtt",
+>           "type": "Text",
+>           "format": "text/vtt",
+>           "label": { "en": [ "WebVTT Transcript (machine-generated)" ] }
+>         },
+>         "target": "https://.../lunchroom_manners/canvas/1"
+>       }
+>     ]
+>   }
+> ]
+> ```
+
 * With individual transcript files: when the transcripts are listed in the props adding `(machine generated)` to the end of the `title` will indicate the transcript component the file is machine generated. 
-
-In both cases, the component strips the `(machine generated)` text from the label/title before displaying it on the page as below.
-
-Example code for the latter use-case;
 > ```
 > <Transcript
 >   playerID="iiif-media-player"
@@ -37,7 +58,7 @@ Example code for the latter use-case;
 >       canvasId: 0,
 >       items: [
 >         {
->           title: 'Text Transcript (machine generated)',
+>           title: 'External Text Transcript (machine generated)',
 >           url: 'http://example.com/sample.vtt',
 >         }
 >      ]
@@ -45,7 +66,10 @@ Example code for the latter use-case;
 >   ]}
 > />
 > ```
-![Screenshot from 2023-07-14 15-07-12](https://github.com/samvera-labs/ramp/assets/1331659/6854bcfa-05a1-4e38-863f-2ef980199ef4)
+
+In both cases, the component strips the `(machine generated)` text from the label/title before displaying it on the page as below.
+
+![Screenshot 2024-02-14 at 4 28 47 PM](https://github.com/samvera-labs/ramp/assets/1331659/f343d833-a247-4c1c-8858-f1f159ece58a)
 
 
 ### How to use the Transcript component?
