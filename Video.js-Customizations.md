@@ -11,7 +11,7 @@ When the player is on the first Canvas in the Manifest, the previous button will
 
 ### File Downloads Menu
 
-This custom component shows up in the player's control bar when there are files listed under `rendering` property in the IIIF Manifest providing alternate representation of the main resource(s) presented in the Manifest.
+This custom component shows up in the player's control bar as a menu button when there are files listed under `rendering` property providing alternate representation of the main resource(s) presented in the Manifest. When hovering over the icon the menu is displayed, and clicking on the title of the file downloads it to user's device.
 
 ![file-download](https://github.com/samvera-labs/ramp/assets/1331659/7c173d2f-bc6b-4ed7-bd52-f1c3a578d7ac)
 
