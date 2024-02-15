@@ -9,7 +9,7 @@
  6. [StructuredNavigation](https://github.com/samvera-labs/ramp/wiki/StructuredNavigation-Component)
  7. [SupplementalFiles](https://github.com/samvera-labs/ramp/wiki/SupplementalFiles-Component)
  8. [Transcript](https://github.com/samvera-labs/ramp/wiki/Transcript-Component)
-### [Known Issues](https://github.com/samvera-labs/ramp/wiki/Known-Issues)
 ### [Implementation Details](https://github.com/samvera-labs/ramp/wiki/Implementation-Details)
 * [Video.js Customizations](https://github.com/samvera-labs/ramp/wiki/Video.js-Customizations)
 ### [Upgrade Notes](https://github.com/samvera-labs/ramp/wiki/Upgrade-Notes)
+### [Known Issues](https://github.com/samvera-labs/ramp/wiki/Known-Issues)
