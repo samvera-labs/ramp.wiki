@@ -1,1 +1,1 @@
-[Go back to Home](https://github.com/samvera-labs/ramp/wiki)
+[Go to Home page](https://github.com/samvera-labs/ramp/wiki)
