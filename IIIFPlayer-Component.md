@@ -2,7 +2,7 @@ IIIFPlayer is the main component of this component library, while the others are
 
 ### Props explained
 
-The following props are accepted by the `IIIFPlayer` component, while some are _required_ and others not;
+The following props are accepted by the `IIIFPlayer` component, while some are _required_ others are not;
 * _manifestUrl (URL)_: URL of a manifest in the wild to be fetched
 * _manifest (JSON)_ : local manifest data in a JSON format
  `manifest` : accepts a JSON object representing data in a IIIF Manifest
