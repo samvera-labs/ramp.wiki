@@ -9,7 +9,7 @@ The following props are accepted by the `IIIFPlayer` component, while some are _
 
 ** __Either `manifestUrl` or `manifest` is REQUIRED. If both props are given then `manifest` takes *precedence* over `manifestUrl`. At least one of the props should be provided when initializing the component__
 
-- `customErrorMessage`: accepts a messagge to display to the user in the unlikely event of the component crashing, this has a default error message and it is _not required_. The message can include HTML markup.
+- `customErrorMessage`: accepts a message to display to the user in the unlikely event of the component crashing, this has a default error message and it is _not required_. The message can include HTML markup.
 - `startCanvasId`: accepts a valid Canvas ID that exists within the given Manifest, this can specify the Canvas to show in Ramp on initialization. This can be mapped to the [`start` property](https://iiif.io/api/presentation/3.0/#start) in a IIIF Manifest.
 - `startCanvasTime`: accepts a valid number for a time in seconds to start playback  in the  Canvas shown in Ramp on initialization.
 
