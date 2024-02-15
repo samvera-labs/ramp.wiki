@@ -26,3 +26,14 @@ This upgrade carries a lot of new components and changes to the player. This upg
   * Transcripts component used to always auto-scroll with playback when there are transcripts with time information. In `v3.0.0` the auto-scrolling can be turned on/off using the check box in the component. This only works with transcripts with time information (e.g. WebVTT)
   * Indicates `machine generated` transcripts in the component. More information can be found in the [documentation](https://github.com/samvera-labs/ramp/wiki/Transcript-Component#using-with-machine-generated-transcripts).
 ![Screenshot 2024-02-14 at 4 41 27 PM](https://github.com/samvera-labs/ramp/assets/1331659/41e857cc-5b87-4cac-a352-f6c570af140f)
+
+- ### StructuredNavigation component:
+  #### UI changes:
+  * StructuredNavigation component's look has been updated in v3.0.0 to indicate each root-level Range explicitly and to display time information. Example from the IIIF Cookbook's [Table of Content for A/V Content recipe](https://iiif.io/api/cookbook/recipe/0026-toc-opera/);
+
+| In v2.0.0:  | In v3.0.0: |
+| ------------- | ------------- |
+| <img width="483" alt="Screenshot 2024-02-15 at 1 48 41 PM" src="https://github.com/samvera-labs/ramp/assets/1331659/4f159131-499f-4cee-9ed9-fe44cfdbf237">  | <img width="572" alt="Screenshot 2024-02-15 at 1 45 40 PM" src="https://github.com/samvera-labs/ramp/assets/1331659/cff98281-63de-48e5-8c27-d4040ba6eb91">  |
+
+
+
