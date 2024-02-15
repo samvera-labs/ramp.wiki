@@ -25,4 +25,4 @@ This code generates the MediaPlayer component with the file download icon in the
 When `enablePIP={true}` is added to the MediaPlayer component player is created with the Picture-In-Picture menu icon in the control bar;
 ![Screenshot 2024-02-15 at 11 30 07 AM](https://github.com/samvera-labs/ramp/assets/1331659/9ae59926-2b27-4a25-be1f-66186b76504b)
 
-The Video.js instance underneath the MediaPlayer component has a couple of custom Video.js components implemented in the Ramp code to add extra functionality to the player. Please read more on these custom components [here](https://github.com/samvera-labs/ramp/wiki/Video.js-Player-Interface-Customizations).
+The Video.js instance underneath the MediaPlayer component has a couple of custom Video.js components implemented in the Ramp code to add extra functionality to the player. Please read more on these custom components [here](https://github.com/samvera-labs/ramp/wiki/Video.js-Customizations).
