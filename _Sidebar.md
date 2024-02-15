@@ -1,2 +1,10 @@
 ### Components
-* [IIIFPlayer](https://github.com/samvera-labs/ramp/wiki/IIIFPlayer-Component)
+    * [IIIFPlayer](https://github.com/samvera-labs/ramp/wiki/IIIFPlayer-Component)
+    * [MetadataDisplay](https://github.com/samvera-labs/ramp/wiki/MetadataDisplay-Component)
+    * [StructuredNavigation](https://github.com/samvera-labs/ramp/wiki/StructuredNavigation-Component)
+    * [Transcript](https://github.com/samvera-labs/ramp/wiki/Transcript-Component)
+    * [SupplementalFiles](https://github.com/samvera-labs/ramp/wiki/SupplementalFiles-Component)
+    * [MarkersDisplay](https://github.com/samvera-labs/ramp/wiki/MarkersDisplay-Component)
+    * [AutoAdvanceToggle](https://github.com/samvera-labs/ramp/wiki/AutoAdvanceToggle-Component)
+### [Known Issues](https://github.com/samvera-labs/ramp/wiki/Known-Issues)
+### [Implementation Details](https://github.com/samvera-labs/ramp/wiki/Implementation-Details)
