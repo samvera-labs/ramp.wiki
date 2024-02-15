@@ -1,4 +1,5 @@
 ### [Home](https://github.com/samvera-labs/ramp/wiki)
+* [Starting Guide](https://github.com/samvera-labs/ramp/wiki/Starting-Guide)
 ### Components
  1. [AutoAdvanceToggle](https://github.com/samvera-labs/ramp/wiki/AutoAdvanceToggle-Component)
  2. [IIIFPlayer](https://github.com/samvera-labs/ramp/wiki/IIIFPlayer-Component)
@@ -10,4 +11,5 @@
  8. [Transcript](https://github.com/samvera-labs/ramp/wiki/Transcript-Component)
 ### [Known Issues](https://github.com/samvera-labs/ramp/wiki/Known-Issues)
 ### [Implementation Details](https://github.com/samvera-labs/ramp/wiki/Implementation-Details)
+* [Video.js Customization](https://github.com/samvera-labs/ramp/wiki/Video.js-Player-Interface-Customizations)
 ### [Upgrade Notes](https://github.com/samvera-labs/ramp/wiki/Upgrade-Notes)
