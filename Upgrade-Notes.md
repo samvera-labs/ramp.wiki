@@ -29,11 +29,14 @@ This upgrade carries a lot of new components and changes to the player. This upg
 
 - ### StructuredNavigation component:
   #### UI changes:
-  * StructuredNavigation component's look has been updated in v3.0.0 to indicate each root-level Range explicitly and to display time information. Example from the IIIF Cookbook's [Table of Content for A/V Content recipe](https://iiif.io/api/cookbook/recipe/0026-toc-opera/);
+  * In v3.0.0 the component has a new look and feel. In the new look it indicates each root-level Range explicitly, displays time information, and displays a `Scroll to see more` message on the bottom of the component when there are long structures. 
 
-| In v2.0.0:  | In v3.0.0: |
-| ------------- | ------------- |
-| <img width="483" alt="Screenshot 2024-02-15 at 1 48 41 PM" src="https://github.com/samvera-labs/ramp/assets/1331659/4f159131-499f-4cee-9ed9-fe44cfdbf237">  | <img width="572" alt="Screenshot 2024-02-15 at 1 45 40 PM" src="https://github.com/samvera-labs/ramp/assets/1331659/cff98281-63de-48e5-8c27-d4040ba6eb91">  |
+    Example from the IIIF Cookbook's [Table of Content for A/V Content recipe](https://iiif.io/api/cookbook/recipe/0026-toc-opera/);
+
+    | In v2.0.0:  | In v3.0.0: |
+    | ------------- | ------------- |
+    | <img width="483" alt="Screenshot 2024-02-15 at 1 48 41 PM" src="https://github.com/samvera-labs/ramp/assets/1331659/4f159131-499f-4cee-9ed9-fe44cfdbf237">  | <img width="572" alt="Screenshot 2024-02-15 at 1 45 40 PM" src="https://github.com/samvera-labs/ramp/assets/1331659/cff98281-63de-48e5-8c27-d4040ba6eb91">  |
+
 
 
 
