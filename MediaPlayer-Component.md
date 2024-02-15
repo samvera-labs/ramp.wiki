@@ -1,0 +1,28 @@
+MediaPlayer component provides a player that facilitates playback of both audio and video media files in a Presentation 3.0 IIIF Manifest. It encapsulates a [VideoJS](https://videojs.com/) instance, which is an HTML5 player framework. `MediaPlayer` component fetches data from central state management system using ReactJS Context providers. Therefore this component must *always* be encapsulated by the `IIIFPlayer` component.
+
+### Component Props
+
+`MediaPlayer` component accepts the following props;
+
+* _enableFileDownload (Boolean)_ : this has a default value of `false` and is _not required_. Once this is set to `true` it adds an button with a menu to the player's control bar to display files listed under the `rendering` property for the displayed Canvas and enables downloading them. This is a [custom component](https://github.com/samvera-labs/ramp/wiki/Video.js-Customizations#file-downloads-menu) added to the Video.js instance in Ramp.
+* _enablePIP (Boolean)_ : this has a default value of `false` and is _not required_. When this is set to `true`, it adds an icon to the player's control bar to enable Picture-In-Picture feature for the current player instance.
+
+### How to use the MediaPlayer component?
+
+```
+import { IIIFPlayer, MediaPlayer } from '@samvera/ramp';
+import 'video.js/dist/video-js.css';
+import '@samvera/ramp/dist/ramp.css';
+
+<IIIFPlayer manifestUrl="http://example.com/manifest.json">
+  <MediaPlayer enableFileDownload={true} />
+</IIIFPlayer>;
+```
+
+This code generates the MediaPlayer component with the file download icon in the player's control bar;
+![Screenshot 2024-02-15 at 11 30 59 AM](https://github.com/samvera-labs/ramp/assets/1331659/cc2dce67-c2de-494c-b13b-15c0189b246e)
+
+When `enablePIP={true}` is added to the MediaPlayer component player is created with the Picture-In-Picture menu icon in the control bar;
+![Screenshot 2024-02-15 at 11 30 07 AM](https://github.com/samvera-labs/ramp/assets/1331659/9ae59926-2b27-4a25-be1f-66186b76504b)
+
+The Video.js instance underneath the MediaPlayer component has a couple of custom Video.js components implemented in the Ramp code to add extra functionality to the player. Please read more on these custom components [here](https://github.com/samvera-labs/ramp/wiki/Video.js-Player-Interface-Customizations).
