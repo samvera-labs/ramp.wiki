@@ -1,6 +1,10 @@
 # Upgrading from v2.0.0 to v3.0.0
 
-This upgrade carries a lot of new components and changes to the player. This upgrade is backward compatible with `v2.0.0` while there are some new props added to the existing components to make them more customizable.
+This upgrade carries a lot of new components and changes to the player and is backward compatible with `v2.0.0` while there are some new props added to the existing components to make them more customizable.
+
+## Installing v3.0.0
+
+This version bump doesn't require any new dependencies to be installed. But `v3.0.0` doesn't require to install `yarn add videojs-hotkeys` as a peer dependency. This functionality is built into the Ramp code from `v3.0.0`.
 
 ## New components
 - AutoAdvanceToggle component: [related documentation](https://github.com/samvera-labs/ramp/wiki/AutoAdvanceToggle-Component)
@@ -8,7 +12,7 @@ This upgrade carries a lot of new components and changes to the player. This upg
 - MarkersDisplay component: [related documentation](https://github.com/samvera-labs/ramp/wiki/MarkersDisplay-Component)
 - SupplementalFiles component: [related documentation](https://github.com/samvera-labs/ramp/wiki/SupplementalFiles-Component)
 
-## Changes to the existing components
+## Changes to existing components
 - ### IIIFPlayer component: 
   #### Props:
   - 3 new props added to it; they are `customErrorMessage`, `startCanvasId`, and `startCanvasTime`. These are explained in detail in the documentation [here](https://github.com/samvera-labs/ramp/wiki/IIIFPlayer-Component).
