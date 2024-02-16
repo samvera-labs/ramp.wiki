@@ -27,7 +27,7 @@ This version bump doesn't require any new dependencies to be installed. But `v3.
   #### Props:
   - One new prop for providing a `manifestUrl`, which is the same Manifest url given to IIIFPlayer component. The component will parse the `supplementing` annotation for each Canvas in the Manifest and generate a transcripts list. More information is available in the [documentation](https://github.com/samvera-labs/ramp/wiki/Transcript-Component).
   #### Functionality changes:
-  * Transcripts component used to always auto-scroll with playback when there are transcripts with time information. In `v3.0.0` the auto-scrolling can be turned on/off using the check box in the component. This only works with transcripts with time information (e.g. WebVTT)
+  * Transcripts component used to always auto-scroll with playback when there are transcripts with time information. In `v3.0.0` the auto-scrolling can be turned on/off using the check box in the component. This is only available with transcripts with time information (e.g. WebVTT)
   * Indicates `machine generated` transcripts in the component. More information can be found in the [documentation](https://github.com/samvera-labs/ramp/wiki/Transcript-Component#using-with-machine-generated-transcripts).
 ![Screenshot 2024-02-14 at 4 41 27 PM](https://github.com/samvera-labs/ramp/assets/1331659/41e857cc-5b87-4cac-a352-f6c570af140f)
 
