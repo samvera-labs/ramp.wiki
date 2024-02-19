@@ -4,7 +4,10 @@ This upgrade carries a lot of new components and changes to the player and is ba
 
 ## Installing v3.0.0
 
-This version bump doesn't require any new dependencies to be installed. But `v3.0.0` doesn't require to install `yarn add videojs-hotkeys` as a peer dependency. This functionality is built into the Ramp code from `v3.0.0`.
+This version bump doesn't require any new dependencies to be installed. But `v3.0.0` doesn't require to install `yarn add videojs-hotkeys` as a peer dependency. This functionality is built into the Ramp code from `v3.0.0`, thus after installing `v3.0.0` run;
+```
+yarn remove videojs-hotkeys
+```
 
 ## New components
 - AutoAdvanceToggle component: [related documentation](https://github.com/samvera-labs/ramp/wiki/AutoAdvanceToggle-Component)
