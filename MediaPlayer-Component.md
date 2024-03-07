@@ -1,6 +1,6 @@
 MediaPlayer component provides a player that facilitates playback of both audio and video media files in a Presentation 3.0 IIIF Manifest. It encapsulates a [VideoJS](https://videojs.com/) instance, which is an HTML5 player framework. `MediaPlayer` component fetches data from central state management system using ReactJS Context providers. Therefore this component must *always* be encapsulated by the `IIIFPlayer` component.
 
-### Component Props
+### Props Explained
 
 `MediaPlayer` component accepts the following props;
 
@@ -26,3 +26,18 @@ When `enablePIP={true}` is added to the MediaPlayer component player is created 
 ![Screenshot 2024-02-15 at 11 30 07 AM](https://github.com/samvera-labs/ramp/assets/1331659/9ae59926-2b27-4a25-be1f-66186b76504b)
 
 The Video.js instance underneath the MediaPlayer component has a couple of custom Video.js components implemented in the Ramp code to add extra functionality to the player. Please read more on these custom components [here](https://github.com/samvera-labs/ramp/wiki/Video.js-Customizations).
+
+### Player Hotkeys
+
+For ease of use of the media player, hotkeys (keyboard shortcuts) are enabled for player functionalities. A hotkey is a key or a key combination on a computer keyboard when pressed at one time performs a task <sup>[1]</sup> .
+List of supported hotkeys in the player are as follows;
+- `Space` key: play/pause media playback
+- `M` key: mute/un-mute media
+- `F` key: toggle full-screen on/off
+- `Up arrow` key: increase volume by 10% (full volume is equal to 100%)
+- `Down arrow` key: decrease volume by 10%
+- `Left arrow` key: jump 5 seconds backward from the current time in the player
+- `Right arrow` key: jump 5 seconds forward from the current time in the player
+
+[1]: https://www.techtarget.com/whatis/definition/hot-key
+
