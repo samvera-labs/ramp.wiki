@@ -7,6 +7,18 @@ MediaPlayer component provides a player that facilitates playback of both audio 
 * _enableFileDownload (Boolean)_ : this has a default value of `false` and is _not required_. Once this is set to `true` it adds an button with a menu to the player's control bar to display files listed under the `rendering` property for the displayed Canvas and enables downloading them. This is a [custom component](https://github.com/samvera-labs/ramp/wiki/Video.js-Customizations#file-downloads-menu) added to the Video.js instance in Ramp.
 * _enablePIP (Boolean)_ : this has a default value of `false` and is _not required_. When this is set to `true`, it adds an icon to the player's control bar to enable Picture-In-Picture feature for the current player instance.
 
+### Player Hotkeys
+
+For ease of use of the media player, hotkeys (keyboard shortcuts) are enabled for player functionalities. A hotkey is a key or a key combination on a computer keyboard when pressed at one time performs a task <sup>[1]</sup> .
+List of supported hotkeys in the player are as follows;
+- `Space` key: play/pause media playback
+- `M` key: mute/un-mute media
+- `F` key: toggle full-screen on/off
+- `Up arrow` key: increase volume by 10% (full volume is equal to 100%)
+- `Down arrow` key: decrease volume by 10%
+- `Left arrow` key: jump 5 seconds backward from the current time in the player
+- `Right arrow` key: jump 5 seconds forward from the current time in the player
+
 ### How to use the MediaPlayer component?
 
 ```
@@ -27,17 +39,6 @@ When `enablePIP={true}` is added to the MediaPlayer component player is created 
 
 The Video.js instance underneath the MediaPlayer component has a couple of custom Video.js components implemented in the Ramp code to add extra functionality to the player. Please read more on these custom components [here](https://github.com/samvera-labs/ramp/wiki/Video.js-Customizations).
 
-### Player Hotkeys
-
-For ease of use of the media player, hotkeys (keyboard shortcuts) are enabled for player functionalities. A hotkey is a key or a key combination on a computer keyboard when pressed at one time performs a task <sup>[1]</sup> .
-List of supported hotkeys in the player are as follows;
-- `Space` key: play/pause media playback
-- `M` key: mute/un-mute media
-- `F` key: toggle full-screen on/off
-- `Up arrow` key: increase volume by 10% (full volume is equal to 100%)
-- `Down arrow` key: decrease volume by 10%
-- `Left arrow` key: jump 5 seconds backward from the current time in the player
-- `Right arrow` key: jump 5 seconds forward from the current time in the player
 
 [1]: https://www.techtarget.com/whatis/definition/hot-key
 
