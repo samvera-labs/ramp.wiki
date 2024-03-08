@@ -5,7 +5,7 @@ Since this component is disconnected from the central state management system, i
 
 * _playerID (String)_: `id` of the player used with the Transcript component. When using with `IIIFPlayer`, `playerID='iiif-media-player'`. For a different player pass the ID of that particular element.
 
-* _transcripts (Array)_: a list of JSON objects consisting the following properties for each canvas. This accommodates IIIF manifests with multiple canvases.
+* _transcripts (Array)_: a list of JSON objects consisting the following properties for each canvas. This accommodates IIIF manifests with multiple canvases and more as [explained below](https://github.com/samvera-labs/ramp/wiki/Transcript-Component/_edit#the-transcripts-prop-accepts-and-parses-the-following-file-types).
     * _canvasId (Number)_: index of the Canvas in the Manifest. This  starts from 0.
     * _items (Array)_: a list of transcript files for the relevant Canvases. Each item has a,
         * _title (String)_: the name of the transcript file to appear on the select menu. This is used as the filename when downloading the file
@@ -14,8 +14,8 @@ Since this component is disconnected from the central state management system, i
 
 ** __Either `manifestUrl` or `transcripts` is REQUIRED in the props. If both props are given then `transcripts` prop takes *precedence* over `manifestUrl`__.
 
-This component accepts and display the following file types as transcripts:
-1. IIIF Manifest: with transcript data presented as an annotation with `supplementing` motivation. This can be in the following formats:
+#### The `transcripts` prop accepts and parses the following file types:
+1. IIIF Manifest: with transcript data presented as annotations with `supplementing` motivation corresponding the given _canvasId_. When no `supplementing` annotations are available for the give _canvasId_, the component will display a message `Transcript format is not supported, please check again.`. These `supplementing` annotations can be in the following formats:
    * list of annotations for each transcript fragment
    * annotation pointing to an external transcript, which can be one of the following file types or a `.json` file with list of annotations
 2. Microsoft Word Document (.docx)
