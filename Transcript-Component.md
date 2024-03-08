@@ -5,7 +5,7 @@ Since this component is disconnected from the central state management system, i
 
 * _playerID (String)_: `id` of the player used with the Transcript component. When using with `IIIFPlayer`, `playerID='iiif-media-player'`. For a different player pass the ID of that particular element.
 
-* _transcripts (Array)_: a list of JSON objects consisting the following properties for each canvas. This accommodates IIIF manifests with multiple canvases and more as [explained below](https://github.com/samvera-labs/ramp/wiki/Transcript-Component/_edit#the-transcripts-prop-accepts-and-parses-the-following-file-types).
+* _transcripts (Array)_: a list of JSON objects consisting the following properties for each canvas. This accommodates IIIF manifests with multiple canvases and more as [explained below](https://github.com/samvera-labs/ramp/wiki/Transcript-Component#the-transcripts-prop-accepts-and-parses-the-following-file-types).
     * _canvasId (Number)_: index of the Canvas in the Manifest. This  starts from 0.
     * _items (Array)_: a list of transcript files for the relevant Canvases. Each item has a,
         * _title (String)_: the name of the transcript file to appear on the select menu. This is used as the filename when downloading the file
