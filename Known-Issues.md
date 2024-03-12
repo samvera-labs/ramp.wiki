@@ -8,6 +8,11 @@
 The above error has been fixed in `@samvera/ramp@3.0.0` with the work completed in [[BUG] Auto-advancing to next Canvas](https://github.com/samvera-labs/ramp/issues/239)
 
 ### In Transcript component
+> * SRT files not supported
+
+SRT files are not supported for display in Ramp 3 and are only available to be downloaded. Display support for this format will be added in a future release.
+
+
 > * WebVTT transcript files: WebVTT files can have multiple time formats in the timestamp. Right now the parser can only handle the `hh:mm:ss.tt` format. Therefore all the other time formats, the parser fails to read the transcripts, and shows the warning `Invalid transcript(s)` in the Transcript component.
 
 The above issue has been fixed in `@samvera/ramp@2.0.0` with the work completed in [Update WebVTT parser](https://github.com/samvera-labs/ramp/issues/114)
