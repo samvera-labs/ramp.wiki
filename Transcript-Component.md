@@ -21,6 +21,7 @@ Since this component is disconnected from the central state management system, i
 2. Microsoft Word Document (.docx)
 3. Plain text file
 4. [WebVTT](https://w3c.github.io/webvtt/) file
+5. SRT file
 
 ### Using with machine generated transcripts
 
