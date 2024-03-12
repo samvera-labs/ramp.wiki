@@ -21,7 +21,7 @@ Since this component is disconnected from the central state management system, i
 2. Microsoft Word Document (.docx)
 3. Plain text file
 4. [WebVTT](https://w3c.github.io/webvtt/) file
-5. SRT file
+5. SRT file (transcript synchronization with media playback is supported only for MIME-types `text/srt` and `application/x-subrip`. Does not support synchronization for MIME-type `text/plain`, but displays the contents as a text file in the component)
 
 ### Using with machine generated transcripts
 
