@@ -12,4 +12,6 @@
 ### [Implementation Details](https://github.com/samvera-labs/ramp/wiki/Implementation-Details)
  - [Video.js Customizations](https://github.com/samvera-labs/ramp/wiki/Video.js-Customizations)
 ### [Upgrade Notes](https://github.com/samvera-labs/ramp/wiki/Upgrade-Notes)
+ - [2.0.0 -> 3.0.0](https://github.com/samvera-labs/ramp/wiki/Upgrade-Notes#upgrading-from-v200-to-v300)
+ - [3.0.0 -> 3.1.0](https://github.com/samvera-labs/ramp/wiki/Upgrade-Notes#upgrading-from-300-to-310)
 ### [Known Issues](https://github.com/samvera-labs/ramp/wiki/Known-Issues)
