@@ -55,6 +55,6 @@ This upgrade includes the following changes to the existing components;
   - Minor bug fixes to improve usability
   - Removed strict filtering when marking structure items with media fragments ([related issue](https://github.com/samvera-labs/ramp/issues/458))
 - ### Transcript component:
-  **_New Feature:_** Added support for displaying SRT files with playback synchronization
+  - **_New Feature:_** Added support for displaying SRT files with playback synchronization
 
 
