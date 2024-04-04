@@ -1,4 +1,4 @@
-This component displays supplementing files associated with the main resource(s) presented in the Manifest via `rendering` property or `annotations` property with a `supplementing` motivation at both Manifest and Canvas levels. Examples of such files would be a poster image associated with the A/V resource, or a text file containing an audio description of the A/V resource, etc.
+This component displays supplementing files associated with the main resource(s) presented in the Manifest via `rendering` property at both Manifest and Canvas levels. Examples of such files would be a poster image associated with the A/V resource, or a text file containing an audio description of the A/V resource, etc.
 This component reads the Manifest information from the central state provided by Contexts, therefore it needs to be _always_ wrapped by `IIIFPlayer` component.
 
 ### Props Explained
