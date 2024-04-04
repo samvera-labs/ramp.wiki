@@ -8,10 +8,9 @@
 The above error has been fixed in `@samvera/ramp@3.0.0` with the work completed in [[BUG] Auto-advancing to next Canvas](https://github.com/samvera-labs/ramp/issues/239)
 
 ### In Transcript component
-> * SRT files not supported
+> * SRT files are not supported as captions in Ramp 3.0.0 and will not render in the media player or in the transcript component (the media player used in Ramp, Video.js, does [not have native support for SRT](https://github.com/videojs/video.js/issues/5923)). Display support for this format will be added in a future release.
 
-SRT files are not supported as captions in Ramp 3 and will not render in the media player or in the transcript component (the media player used in Ramp, Video.js, does [not have native support for SRT](https://github.com/videojs/video.js/issues/5923)). Display support for this format will be added in a future release.
-
+SRT support for Transcript component is added in `@samvera/ramp@v3.1.0`
 
 > * WebVTT transcript files: WebVTT files can have multiple time formats in the timestamp. Right now the parser can only handle the `hh:mm:ss.tt` format. Therefore all the other time formats, the parser fails to read the transcripts, and shows the warning `Invalid transcript(s)` in the Transcript component.
 
