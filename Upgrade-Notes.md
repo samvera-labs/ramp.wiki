@@ -2,8 +2,6 @@
 
 This upgrade carries a lot of new components and changes to the player and is backward compatible with `v2.0.0` while there are some new props added to the existing components to make them more customizable.
 
-## Upgrading to v3.0.0
-
 This version bump doesn't require any new dependencies to be installed. But `v3.0.0` doesn't require to install `yarn add videojs-hotkeys` as a peer dependency. This functionality is built into the Ramp code from `v3.0.0`, thus after installing `v3.0.0` run;
 ```
 yarn remove videojs-hotkeys
@@ -44,6 +42,19 @@ yarn remove videojs-hotkeys
     | ------------- | ------------- |
     | <img width="483" alt="Screenshot 2024-02-15 at 1 48 41 PM" src="https://github.com/samvera-labs/ramp/assets/1331659/4f159131-499f-4cee-9ed9-fe44cfdbf237">  | <img width="572" alt="Screenshot 2024-02-15 at 1 45 40 PM" src="https://github.com/samvera-labs/ramp/assets/1331659/cff98281-63de-48e5-8c27-d4040ba6eb91">  |
 
+# Upgrading from 3.0.0 to 3.1.0
 
+This upgrade includes the following changes to the existing components;
+
+- ### MetadataDisplay component: 
+  - Supports `Null` values for metadata fields
+- ### MediaPlayer component:
+  - Removed Video.js handling of any captions embedded into HLS manifests only supporting captions/subtitles via IIIF Annotations with `supplementing` motivation ([related issue](https://github.com/avalonmediasystem/avalon/issues/5695))
+  - Minor bug fixes related to Canvas transitions, and styling
+- ### StructuredNavigation component:
+  - Minor bug fixes to improve usability
+  - Removed strict filtering when marking structure items with media fragments ([related issue](https://github.com/samvera-labs/ramp/issues/458))
+- ### Transcript component:
+  **_New Feature:_** Added support for displaying SRT files with playback synchronization
 
 
