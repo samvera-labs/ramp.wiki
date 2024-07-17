@@ -23,55 +23,6 @@ Since this component is disconnected from the central state management system, i
 4. [WebVTT](https://w3c.github.io/webvtt/) file
 5. SRT file (transcript synchronization with media playback is supported only for MIME-types `text/srt` and `application/x-subrip`. Does not support synchronization for MIME-type `text/plain`, but displays the contents as a text file in the component)
 
-### Using with machine generated transcripts
-
-Transcript component can identify machine generated transcripts and display a message when it is indicated in the data passed into the component.
-* With a IIIF Manifest: the component looks for `(machine generated)` suffix to the label of the `supplementing` Annotation to identify the transcript as machine generated.
-> ```
-> "annotations": [
->   {
->     "id": "https://.../lunchroom_manners/canvas/1/page/2",
->     "type": "AnnotationPage",
->     "items": [
->       {
->         "id": "https://.../lunchroom_manners/canvas/1/annotation/webvtt",
->         "type": "Annotation",
->         "motivation": "supplementing",
->         "body": {
->           "id": "https://.../lunchroom_manners/lunchroom_manners.vtt",
->           "type": "Text",
->           "format": "text/vtt",
->           "label": { "en": [ "WebVTT Transcript (machine-generated)" ] }
->         },
->         "target": "https://.../lunchroom_manners/canvas/1"
->       }
->     ]
->   }
-> ]
-> ```
-
-* With individual transcript files: when the transcripts are listed in the props adding `(machine generated)` to the end of the `title` will indicate the transcript component the file is machine generated. 
-> ```
-> <Transcript
->   playerID="iiif-media-player"
->   transcripts={[
->     {
->       canvasId: 0,
->       items: [
->         {
->           title: 'External Text Transcript (machine generated)',
->           url: 'http://example.com/sample.vtt',
->         }
->      ]
->     }
->   ]}
-> />
-> ```
-
-In both cases, the component strips the `(machine generated)` text from the label/title before displaying it on the page as below.
-
-![Screenshot 2024-02-14 at 4 28 47 PM](https://github.com/samvera-labs/ramp/assets/1331659/f343d833-a247-4c1c-8858-f1f159ece58a)
-
 
 ### How to use the Transcript component?
 
@@ -142,8 +93,57 @@ When using with an external player, the player element should have,
 * an `id` attribute, which is passed into `playerID` prop in the component
 * a `dataset` attribute, called `data-canvasindex` which identifies the current Canvas rendered on the player. There should be a mechanism to update this value when the player switches between the canvases. This is how the Transcript component keeps track of the current canvas, and renders the relevant set of transcript data.
 
+### Using with machine generated transcripts
 
-### Searching Transcripts (_beta_)
+Transcript component can identify machine generated transcripts and display a message when it is indicated in the data passed into the component.
+* With a IIIF Manifest: the component looks for `(machine generated)` suffix to the label of the `supplementing` Annotation to identify the transcript as machine generated.
+> ```
+> "annotations": [
+>   {
+>     "id": "https://.../lunchroom_manners/canvas/1/page/2",
+>     "type": "AnnotationPage",
+>     "items": [
+>       {
+>         "id": "https://.../lunchroom_manners/canvas/1/annotation/webvtt",
+>         "type": "Annotation",
+>         "motivation": "supplementing",
+>         "body": {
+>           "id": "https://.../lunchroom_manners/lunchroom_manners.vtt",
+>           "type": "Text",
+>           "format": "text/vtt",
+>           "label": { "en": [ "WebVTT Transcript (machine-generated)" ] }
+>         },
+>         "target": "https://.../lunchroom_manners/canvas/1"
+>       }
+>     ]
+>   }
+> ]
+> ```
+
+* With individual transcript files: when the transcripts are listed in the props adding `(machine generated)` to the end of the `title` will indicate the transcript component the file is machine generated. 
+> ```
+> <Transcript
+>   playerID="iiif-media-player"
+>   transcripts={[
+>     {
+>       canvasId: 0,
+>       items: [
+>         {
+>           title: 'External Text Transcript (machine generated)',
+>           url: 'http://example.com/sample.vtt',
+>         }
+>      ]
+>     }
+>   ]}
+> />
+> ```
+
+In both cases, the component strips the `(machine generated)` text from the label/title before displaying it on the page as below.
+
+![Screenshot 2024-02-14 at 4 28 47 PM](https://github.com/samvera-labs/ramp/assets/1331659/f343d833-a247-4c1c-8858-f1f159ece58a)
+
+
+### Searching transcripts
 
 In version **3.x** of Ramp, the Transcript component contains a search within functionality. This was initially developed by Patrick Lienau at [Thirdwave, LLC](https://www.thirdwavellc.com/) as a JavaScript search, which was later extended to support content search. This search feature is searching the transcript as the user is typing-in the query and updates the search results.
 
