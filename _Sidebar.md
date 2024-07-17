@@ -9,6 +9,7 @@
  - [SupplementalFiles](https://github.com/samvera-labs/ramp/wiki/SupplementalFiles-Component)
  - [Transcript](https://github.com/samvera-labs/ramp/wiki/Transcript-Component)
    - [Machine Generated Transcript Use](https://github.com/samvera-labs/ramp/wiki/Transcript-Component#using-with-machine-generated-transcripts)
+   - [Searching Transcripts](https://github.com/samvera-labs/ramp/wiki/Transcript-Component#searching-transcripts-beta)
 ### [Implementation Details](https://github.com/samvera-labs/ramp/wiki/Implementation-Details)
  - [Video.js Customizations](https://github.com/samvera-labs/ramp/wiki/Video.js-Customizations)
 ### [Upgrade Notes](https://github.com/samvera-labs/ramp/wiki/Upgrade-Notes)
