@@ -141,3 +141,30 @@ export default App;
 When using with an external player, the player element should have,
 * an `id` attribute, which is passed into `playerID` prop in the component
 * a `dataset` attribute, called `data-canvasindex` which identifies the current Canvas rendered on the player. There should be a mechanism to update this value when the player switches between the canvases. This is how the Transcript component keeps track of the current canvas, and renders the relevant set of transcript data.
+
+
+### Searching Transcripts (_beta_)
+
+In version **3.x** of Ramp, the Transcript component contains a search within functionality. This was initially developed by Patrick Lienau at [Thirdwave, LLC](https://www.thirdwavellc.com/) as a JavaScript search, which was later extended to support content search. This search feature is searching the transcript as the user is typing-in the query and updates the search results.
+
+This functionality is turned on by default when a supported transcript is displayed. The supported transcript formats are as [listed above](https://github.com/samvera-labs/ramp/wiki/Transcript-Component#the-transcripts-prop-accepts-and-parses-the-following-file-types).
+
+![Screenshot 2024-07-17 at 4 07 31 PM](https://github.com/user-attachments/assets/295e8ea3-8f1d-44b1-8754-a930ad269c05)
+
+When a search service API endpoint provided under `services` property either at Manifest or Canvas level(s), Ramp uses the search service to retrieve matches for the search query. The expected value `services` property is as follows;
+```
+  service: [
+    {
+      type: "SearchService2",
+      id: "http://example.com/manifest/canvas/1/search"
+    }
+  ],
+```
+When a search service is not provided in the given Manifest, Ramp uses the JavaScript search to retrieve matches to a given search query.
+
+The matches are then highlighted in the Transcript component as follows;
+
+![Screenshot 2024-07-17 at 4 15 49 PM](https://github.com/user-attachments/assets/a045d87d-cf50-4a03-856d-09a26434502c)
+
+
+
