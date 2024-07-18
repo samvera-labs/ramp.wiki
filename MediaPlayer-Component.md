@@ -1,5 +1,7 @@
 MediaPlayer component provides a player that facilitates playback of both audio and video media files in a Presentation 3.0 IIIF Manifest. It encapsulates a [VideoJS](https://videojs.com/) instance, which is an HTML5 player framework. `MediaPlayer` component fetches data from central state management system using ReactJS Context providers. Therefore this component must *always* be encapsulated by the `IIIFPlayer` component.
 
+---
+
 ### Props Explained
 
 `MediaPlayer` component accepts the following props;
