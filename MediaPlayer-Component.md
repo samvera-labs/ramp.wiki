@@ -8,6 +8,8 @@ MediaPlayer component provides a player that facilitates playback of both audio 
 * _enablePIP (Boolean)_ : this has a default value of `false` and is _not required_. When this is set to `true`, it adds an icon to the player's control bar to enable Picture-In-Picture feature for the current player instance.
 * _enablePlaybackRate (Boolean)_ : this has a default value of `false` and is _not required_. When this is set to `true`, it adds an icon-button to the player's control bar which provides a menu to select a different playback speed for the media. The available speed options are 0.5x, 0.75x, 1x, 1.5x, and 2x _(future release)_.
 
+---
+
 ### Player Hotkeys
 
 For ease of use of the media player, hotkeys (keyboard shortcuts) are enabled for player functionalities. A hotkey is a key or a key combination on a computer keyboard when pressed at one time performs a task <sup>[1]</sup> .
@@ -20,6 +22,7 @@ List of supported hotkeys in the player are as follows;
 - `Left arrow` key: jump 5 seconds backward from the current time in the player
 - `Right arrow` key: jump 5 seconds forward from the current time in the player
 
+---
 ### How to use the MediaPlayer component?
 
 ```
@@ -39,7 +42,6 @@ When `enablePIP={true}` is added to the MediaPlayer component player is created 
 ![Screenshot 2024-02-15 at 11 30 07 AM](https://github.com/samvera-labs/ramp/assets/1331659/9ae59926-2b27-4a25-be1f-66186b76504b)
 
 The Video.js instance underneath the MediaPlayer component has a couple of custom Video.js components implemented in the Ramp code to add extra functionality to the player. Please read more on these custom components [here](https://github.com/samvera-labs/ramp/wiki/Video.js-Customizations).
-
 
 [1]: https://www.techtarget.com/whatis/definition/hot-key
 
