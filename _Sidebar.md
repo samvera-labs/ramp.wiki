@@ -3,7 +3,7 @@
  - [IIIFPlayer](https://github.com/samvera-labs/ramp/wiki/IIIFPlayer-Component)
  - [MarkersDisplay](https://github.com/samvera-labs/ramp/wiki/MarkersDisplay-Component)
  - [MediaPlayer](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component)
-   - [Player Hotkeys](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#player-hotkeys)
+   - [Player hotkeys](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#player-hotkeys)
    - [Inaccessible resource display](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#inaccessible-resource-display)
  - [MetadataDisplay](https://github.com/samvera-labs/ramp/wiki/MetadataDisplay-Component)
  - [StructuredNavigation](https://github.com/samvera-labs/ramp/wiki/StructuredNavigation-Component)
