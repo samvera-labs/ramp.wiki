@@ -1,5 +1,7 @@
 Renders transcript data related to the A/V content. This component is implemented in a different way than the other components, so that it can be used independent of the `IIIFPlayer` component. In other words, this is not connected to the central state management system.
 
+---
+
 ### Props Explained
 Since this component is disconnected from the central state management system, it requires a couple of props. They are;
 
