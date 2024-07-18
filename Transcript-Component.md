@@ -1,5 +1,7 @@
 Renders transcript data related to the A/V content. This component is implemented in a different way than the other components, so that it can be used independent of the `IIIFPlayer` component. In other words, this is not connected to the central state management system.
 
+---
+
 ### Props Explained
 Since this component is disconnected from the central state management system, it requires a couple of props. They are;
 
@@ -11,6 +13,7 @@ Since this component is disconnected from the central state management system, i
         * _title (String)_: the name of the transcript file to appear on the select menu. This is used as the filename when downloading the file
         * _url (URL)_: url of the transcript file.
 * _manifestUrl (URL)_: URL of the IIIF Manifest used with the player pointed by the `playerID` prop. `Supplementing` annotations within the Manifest for each Canvas are parsed into a list of transcripts by the component. 
+* _showNotes (Boolean)_: this has a default value of `false` and it is _not required_. This enables turn ON/OFF the display of `NOTE` comments in SRT/VTT timed-text transcripts.
 
 ** __Either `manifestUrl` or `transcripts` is REQUIRED in the props. If both props are given then `transcripts` prop takes *precedence* over `manifestUrl`__.
 
@@ -23,12 +26,13 @@ Since this component is disconnected from the central state management system, i
 4. [WebVTT](https://w3c.github.io/webvtt/) file
 5. SRT file (transcript synchronization with media playback is supported only for MIME-types `text/srt` and `application/x-subrip`. Does not support synchronization for MIME-type `text/plain`, but displays the contents as a text file in the component)
 
+---
 
 ### How to use the Transcript component?
 
 This component can be used,
 
-1. With the IIIFPlayer (from this component library);
+Method 1. With the IIIFPlayer (from this component library);
 ```
 import React from 'react';
 import { IIIFPlayer, MediaPlayer, Transcript } from "@samvera/ramp";
@@ -63,7 +67,7 @@ const App = () => {
 export default App;
 ```
 
-2. With a different player;
+Method 2. With a different player;
 
 ```
 import React from 'react';
@@ -92,6 +96,8 @@ export default App;
 When using with an external player, the player element should have,
 * an `id` attribute, which is passed into `playerID` prop in the component
 * a `dataset` attribute, called `data-canvasindex` which identifies the current Canvas rendered on the player. There should be a mechanism to update this value when the player switches between the canvases. This is how the Transcript component keeps track of the current canvas, and renders the relevant set of transcript data.
+
+---
 
 ### Using with machine generated transcripts
 
@@ -145,26 +151,36 @@ In both cases, the component strips the `(machine generated)` text from the labe
 
 ### Searching transcripts
 
-In version **3.x** of Ramp, the Transcript component contains a search within functionality. This was initially developed by Patrick Lienau at [Thirdwave, LLC](https://www.thirdwavellc.com/) as a JavaScript search, which was later extended to support content search. This search feature is searching the transcript as the user is typing-in the query and updates the search results.
+This search within feature is added in version **3.x** of Ramp, which enables searching text within a given supported transcript in the Transcript component.
 
-This functionality is turned on by default when a supported transcript is displayed. The supported transcript formats are as [listed above](https://github.com/samvera-labs/ramp/wiki/Transcript-Component#the-transcripts-prop-accepts-and-parses-the-following-file-types).
+This was designed and developed by Patrick Lienau at [Thirdwave, LLC](https://www.thirdwavellc.com/) as a JavaScript search, which was later extended to support content search. This search feature enables searching the transcript as the user is typing-in the query and displaying the matches promptly.
+
+Search within feature is turned on by default in the Transcript component when a supported transcript is displayed. The supported transcript formats are as [listed above](https://github.com/samvera-labs/ramp/wiki/Transcript-Component#the-transcripts-prop-accepts-and-parses-the-following-file-types).
 
 ![Screenshot 2024-07-17 at 4 07 31 PM](https://github.com/user-attachments/assets/295e8ea3-8f1d-44b1-8754-a930ad269c05)
 
-When a search service API endpoint provided under `services` property either at Manifest or Canvas level(s), Ramp uses the search service to retrieve matches for the search query. The expected value `services` property is as follows;
-```
-  service: [
-    {
-      type: "SearchService2",
-      id: "http://example.com/manifest/canvas/1/search"
-    }
-  ],
-```
-When a search service is not provided in the given Manifest, Ramp uses the JavaScript search to retrieve matches to a given search query.
+Ramp parses the values provided under `services` property either at Manifest or Canvas level(s) to be used in content search when it can (see the below section for different implementations). The expected value for `services` property is as follows;
+  ```
+    service: [
+      {
+        type: "SearchService2",
+        id: "http://example.com/manifest/canvas/1/search"
+      }
+    ],
+  ```
 
-The matches are then highlighted in the Transcript component as follows;
+As Transcript component can be used either independently or wrapped inside `IIIFPlayer` the search works in the following ways for different implementations of the component;
+
+| Implementation | Search service is provided in Manifest | Search service is NOT provided in Manifest |
+| --- | --- | --- |
+| Transcript component is wrapped inside of `IIIFPlayer` component (method 1 in [above usage examples](https://github.com/samvera-labs/ramp/wiki/Transcript-Component#how-to-use-the-transcript-component)) | Uses content search | Uses JavaScript search |
+| Transcript component is used outside of `IIIFPlayer` component (method 2 in [above usage examples](https://github.com/samvera-labs/ramp/wiki/Transcript-Component#how-to-use-the-transcript-component)) | Uses JavaScript search | Uses JavaScript search |
+
+Once matches are returned from either JavaScript/Content search, then they are then highlighted in the Transcript component as follows;
 
 ![Screenshot 2024-07-17 at 4 15 49 PM](https://github.com/user-attachments/assets/a045d87d-cf50-4a03-856d-09a26434502c)
 
+**NOTE**
+For timed transcripts (`.vtt` and `.srt`), auto-scrolling with playback is disabled when a search is performed as the search results navigation gets priority for auto-scrolling as the user navigates through the matches.
 
 
