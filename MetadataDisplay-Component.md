@@ -7,6 +7,8 @@ From [IIIF Presentation 3.0 spec](https://iiif.io/api/presentation/3.0/#45-html-
 - Disallow attributes other than `href` on the `a` tag, `src` and `alt` on the `img` tag
 - Remove all `href` attributes that start with the strings other than `http:`, `https:`, and `mailto:`.
 
+---
+
 ### Props Explained
 There are 2 props the component accepts to adjust the display according to the user preference;
 
@@ -28,6 +30,8 @@ Customizing display of Metadata in the component:
 | `displayOnlyCanvasMetadata=true && displayAllMetadata=true` with other default props | both Canvas and Manifest metadata  |
 | `displayAllMetadata=true` with other default props  | both Canvas and Manifest metadata  |
 | `displayAllMetadata=true && displayTitle=false` with other default props  | both Canvas and Manifest metadata w/o displaying title in both Manifest and Canvas metadata  |
+
+---
 
 ### How to use the MetadataDisplay component?
 
