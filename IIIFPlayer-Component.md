@@ -1,5 +1,7 @@
 IIIFPlayer is the main component of this component library, while the others are supporting components. All the other components needs to be wrapped by the parent IIIFPlayer component, with the exception of Transcript component (more details in the Transcript component [documentation](https://github.com/samvera-labs/ramp/wiki/Transcript-Component)).
 
+---
+
 ### Props explained
 
 The following props are accepted by the `IIIFPlayer` component, while some are _required_ others are not;
