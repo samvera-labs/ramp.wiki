@@ -1,7 +1,5 @@
 Renders transcript data related to the A/V content. This component is implemented in a different way than the other components, so that it can be used independent of the `IIIFPlayer` component. In other words, this is not connected to the central state management system.
 
----
-
 ### Props Explained
 Since this component is disconnected from the central state management system, it requires a couple of props. They are;
 
@@ -12,8 +10,8 @@ Since this component is disconnected from the central state management system, i
     * _items (Array)_: a list of transcript files for the relevant Canvases. Each item has a,
         * _title (String)_: the name of the transcript file to appear on the select menu. This is used as the filename when downloading the file
         * _url (URL)_: url of the transcript file.
-* _manifestUrl (URL)_: URL of the IIIF Manifest used with the player pointed by the `playerID` prop. `Supplementing` annotations within the Manifest for each Canvas are parsed into a list of transcripts by the component. 
-* _showNotes (Boolean)_: this has a default value of `false` and it is _not required_. This enables turn ON/OFF the display of `NOTE` comments in SRT/VTT timed-text transcripts.
+* _manifestUrl (URL)_: URL of the IIIF Manifest used with the player pointed by the `playerID` prop. `Supplementing` annotations within the Manifest for each Canvas are parsed into a list of transcripts by the component (added support in Ramp **3.0.0**)
+* _showNotes (Boolean)_: this has a default value of `false` and it is _not required_. This enables turn ON/OFF the display of `NOTE` comments in SRT/VTT timed-text transcripts (added support in Ramp **3.x**)
 
 ** __Either `manifestUrl` or `transcripts` is REQUIRED in the props. If both props are given then `transcripts` prop takes *precedence* over `manifestUrl`__.
 
