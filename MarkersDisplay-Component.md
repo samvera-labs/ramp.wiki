@@ -22,6 +22,8 @@ There are 2 props the component accepts to adjust the display according to the u
 
 * _headingText (String)_: this has a default value of `Markers` and is _not required_. This value is used in the heading of the component, and enables to customize the text.
 
+---
+
 ### How to use the MarkersDisplay component?
 
 Using with the IIIFPlayer:
@@ -41,6 +43,8 @@ import '@samvera/ramp/dist/ramp.css';
 This will display the MarkersDisplay component with the default props;
 
 ![image](https://github.com/samvera-labs/ramp/assets/1331659/a608d00f-3792-4b5f-8186-8cda8dea28ac)
+
+---
 
 ### Future Work:
 
