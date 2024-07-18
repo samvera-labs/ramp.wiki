@@ -5,8 +5,11 @@ MediaPlayer component provides a player that facilitates playback of both audio 
 `MediaPlayer` component accepts the following props;
 
 * _enableFileDownload (Boolean)_ : this has a default value of `false` and is _not required_. Once this is set to `true` it adds an button with a menu to the player's control bar to display files listed under the `rendering` property for the displayed Canvas and enables downloading them. This is a [custom component](https://github.com/samvera-labs/ramp/wiki/Video.js-Customizations#file-downloads-menu) added to the Video.js instance in Ramp.
+
 * _enablePIP (Boolean)_ : this has a default value of `false` and is _not required_. When this is set to `true`, it adds an icon to the player's control bar to enable Picture-In-Picture feature for the current player instance.
+
 * _enablePlaybackRate (Boolean)_ : this has a default value of `false` and is _not required_. When this is set to `true`, it adds an icon-button to the player's control bar which provides a menu to select a different playback speed for the media. The available speed options are 0.5x, 0.75x, 1x, 1.5x, and 2x _(future release)_.
+
 * _enableTitleLink (Boolean)_: this has a default value of `false` and is _not required_. When this is set to `true`, it adds a title bar to the video player which displays `Manifest Label - Active Canvas Label` with an href attribute linking to the URL in the active canvas's `id`. This is a custom VideoJS component added to the VideoJS instance in Ramp.
 
 ---
