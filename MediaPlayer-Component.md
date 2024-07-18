@@ -47,5 +47,16 @@ When `enablePIP={true}` is added to the MediaPlayer component player is created 
 
 The Video.js instance underneath the MediaPlayer component has a couple of custom Video.js components implemented in the Ramp code to add extra functionality to the player. Please read more on these custom components [here](https://github.com/samvera-labs/ramp/wiki/Video.js-Customizations).
 
+---
+
+### Inaccessible resource display
+
+When a given resource in a Canvas is not available to be played either due to permissions or it's general unavailability, it is generally indicated in the Canvas as an empty list of `Annotation` under `AnnotationPage`. 
+Ramp handles this use-case by displaying a message in the player space. This message is parsed from `placeholderCanvas` property of the same Canvas if available, and if not Ramp sets it to a default message specified in the code.
+
+![Screenshot 2024-07-18 at 10 42 28 AM](https://github.com/user-attachments/assets/1d26f2e9-cfe1-4910-b202-e23675c4140c)
+
+And when `AutoAdvanceToggle` is turned ON, this message is accompanied with a 10 second timer which automatically loads the next Canvas in the Manifest when the time is up.
+
 [1]: https://www.techtarget.com/whatis/definition/hot-key
 
