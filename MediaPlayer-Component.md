@@ -36,7 +36,7 @@ The Video.js instance underneath the MediaPlayer component has a couple of custo
 
 ---
 
-### Player Hotkeys
+### Player hotkeys
 
 For ease of use of the media player, hotkeys (keyboard shortcuts) are enabled for player functionalities. A hotkey is a key or a key combination on a computer keyboard when pressed at one time performs a task <sup>[1]</sup> .
 List of supported hotkeys in the player are as follows;
