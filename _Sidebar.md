@@ -4,6 +4,7 @@
  - [MarkersDisplay](https://github.com/samvera-labs/ramp/wiki/MarkersDisplay-Component)
  - [MediaPlayer](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component)
    - [Player Hotkeys](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#player-hotkeys)
+   - [Inaccessible resource display](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component/_edit#inaccessible-resource-display)
  - [MetadataDisplay](https://github.com/samvera-labs/ramp/wiki/MetadataDisplay-Component)
  - [StructuredNavigation](https://github.com/samvera-labs/ramp/wiki/StructuredNavigation-Component)
  - [SupplementalFiles](https://github.com/samvera-labs/ramp/wiki/SupplementalFiles-Component)
