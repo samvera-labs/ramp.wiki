@@ -10,6 +10,8 @@ The component accepts the following props to adjust the display according to the
 
 * _showHeading (Boolean)_: this has a default value of `true` and is _not required_. This enables to hide the `'Files'` heading on top of the component allowing to customize the user interface.
 
+---
+
 ### How to use the SupplementalFiles component?
 
 ```
