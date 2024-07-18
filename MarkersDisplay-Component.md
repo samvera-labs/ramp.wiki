@@ -15,6 +15,8 @@ An example Annotation compatible with the componenet looks as follows;
 ```
 MarkersDisplay component reads manifest data from central state management provided by Contexts. Thus it should be wrapped by context providers using `IIIFPlayer` which is the component in Ramp providing these out of the box.
 
+---
+
 ### Props Explained
 There are 2 props the component accepts to adjust the display according to the user preference;
 
