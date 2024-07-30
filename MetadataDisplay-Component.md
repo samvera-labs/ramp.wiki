@@ -1,11 +1,15 @@
-This component displays any metadata associated with the resource presented in a given IIIF Manifest via the `metadata` property. By default it displays metadata relevant to the Manifest, and can be customized to show only Canvas metadata or both Manifest and Canvas metadata using the following props. This component reads Manifest information from the central state provided by the Contexts, therefore it needs be _always_ wrapped by `IIIFPlayer` component, which implements the state providers.
+This component displays any metadata associated with the resource presented in a given IIIF Manifest via the `metadata` property. By default it displays metadata relevant to the Manifest, and can be customized to show only Canvas metadata or both Manifest and Canvas metadata using the following props. 
+
+From Ramp **3.2.0** onward, this component displays any `rights` and `requiredStatement` properties in either Manifest or Canvas level along with the metadata.
+
+This component reads Manifest information from the central state provided by the Contexts, therefore it needs be _always_ wrapped by `IIIFPlayer` component, which implements the state providers.
 
 If the metadata fields include any HTML tags, this component renders them accordingly displaying only the accepted HTML tags and attributes as specified in the IIIF Presentation 3.0 spec to avoid HTML or script injection attacks.
 
 From [IIIF Presentation 3.0 spec](https://iiif.io/api/presentation/3.0/#45-html-markup-in-property-values);
 - Allow HTML tags, `a`, `b`, `br`, `i`, `img`, `p`, `small`, `span`, `sub`, and `sup`
 - Disallow attributes other than `href` on the `a` tag, `src` and `alt` on the `img` tag
-- Remove all `href` attributes that start with the strings other than `http:`, `https:`, and `mailto:`.
+- Remove all `href` attributes that start with the strings other than `http:`, `https:`, and `mailto:`
 
 ---
 
