@@ -64,7 +64,7 @@ This upgrade includes the following changes to the existing components;
 
 # Upgrading from 3.1.2 to 3.2.0
 
-This upgrade includes a version bump to Video.js from `7.21.3` to `8.10.0`, which was waiting on a Video.js upgrade to `@silvermine/videojs-quality-selector`, a plugin Ramp uses. To install new Video.js version run;
+This upgrade includes a version bump to Video.js from `7.21.3` to `8.10.0`, which was waiting on a Video.js upgrade to `@silvermine/videojs-quality-selector`, a plugin Ramp uses. To install the new Video.js version, run the relevant command based on the package manager used in your application;
 ```
 yarn add video.js@8.10.0 OR npm install video.js@8.10.0
 ```
