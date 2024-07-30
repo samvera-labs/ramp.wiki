@@ -63,7 +63,7 @@ Ramp handles this use-case by displaying a message in the player space. This mes
 
 And when `AutoAdvanceToggle` is turned ON, this message is accompanied with a 10 second timer which automatically loads the next Canvas in the Manifest when the time is up.
 
-The `Previous`/`Next` buttons and the timer display was added in Ramp **3.x**.
+The `Previous`/`Next` buttons and the timer display was added in Ramp **3.2.0**.
 
 [1]: https://www.techtarget.com/whatis/definition/hot-key
 
