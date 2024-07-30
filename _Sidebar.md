@@ -16,5 +16,5 @@
 ### [Upgrade Notes](https://github.com/samvera-labs/ramp/wiki/Upgrade-Notes)
  - [2.0.0 -> 3.0.0](https://github.com/samvera-labs/ramp/wiki/Upgrade-Notes#upgrading-from-v200-to-v300)
  - [3.0.0 -> 3.1.2](https://github.com/samvera-labs/ramp/wiki/Upgrade-Notes#upgrading-from-300-to-312)
-### [Known Issues](https://github.com/samvera-labs/ramp/wiki/Known-Issues)
  - [3.1.2 -> 3.2.0](https://github.com/samvera-labs/ramp/wiki/Upgrade-Notes#upgrading-from-312-to-320)
+### [Known Issues](https://github.com/samvera-labs/ramp/wiki/Known-Issues)
