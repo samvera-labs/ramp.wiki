@@ -42,7 +42,9 @@ yarn remove videojs-hotkeys
     | ------------- | ------------- |
     | <img width="483" alt="Screenshot 2024-02-15 at 1 48 41 PM" src="https://github.com/samvera-labs/ramp/assets/1331659/4f159131-499f-4cee-9ed9-fe44cfdbf237">  | <img width="572" alt="Screenshot 2024-02-15 at 1 45 40 PM" src="https://github.com/samvera-labs/ramp/assets/1331659/cff98281-63de-48e5-8c27-d4040ba6eb91">  |
 
-# Upgrading from 3.0.0 to 3.1.0
+---
+
+# Upgrading from 3.0.0 to 3.1.2
 
 This upgrade includes the following changes to the existing components;
 
@@ -55,6 +57,34 @@ This upgrade includes the following changes to the existing components;
   - Minor bug fixes to improve usability
   - Removed strict filtering when marking structure items with media fragments ([related issue](https://github.com/samvera-labs/ramp/issues/458))
 - ### Transcript component:
-  - **_New Feature:_** Added support for displaying SRT files with playback synchronization
+  #### **_New Feature:_**
+  Added support for displaying SRT files with playback synchronization
 
+---
 
+# Upgrading from 3.1.2 to 3.2.0
+
+This upgrade includes a version bump to Video.js from `7.21.3` to `8.10.0`, which was waiting on a Video.js upgrade to `@silvermine/videojs-quality-selector`, a plugin Ramp uses. To install new Video.js version run;
+```
+yarn add video.js@8.10.0 OR npm install video.js@8.10.0
+```
+
+This upgrade includes the following changes to the existing components; 
+
+- ### IIIFPlayer component:
+  #### Props:
+  - One new prop called `emptyManifestMessage` to provide a customized message to display when a given IIIF Manifest is empty. More information can be found under the component's [documentation](https://github.com/samvera-labs/ramp/wiki/IIIFPlayer-Component#props-explained)
+
+- ### MediaPlayer component:
+  #### Props:
+  - This component has 3 new props in this version, and they are `enablePlaybackRate`, `enableTitleLink`, and `withCredentials` all of which are optional props. More information can be found under the component's [documentation](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#props-explained)
+  #### Functionality changes:
+  - For inaccessible/empty items the player now displays `previous`/`next` buttons to navigate through canvases along with a given message. More information can be found under the component's [documentation](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#inaccessible-resource-display)
+
+- ### MetadataDisplay component:
+  #### Functionality change:
+  - Added support to display both `rights` and `requiredStatement` properties under both Manifest and Canvas. They are displayed after the respective metadata block in the same component ([related issue](https://github.com/samvera-labs/ramp/issues/331))
+
+- ### Transcript component:
+  #### **_New Feature:_** 
+  A search within feature for all supported transcript file types was added to the Transcript component. More information can be found under the component's [documentation](https://github.com/samvera-labs/ramp/wiki/Transcript-Component#searching-transcripts)
