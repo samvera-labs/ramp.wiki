@@ -13,7 +13,7 @@ The following props are accepted by the `IIIFPlayer` component, while some are _
 
 - `customErrorMessage`: accepts a message to display to the user in the unlikely event of the component crashing, this has a default error message and it is _not required_. The message can include HTML markup.
 
-- `emptyManifestMessage`: accepts a message to display to the user when the given IIIF Manifest has no canvases (items) in it yet. e.g.: a playlist manifest without any items added to it yet. This has a default message and it is _not required_. The message can include HTML markup _(future release)_.
+- `emptyManifestMessage`: accepts a message to display to the user when the given IIIF Manifest has no canvases (items) in it yet. e.g.: a playlist manifest without any items added to it yet. This has a default message and it is _not required_. The message can include HTML markup (supported from Ramp **3.2.0** onward).
 
 - `startCanvasId`: accepts a valid Canvas ID that exists within the given Manifest, this can specify the Canvas to show in Ramp on initialization. This can be mapped to the [`start` property](https://iiif.io/api/presentation/3.0/#start) in a IIIF Manifest.
 
