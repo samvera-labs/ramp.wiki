@@ -7,6 +7,8 @@
 > ```
 The above error has been fixed in `@samvera/ramp@3.0.0` with the work completed in [[BUG] Auto-advancing to next Canvas](https://github.com/samvera-labs/ramp/issues/239)
 
+* In iOS versions > 17, the media doesn't fully load into iOS' native player when entered into full-screen mode without playing the media. This is a bug introduced in iOS 17 native player. A workaround this would be to either play the media in web-view without entering full-screen mode or exit full-screen mode and enter full-screen mode again to load relevant metadata into iOS' native player ([related issue](https://github.com/samvera-labs/ramp/issues/585)).
+
 ### In Transcript component
 > * SRT files are not supported as captions in Ramp 3.0.0 and will not render in the media player or in the transcript component (the media player used in Ramp, Video.js, does [not have native support for SRT](https://github.com/videojs/video.js/issues/5923)). Display support for this format will be added in a future release.
 
