@@ -13,6 +13,7 @@
    - [Searching Transcripts](https://github.com/samvera-labs/ramp/wiki/Transcript-Component#using-with-machine-generated-transcripts)
 ### [Implementation Details](https://github.com/samvera-labs/ramp/wiki/Implementation-Details)
  - [Video.js Customizations](https://github.com/samvera-labs/ramp/wiki/Video.js-Customizations)
+ - [Storing Player States](https://github.com/samvera-labs/ramp/wiki/Storing-Player-States)
 ### [Upgrade Notes](https://github.com/samvera-labs/ramp/wiki/Upgrade-Notes)
  - [2.0.0 -> 3.0.0](https://github.com/samvera-labs/ramp/wiki/Upgrade-Notes#upgrading-from-v200-to-v300)
  - [3.0.0 -> 3.1.2](https://github.com/samvera-labs/ramp/wiki/Upgrade-Notes#upgrading-from-300-to-312)
