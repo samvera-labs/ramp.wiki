@@ -2,7 +2,7 @@ When there is structural properties (`structures`) present in the IIIF manifest,
 
 ---
 
-### Props Explained
+### Props Explained (Beta)
 
 `StructuredNavigation` component accepts the following props to customize the UI when displaying collapsible structures (**beta**);
 - _showAllSectionsButton (Boolean)_: this has a default value of `false` and is _not required_. This allows to display the collapse/expand all sections button above the structure for manifests with collapsible structures.
