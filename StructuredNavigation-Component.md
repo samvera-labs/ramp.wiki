@@ -30,6 +30,8 @@ import '@samvera/ramp/dist/ramp.css';
 ```
 <img width="591" alt="Screenshot 2024-11-18 at 2 21 28 PM" src="https://github.com/user-attachments/assets/f447739d-f033-4111-bc9f-632e8dba3463">
 
+
+
 When `showAllSectionsButton` prop is turned on as follows;
 ```
 <IIIFPlayer manifestUrl=manifestUrl manifest=manifest>
