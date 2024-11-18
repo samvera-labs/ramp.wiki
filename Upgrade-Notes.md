@@ -88,3 +88,22 @@ This upgrade includes the following changes to the existing components;
 - ### Transcript component:
   #### **_New Feature:_** 
   A search within feature for all supported transcript file types was added to the Transcript component. More information can be found under the component's [documentation](https://github.com/samvera-labs/ramp/wiki/Transcript-Component#searching-transcripts)
+
+
+---
+
+# Upgrading from 3.2.0 to 3.3.0
+
+This upgrade includes a version bump to `react` and `react-dom` libraries from `17.0.1` to `18.3.1`, and major code refactor to the state management portion of the code. None of these changes breaks the general functionalities and the user interface of the components.
+The component library can still be used with `react@17.0.1` and `react-dom@17.0.1`. However, if you choose to update `react` and `react-dom` they both needs to be updated simultaneously to the same version.
+
+To upgrade ReactJS in your application, please follow the instruction on the [ReactJS' official upgrade guide](https://react.dev/blog/2022/03/08/react-18-upgrade-guide#updates-to-client-rendering-apis).
+
+This upgrade includes the following changes to the existing component(s); 
+
+- ### StructuredNavigation component:
+  #### Props:
+  - This component has 2 new props in this version, and they are `showAllSectionsButton`, and `sectionsHeading` all of which are optional props. More information can be found in the component's [documentation](https://github.com/samvera-labs/ramp/wiki/StructuredNavigation-Component#props-explained-beta)
+  #### Functionality and UI changes:
+  - Carries a new button for each section in structures to easily collapse and expand the structural content within the section
+  - A new button on top of the component to collapse and expand all collapsible structural content within structures, which can be enabled via `showAllSectionsButton` prop in the component.
