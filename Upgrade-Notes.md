@@ -94,8 +94,10 @@ This upgrade includes the following changes to the existing components;
 
 # Upgrading from 3.2.0 to 3.3.0
 
-This upgrade includes a version bump to `react` and `react-dom` libraries from `17.0.1` to `18.3.1`, and major code refactor to the state management portion of the code. None of these changes breaks the general functionalities and the user interface of the components.
-The component library can still be used with `react@17.0.1` and `react-dom@17.0.1`. However, if you choose to update `react` and `react-dom` they both needs to be updated simultaneously to the same version.
+This upgrade includes a version bump to `react` and `react-dom` libraries from `17.0.1` to `18.3.1`, and major code refactor to the state management portion of the code. 
+None of these changes breaks the general functionalities and the user interface of the components.
+
+**Important**: The component library can still be used with `react@17.0.1` and `react-dom@17.0.1`. However, if you choose to update `react` and `react-dom` they both needs to be updated simultaneously to the same version.
 
 To upgrade ReactJS in your application, please follow the instruction on the [ReactJS' official upgrade guide](https://react.dev/blog/2022/03/08/react-18-upgrade-guide#updates-to-client-rendering-apis).
 
