@@ -1,7 +1,7 @@
 ### Components
  - [AutoAdvanceToggle](https://github.com/samvera-labs/ramp/wiki/AutoAdvanceToggle-Component)
  - [IIIFPlayer](https://github.com/samvera-labs/ramp/wiki/IIIFPlayer-Component)
- - [MarkersDisplay](https://github.com/samvera-labs/ramp/wiki/MarkersDisplay-Component)
+ - [Annotation](https://github.com/samvera-labs/ramp/wiki/Annotations-Component)
  - [MediaPlayer](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component)
    - [Player hotkeys](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#player-hotkeys)
    - [Inaccessible resource display](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#inaccessible-resource-display)
