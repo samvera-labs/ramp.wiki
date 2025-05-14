@@ -109,3 +109,16 @@ This upgrade includes the following changes to the existing component(s);
   #### Functionality and UI changes:
   - Carries a new button for each section in structures to easily collapse and expand the structural content within the section
   - A new button on top of the component to collapse and expand all collapsible structural content within structures, which can be enabled via `showAllSectionsButton` prop in the component.
+
+---
+
+# Upgrading from 3.3.0 to 3.4.0 (future release)
+
+This upgrade includes following changes to existing component(s); 
+
+- ### MarkersDisplay component:
+  #### Props:
+  - This component has 2 new props in this version, and they are `displayMotivations`, and `showMoreSettings` all of which are optional props. More information can be found in the component's [documentation](https://github.com/samvera-labs/ramp/wiki/Annotations-Component#props-explained)
+  #### Feature changes:
+  - **BREAKING CHANGE**💥 Renamed the component from `MarkersDisplay` to `Annotations`
+  - Supports the display of `commenting` and `supplementing` annotations in addition to `highlighting` annotations. More information in the component's [documentation page](https://github.com/samvera-labs/ramp/wiki/Annotations-Component)
