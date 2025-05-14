@@ -23,7 +23,7 @@ An example Annotation compatible with the component looks as follows;
   }
 ```
 
-### `commenting` and `supplementing` annotations
+### `commenting` and `supplementing` annotations (_future release: V3.4.0 💥_ )
 
 These annotations are displayed similar to transcripts, in a list view with timestamp information. These annotations can either be time-range or time-point annotations, i.e. the annotation can have a start and an end time or a single time respectively in Annotation's `target` in the Manifest.
 
