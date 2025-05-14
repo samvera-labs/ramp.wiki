@@ -3,7 +3,7 @@
  - [IIIFPlayer](https://github.com/samvera-labs/ramp/wiki/IIIFPlayer-Component)
  - [Annotation](https://github.com/samvera-labs/ramp/wiki/Annotations-Component)
    - [Markers display](https://github.com/samvera-labs/ramp/wiki/Annotations-Component#highlighting-annotations)
-   - [Textual annotation display](https://github.com/samvera-labs/ramp/wiki/Annotations-Component#commenting-and-supplementing-annotations) (In next release: *V3.4.0* 💥)
+   - [Textual annotation display](https://github.com/samvera-labs/ramp/wiki/Annotations-Component#commenting-and-supplementing-annotations-future-release-v340--) (In next release: *V3.4.0* 💥)
  - [MediaPlayer](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component)
    - [Player hotkeys](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#player-hotkeys)
    - [Inaccessible resource display](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#inaccessible-resource-display)
