@@ -51,7 +51,7 @@ Guide for keyboard navigation in `StructuredNavigation` component;
   - pressing `Shift + Tab` moves the focus back to the`StructuredNavigation` container
   - pressing `Tab` moves the focus to the next UI portion on the page, in Ramp demo site this the `Details` tab next to structure
 
-### Transcript component
+### `Transcript` component
 
 This component renders the transcript cues in a list view. Each cue is displayed as an element that can be selected and clicked-on to seek the player to the respective timestamp. Therefore, it adapts the [Listbox](https://www.w3.org/WAI/ARIA/apg/patterns/listbox/) accessibility design pattern from W3C to implement keyboard navigation and accessibility. The specific mechanism implemented in the `Transcript` component for navigating the cues is [roving tabindex](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/#kbd_roving_tabindex).
 
@@ -77,3 +77,24 @@ Guide for keyboard navigation in `Transcript` component;
 
 ### `Annotations` component
 
+This component renders the annotations in a list view similarly to transcript component. Each annotation is displayed as an element that can be selected and clicked-on to seek the player to the respective timestamp. Therefore, it adapts the [Listbox](https://www.w3.org/WAI/ARIA/apg/patterns/listbox/) accessibility design pattern from W3C to implement keyboard navigation and accessibility. The specific mechanism implemented in the `Annotations` component for navigating the annotations is [roving tabindex](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/#kbd_roving_tabindex).
+
+Guide for keyboard navigation in `Annotations` component;
+- User can tab into the `Annotations` component using `Tab` key
+- Once the user tabs into the `Annotations` component, 
+  - pressing `Tab` consecutively move from from container to drop-down select menu, auto-scroll checkbox, and annotations display in order
+- When focus is on the annotation set select drop-down menu
+  - pressing either `Enter`/`Space` key toggles the drop-down menu
+  - pressing `ArrowDown`/`ArrowUp` keys opens the drop-down menu
+  - once the drop-down menu is opened pressing `ArrowDown`/`ArrowUp` allows the user to focus on each annotation set option in the list
+  - once focus is on an option pressing `Enter`/`Space` selects/un-selects the annotation set
+  - once focus is on an option pressing `Escape`/`Tab` key closes the drop-down menu
+- When focus is on the auto-scroll checkbox 
+  - pressing `Enter`/`Space` checks/unchecks auto-scroll checkbox
+  - pressing `Tab` moves the focus to the first annotation row
+- When focus is on an annotation row
+  -  pressing `Enter`/`Space` keys activates the annotation and seek the player to the annotation's timestamp
+  -  pressing `ArrowDown`/`ArrowUp` keys moves the focus to the next/previous annotation respectively
+  -  pressing `Tab` key when focused on an annotation with plain text moves focus to the next element in the tab order
+  -  pressing `Tab` key when focused on an annotation with links or show more/less button moves the focus into these links or buttons
+  -  pressing `Shift`+`Tab` keys moves the focus away from annotation row to its parent container
