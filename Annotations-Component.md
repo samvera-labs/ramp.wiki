@@ -4,7 +4,7 @@ Historically this component supported only the display of annotation with `highl
 
 ---
 
-### `highlighting` annotations
+### `TextualBody` annotations with `highlighting` motivation
 
 These annotations are displayed in a tabular format outside of the Canvas, while displaying a marker (caret) on the time-rail of the player for each Annotation at their respective timestamp. These annotations are parsed in Ramp as time-point annotations, thus always expecting a single time value in the annotation information in the Manifest.
 
@@ -23,8 +23,9 @@ An example Annotation compatible with the component looks as follows;
   }
 ```
 
-### `commenting` and `supplementing` annotations (_future release: `@samvera/ramp@v3.4.0` 💥_ )
+### Other `TextualBody` annotations (_future release: `@samvera/ramp@v3.4.0` 💥_ )
 
+Other `TextualBody` annotations with motivations `commenting`, `supplementing`, and `tagging` are displayed in this implementation.
 These annotations are displayed similar to transcripts, in a list view with timestamp information. These annotations can either be time-range or time-point annotations, i.e. the annotation can have a start and an end time or a single time respectively in Annotation's `target` in the Manifest.
 
 An example Annotation compatible would like,
