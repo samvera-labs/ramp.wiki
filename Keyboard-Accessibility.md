@@ -28,7 +28,7 @@ These keyboard interactions expected to work when a keyboard focus is not on an 
 
 ### `Annotations` component
 
-This component renders the annotations in a list view similarly to transcript component. Each annotation is displayed as an element that can be selected and clicked-on to seek the player to the respective timestamp. Therefore, it adapts the [Listbox](https://www.w3.org/WAI/ARIA/apg/patterns/listbox/) accessibility design pattern from W3C to implement keyboard navigation and accessibility. The specific mechanism implemented in the `Annotations` component for navigating the annotations is [roving tabindex](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/#kbd_roving_tabindex).
+This component renders the annotations in a list view similar to transcript component with some additional features. Each annotation is displayed as an element that can be selected and clicked-on to seek the player to the respective timestamp. Therefore, it adapts the [Listbox](https://www.w3.org/WAI/ARIA/apg/patterns/listbox/) accessibility design pattern from W3C to implement keyboard navigation and accessibility. The specific mechanism implemented in the `Annotations` component for navigating the annotations is [roving tabindex](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/#kbd_roving_tabindex).
 
 Guide for keyboard navigation in `Annotations` component;
 - User can tab into the `Annotations` component using `Tab` key
