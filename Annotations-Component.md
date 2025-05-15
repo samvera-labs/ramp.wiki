@@ -1,5 +1,5 @@
-This component renders annotations in a given Canvas, and this component was historically named `MarkersDisplay`. In Ramp `V3.4.0` it got renamed to `Annotations` as support was added to display more annotation motivations.
-Historically this component supported only the display of annotation with `highlighting` motivation. As of `V3.4.0` it supports the display of annotations with `commenting` and `supplementing` motivations.
+This component renders annotations in a given Canvas, and this component was historically named `MarkersDisplay`. In `@samvera/ramp@v3.4.0` it got renamed to `Annotations` as support was added to display more annotation motivations.
+Historically this component supported only the display of annotation with `highlighting` motivation. As of `@samvera/ramp@v3.4.0` it supports the display of annotations with `commenting` and `supplementing` motivations.
 `Annotations` component reads Manifest data from central state management provided by Contexts. Thus, it should be wrapped by context providers using `IIIFPlayer` which is the component in Ramp providing these out of the box.
 
 ---
@@ -23,7 +23,7 @@ An example Annotation compatible with the component looks as follows;
   }
 ```
 
-### `commenting` and `supplementing` annotations (_future release: V3.4.0 💥_ )
+### `commenting` and `supplementing` annotations (_future release: `@samvera/ramp@v3.4.0` 💥_ )
 
 These annotations are displayed similar to transcripts, in a list view with timestamp information. These annotations can either be time-range or time-point annotations, i.e. the annotation can have a start and an end time or a single time respectively in Annotation's `target` in the Manifest.
 
