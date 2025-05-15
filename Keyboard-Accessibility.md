@@ -10,6 +10,7 @@ Please refer to the next section for documentation on keyboard navigation shortc
 
 ### `MediaPlayer` component
 
+These keyboard accessibility shortcuts were introduced in `@samvera/ramp@v1.2.0` and has been improved since.
 The keyboard shortcuts (hot-keys) enabled for `MediaPlayer` component are as follows;
 
 List of supported hotkeys in the player are as follows;
@@ -22,6 +23,32 @@ List of supported hotkeys in the player are as follows;
 - `Right arrow` key: jump 5 seconds forward from the current time in the player
 
 These keyboard interactions expected to work when a keyboard focus is not on an actionable HTML element such as an input field, a button, etc. These hotkeys were initially implemented using `videojs-hotkeys` plugin (Ramp `V1.2.0`), and later brought into Ramp's code as a in-built feature (Ramp `V3.0.0`) to allow more flexibility for extending future keyboard navigation implementations.
+
+**NEW** 💥 Following keyboard accessibility shortcuts are introduced in `@samvera/ramp@v3.4.0` 💥 
+
+### `Annotations` component
+
+This component renders the annotations in a list view similarly to transcript component. Each annotation is displayed as an element that can be selected and clicked-on to seek the player to the respective timestamp. Therefore, it adapts the [Listbox](https://www.w3.org/WAI/ARIA/apg/patterns/listbox/) accessibility design pattern from W3C to implement keyboard navigation and accessibility. The specific mechanism implemented in the `Annotations` component for navigating the annotations is [roving tabindex](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/#kbd_roving_tabindex).
+
+Guide for keyboard navigation in `Annotations` component;
+- User can tab into the `Annotations` component using `Tab` key
+- Once the user tabs into the `Annotations` component, 
+  - pressing `Tab` consecutively move from from container to drop-down select menu, auto-scroll checkbox, and annotations display in order
+- When focus is on the annotation set select drop-down menu
+  - pressing either `Enter`/`Space` key toggles the drop-down menu
+  - pressing `ArrowDown`/`ArrowUp` keys opens the drop-down menu
+  - once the drop-down menu is opened pressing `ArrowDown`/`ArrowUp` allows the user to focus on each annotation set option in the list
+  - once focus is on an option pressing `Enter`/`Space` selects/un-selects the annotation set
+  - once focus is on an option pressing `Escape`/`Tab` key closes the drop-down menu
+- When focus is on the auto-scroll checkbox 
+  - pressing `Enter`/`Space` checks/unchecks auto-scroll checkbox
+  - pressing `Tab` moves the focus to the first annotation row
+- When focus is on an annotation row
+  -  pressing `Enter`/`Space` keys activates the annotation and seek the player to the annotation's timestamp
+  -  pressing `ArrowDown`/`ArrowUp` keys moves the focus to the next/previous annotation respectively
+  -  pressing `Tab` key when focused on an annotation with plain text moves focus to the next element in the tab order
+  -  pressing `Tab` key when focused on an annotation with links or show more/less button moves the focus into these links or buttons
+  -  pressing `Shift`+`Tab` keys moves the focus away from annotation row to its parent container
 
 ### `StructuredNavigation` component
 
@@ -74,27 +101,3 @@ Guide for keyboard navigation in `Transcript` component;
   - on any other cue, pressing `ArrowUp` key will move focus to the previous cue and pressing `ArrowDown` key will move focus to the next cue
   - pressing `Enter` key will activate the cue and seek the player to the cue's timestamp
 - To exit from the component, press `Shift+Tab`
-
-### `Annotations` component
-
-This component renders the annotations in a list view similarly to transcript component. Each annotation is displayed as an element that can be selected and clicked-on to seek the player to the respective timestamp. Therefore, it adapts the [Listbox](https://www.w3.org/WAI/ARIA/apg/patterns/listbox/) accessibility design pattern from W3C to implement keyboard navigation and accessibility. The specific mechanism implemented in the `Annotations` component for navigating the annotations is [roving tabindex](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/#kbd_roving_tabindex).
-
-Guide for keyboard navigation in `Annotations` component;
-- User can tab into the `Annotations` component using `Tab` key
-- Once the user tabs into the `Annotations` component, 
-  - pressing `Tab` consecutively move from from container to drop-down select menu, auto-scroll checkbox, and annotations display in order
-- When focus is on the annotation set select drop-down menu
-  - pressing either `Enter`/`Space` key toggles the drop-down menu
-  - pressing `ArrowDown`/`ArrowUp` keys opens the drop-down menu
-  - once the drop-down menu is opened pressing `ArrowDown`/`ArrowUp` allows the user to focus on each annotation set option in the list
-  - once focus is on an option pressing `Enter`/`Space` selects/un-selects the annotation set
-  - once focus is on an option pressing `Escape`/`Tab` key closes the drop-down menu
-- When focus is on the auto-scroll checkbox 
-  - pressing `Enter`/`Space` checks/unchecks auto-scroll checkbox
-  - pressing `Tab` moves the focus to the first annotation row
-- When focus is on an annotation row
-  -  pressing `Enter`/`Space` keys activates the annotation and seek the player to the annotation's timestamp
-  -  pressing `ArrowDown`/`ArrowUp` keys moves the focus to the next/previous annotation respectively
-  -  pressing `Tab` key when focused on an annotation with plain text moves focus to the next element in the tab order
-  -  pressing `Tab` key when focused on an annotation with links or show more/less button moves the focus into these links or buttons
-  -  pressing `Shift`+`Tab` keys moves the focus away from annotation row to its parent container
