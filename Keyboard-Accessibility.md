@@ -1,6 +1,6 @@
 Keyboard accessibility is one of the most important aspect of accessibility in web content. This provides an alternative way for users to access and navigate content on a web page when using a mouse or touch input is not feasible.
 
-Historically, Ramp has had keyboard navigation implemented in the `MediaPlayer` component as hot-keys improve usability for keyboard users. And as part of `@samvera/ramp@v3.4.0`, this feature has been extended towards other components such as `StructuredNavigation` and `Transcript`. These components adapt accessible design patterns from [W3C's patterns](https://www.w3.org/WAI/ARIA/apg/patterns/) that are relevant for their respective usage and appearance.
+Historically, Ramp has had keyboard navigation implemented in the `MediaPlayer` component as hot-keys improve usability for keyboard users. And as part of `@samvera/ramp@v4.0.0`, this feature has been extended towards other components such as `StructuredNavigation` and `Transcript`. These components adapt accessible design patterns from [W3C's patterns](https://www.w3.org/WAI/ARIA/apg/patterns/) that are relevant for their respective usage and appearance.
 
 Our goal in implementing keyboard navigation for individual components is to make it easier for a user to navigate in between components as well as within a single component. This was identified as an action item as part of an accessibility audit performed on Ramp's components in Fall 2023. Even though Ramp doesn't trap keyboard focus within a component, it can sometimes take a while for a user to reach some content on the page. For an example; when a Manifest with a longer structure is displayed in Ramp's [demo site](https://ramp.avalonmediasystem.org/) the user has to tab through every link in the structure to reach transcript content that is displayed after structure.
 
@@ -24,7 +24,12 @@ List of supported hotkeys in the player are as follows;
 
 These keyboard interactions expected to work when a keyboard focus is not on an actionable HTML element such as an input field, a button, etc. These hotkeys were initially implemented using `videojs-hotkeys` plugin (Ramp `V1.2.0`), and later brought into Ramp's code as a in-built feature (Ramp `V3.0.0`) to allow more flexibility for extending future keyboard navigation implementations.
 
-**NEW** 💥 Following keyboard accessibility shortcuts are introduced in `@samvera/ramp@v3.4.0` 💥 
+**NEW** 💥 Following keyboard accessibility shortcuts are introduced in `@samvera/ramp@v4.0.0` 💥 
+
+### `AutoAdvanceToggle` component
+
+This component is rendered as a toggle button (switch) in the UI allowing the user to turn ON/OFF auto-advance between sections in the structure. Therefore, it adapts the [Switch](https://www.w3.org/WAI/ARIA/apg/patterns/switch/examples/switch-button/) accessibility design pattern from W3C to implement keyboard navigation and accessibility.
+This implementation enables the use of both `Enter` and `Space` to toggle auto-advance with playback.
 
 ### `Annotations` component
 
