@@ -125,6 +125,7 @@ This upgrade includes the following changes to the existing component(s);
 ### Accessibility fixes
 - Use `aria-*` values for announcing player updates for screen readers (https://github.com/samvera-labs/ramp/pull/780)
 - Implement keyboard accessibility for;
+  - `AutoAdvanceToggle` component. More information can be found in the [documentation](https://github.com/samvera-labs/ramp/wiki/Keyboard-Accessibility#autoadvancetoggle-component)
   - `StructuredNavigation` component. More information can be found in the [documentation](https://github.com/samvera-labs/ramp/wiki/Keyboard-Accessibility#structurednavigation-component)
   - `Transcript` component. More information can be found in the [documentation](https://github.com/samvera-labs/ramp/wiki/Keyboard-Accessibility#transcript-component)
 
