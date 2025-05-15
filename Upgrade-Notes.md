@@ -112,13 +112,24 @@ This upgrade includes the following changes to the existing component(s);
 
 ---
 
-# Upgrading from 3.3.0 to 3.4.0 (future release)
+# Upgrading from 3.3.0 to 4.0.0 (future release)
 
-This upgrade includes following changes to existing component(s); 
+### Bug fixes
+- Fix control bar width on text zoom on iPad devices (https://github.com/samvera-labs/ramp/issues/723)
+- Retain initial seek/scrub timestamp before playback in Safari browsers (https://github.com/samvera-labs/ramp/issues/728)
+- Avoid parsing Range resources with `behavior="thumbnail-nav"` (https://github.com/samvera-labs/ramp/issues/718)
+- Turn ON `nativeTextTracks` only for browsers in devices using native iOS player (https://github.com/samvera-labs/ramp/issues/727)
+- Parse line breaks within cues in WebVTT and SRT files for transcripts (https://github.com/samvera-labs/ramp/pull/755)
+- Scroll to active structure section on playback (https://github.com/samvera-labs/ramp/issues/746)
 
-- ### MarkersDisplay component:
-  #### Props:
+### Accessibility fixes
+- Use `aria-*` values for announcing player updates for screen readers (https://github.com/samvera-labs/ramp/pull/780)
+- Implement keyboard accessibility for;
+  - `StructuredNavigation` component. More information can be found in the [documentation](https://github.com/samvera-labs/ramp/wiki/Keyboard-Accessibility#structurednavigation-component)
+  - `Transcript` component. More information can be found in the [documentation](https://github.com/samvera-labs/ramp/wiki/Keyboard-Accessibility#transcript-component)
+
+### Feature changes
+- #### MarkersDisplay component:
   - This component has 2 new props in this version, and they are `displayMotivations`, and `showMoreSettings` all of which are optional props. More information can be found in the component's [documentation](https://github.com/samvera-labs/ramp/wiki/Annotations-Component#props-explained)
-  #### Feature changes:
+  - Supports the display of annotations with `commenting`, `supplementing`, `tagging` motivations in addition to `highlighting` annotations. More information in the component's [documentation page](https://github.com/samvera-labs/ramp/wiki/Annotations-Component) NEW❗ 
   - **BREAKING CHANGE**💥 Renamed the component from `MarkersDisplay` to `Annotations`
-  - Supports the display of `commenting` and `supplementing` annotations in addition to `highlighting` annotations. More information in the component's [documentation page](https://github.com/samvera-labs/ramp/wiki/Annotations-Component)
