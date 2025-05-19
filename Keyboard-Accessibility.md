@@ -42,11 +42,12 @@ Guide for keyboard navigation in `Annotations` component;
 - When focus is on the annotation set select drop-down menu
   - pressing either `Enter`/`Space` key toggles the drop-down menu
   - pressing `ArrowDown`/`ArrowUp` keys opens the drop-down menu
+  - pressing any [printable character ](https://www.w3.org/WAI/standards-guidelines/act/rules/ffbc54/proposed/#printable-characters) key opens the drop-down menu and focuses on the first annotation set that starts with the character (if there's such an option exists)
   - once the drop-down menu is opened,
       - pressing `ArrowDown`/`ArrowUp` allows the user to focus on each annotation set option in the list
       - pressing `End` key focuses the last annotation set in the list
       - pressing `Home` key focuses the first annotation set in the list
-      - pressing any printable character key focuses the first annotation set in the list that starts with the character (if such an annotation set exists)
+      - pressing any printable character key focuses the first annotation set in the list that starts with the character (if such an option exists)
   - once focus is on an option pressing `Enter`/`Space` selects/un-selects the annotation set
   - once focus is on an option pressing `Escape`/`Tab` key closes the drop-down menu
 - When focus is on the auto-scroll checkbox 
