@@ -10,13 +10,13 @@ MediaPlayer component provides a player that facilitates playback of both audio 
 
 * _enablePIP (Boolean)_ : this has a default value of `false` and is _not required_. When this is set to `true`, it adds an icon to the player's control bar to enable Picture-In-Picture feature for the current player instance.
 
-* _enablePlaybackRate (Boolean)_ : this has a default value of `false` and is _not required_. When this is set to `true`, it adds an icon-button to the player's control bar which provides a menu to select a different playback speed for the media. The available speed options are 0.5x, 0.75x, 1x, 1.5x, and 2x. _(supported from Ramp **3.2.0** onward)_
+* _enablePlaybackRate (Boolean)_ : this has a default value of `false` and is _not required_. When this is set to `true`, it adds an icon-button to the player's control bar which provides a menu to select a different playback speed for the media. The available speed options are 0.5x, 0.75x, 1x, 1.5x, and 2x. _(supported from @samvera/ramp **3.2.0** onward)_
 
-* _enableTitleLink (Boolean)_: this has a default value of `false` and is _not required_. When this is set to `true`, it adds a title bar to the video player which displays `Manifest Label - Active Canvas Label` with an href attribute linking to the URL in the active canvas's `id`. This is a custom VideoJS component added to the VideoJS instance in Ramp. _(supported from Ramp **3.2.0** onward)_
+* _enableTitleLink (Boolean)_: this has a default value of `false` and is _not required_. When this is set to `true`, it adds a title bar to the video player which displays `Manifest Label - Active Canvas Label` with an href attribute linking to the URL in the active canvas's `id`. This is a custom VideoJS component added to the VideoJS instance in Ramp. _(supported from @samvera/ramp **3.2.0** onward)_
 
-* _withCredentials (Boolean)_: this has a default value of `false` and is _not required_. Once this is set to `true` it causes the VideoJS component to include any available `Authentication` and `Cookie` headers with [XHR requests](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/withCredentials). There are special server-side CORS requirements that go along with this option – specifically, the streaming server should include an appropriate [`Access-Control-Allow-Credentials`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Credentials) header, and a non-wildcard [`Access-Control-Allow-Origin`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Origin) specifying the server originating the request. _(supported from Ramp **3.2.0** onward)_
+* _withCredentials (Boolean)_: this has a default value of `false` and is _not required_. Once this is set to `true` it causes the VideoJS component to include any available `Authentication` and `Cookie` headers with [XHR requests](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/withCredentials). There are special server-side CORS requirements that go along with this option – specifically, the streaming server should include an appropriate [`Access-Control-Allow-Credentials`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Credentials) header, and a non-wildcard [`Access-Control-Allow-Origin`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Origin) specifying the server originating the request. _(supported from @samvera/ramp **3.2.0** onward)_
 
-* _language (String)_: this has a default value of `"en"` and is _not required_. This prop accepts a valid language code from [IANA Language Subtag registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry). If the given language code doesn't match with any of the existing language file with .json extension, Ramp defaults to English language. _(supported from Ramp **3.3.0** onward)_ 
+* _language (String)_: this has a default value of `"en"` and is _not required_. This prop accepts a valid language code from [IANA Language Subtag registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry). If the given language code doesn't match with any of the existing language file with .json extension, Ramp defaults to English language. _(supported from @samvera/ramp **3.3.0** onward)_ 
 ---
 
 ### How to use the MediaPlayer component?
@@ -64,7 +64,7 @@ Ramp handles this use-case by displaying a message in the player space. This mes
 
 And when `AutoAdvanceToggle` is turned ON, this message is accompanied with a 10 second timer which automatically loads the next Canvas in the Manifest when the time is up.
 
-The `Previous`/`Next` buttons and the timer display was added in Ramp **3.2.0**.
+The `Previous`/`Next` buttons and the timer display was added in @samvera/ramp **3.2.0**.
 
 [1]: https://www.techtarget.com/whatis/definition/hot-key
 
