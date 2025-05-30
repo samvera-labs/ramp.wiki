@@ -5,9 +5,9 @@ The following props were added to the component in `@samvera/ramp@v3.3.0` to add
 
 ### Props Explained
 
-`StructuredNavigation` component accepts the following props to customize the UI when displaying collapsible structures (**beta**);
-- _showAllSectionsButton (Boolean)_: this has a default value of `false` and is _not required_. This allows to display the collapse/expand all sections button above the structure for manifests with collapsible structures. If the given Manifest doesn't have collapsible structures, this button will not be displayed event if it's turned on via this prop.
-- _sectionsHeading (String)_: this has a default value of `Sections` and is _not required_. This allows to customize the text that is shown next to collapse/expand all sections button at the top of collapsible structures. This heading is only displayed when `showAllSectionsButton=true`.
+`StructuredNavigation` component accepts the following props to customize the UI when displaying collapsible structures;
+- _showAllSectionsButton (Boolean)_: this has a default value of `false` and is _not required_. This allows to display the collapse/expand all sections button above the structure for manifests with collapsible structures. If the given Manifest doesn't have collapsible structures, this button will not be displayed event if it's turned on via this prop. (**added in @samvera/ramp@3.3.0**)
+- _sectionsHeading (String)_: this has a default value of `Sections` and is _not required_. This allows to customize the text that is shown next to collapse/expand all sections button at the top of collapsible structures. This heading is only displayed when `showAllSectionsButton=true`, this change was introduced in **@samvera/ramp@3.3.0**.
 
 ---
 
