@@ -115,19 +115,26 @@ This upgrade includes the following changes to the existing component(s);
 # Upgrading from 3.3.0 to 4.0.0 (future release)
 
 ### Bug fixes
-- Fix control bar width on text zoom on iPad devices (https://github.com/samvera-labs/ramp/issues/723)
-- Retain initial seek/scrub timestamp before playback in Safari browsers (https://github.com/samvera-labs/ramp/issues/728)
 - Avoid parsing Range resources with `behavior="thumbnail-nav"` (https://github.com/samvera-labs/ramp/issues/718)
+- Fix control bar width on text zoom on iPad devices (https://github.com/samvera-labs/ramp/issues/723)
+- Text zoom not uniform across Ramp components (https://github.com/samvera-labs/ramp/issues/724)
 - Turn ON `nativeTextTracks` only for browsers in devices using native iOS player (https://github.com/samvera-labs/ramp/issues/727)
-- Parse line breaks within cues in WebVTT and SRT files for transcripts (https://github.com/samvera-labs/ramp/pull/755)
+- Retain initial seek/scrub timestamp before playback in Safari browsers (https://github.com/samvera-labs/ramp/issues/728)
+- Alignment issues causing visual artifacts for video player (https://github.com/samvera-labs/ramp/issues/734)
 - Scroll to active structure section on playback (https://github.com/samvera-labs/ramp/issues/746)
+- Display line breaks within cues in transcript component (https://github.com/samvera-labs/ramp/issues/750)
+- Parse line breaks within cues in WebVTT and SRT files for transcripts (https://github.com/samvera-labs/ramp/pull/755)
+- Check player is not null before player.trigger('resize') (https://github.com/samvera-labs/ramp/pull/760)
+- Use showNotes prop in transcript search to filter cues (https://github.com/samvera-labs/ramp/pull/773)
+- Structure links in later sections re-setting playhead on Canvas change (https://github.com/avalonmediasystem/avalon/issues/6264)
 
 ### Accessibility fixes
-- Use `aria-*` values for announcing player updates for screen readers (https://github.com/samvera-labs/ramp/pull/780)
 - Implement keyboard accessibility for;
-  - `AutoAdvanceToggle` component. More information can be found in the [documentation](https://github.com/samvera-labs/ramp/wiki/Keyboard-Accessibility#autoadvancetoggle-component)
-  - `StructuredNavigation` component. More information can be found in the [documentation](https://github.com/samvera-labs/ramp/wiki/Keyboard-Accessibility#structurednavigation-component)
-  - `Transcript` component. More information can be found in the [documentation](https://github.com/samvera-labs/ramp/wiki/Keyboard-Accessibility#transcript-component)
+  - `AutoAdvanceToggle` component. More information can be found in the [documentation](https://github.com/samvera-labs/ramp/wiki/Keyboard-Accessibility#autoadvancetoggle-component) ([related issue](https://github.com/samvera-labs/ramp/issues/796)).
+  - `StructuredNavigation` component. More information can be found in the [documentation](https://github.com/samvera-labs/ramp/wiki/Keyboard-Accessibility#structurednavigation-component) ([related issue](https://github.com/samvera-labs/ramp/issues/766)).
+    - Use `aria-*` values for announcing player updates for screen readers (https://github.com/samvera-labs/ramp/pull/780)
+    - Change anchor tags used in structure links (https://github.com/samvera-labs/ramp/issues/767)
+  - `Transcript` component. More information can be found in the [documentation](https://github.com/samvera-labs/ramp/wiki/Keyboard-Accessibility#transcript-component) ([related issue](https://github.com/samvera-labs/ramp/issues/765)).
 
 ### Feature changes
 - #### MarkersDisplay component:
