@@ -112,7 +112,7 @@ This upgrade includes the following changes to the existing component(s);
 
 ---
 
-# Upgrading from 3.3.0 to 4.0.0 (future release)
+# Upgrading from 3.3.0 to 4.0.0
 
 ### Bug fixes
 - Avoid parsing Range resources with `behavior="thumbnail-nav"` (https://github.com/samvera-labs/ramp/issues/718)
