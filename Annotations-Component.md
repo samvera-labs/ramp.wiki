@@ -4,6 +4,19 @@ Historically this component supported only the display of annotation with `highl
 
 ---
 
+### Props Explained
+There are 2 props the component accepts to adjust the display according to the user preference;
+
+* _showHeading (Boolean)_: this has a default value of `true` and is _not required_. This enables to hide the `Details` heading on top of the component allowing to customize the user interface.
+
+* _headingText (String)_: this has a default value of `Markers` and is _not required_. This value is used in the heading of the component, and enables to customize the text.
+
+* _displayMotivations (Array<String>)_: accepts an Array including a list of [supported motivations](https://iiif.io/api/presentation/3.0/#values-for-motivation) for Annotation type resources in IIIF Presentation 3.0 spec, which has a default value of `[]` in which case will display annotations with motivations `'supplementing'/'commenting'/'tagging'` related to the Canvas and is _not required_. For playlist manifests, Ramp sets this value to `['highlighting']` overwriting any given set of values as this component is intented to markers in playlists. **Introduced in `@samvera/ramp@v4.0.0`**
+
+* _showMoreSettings (Object)_: accepts a JSON object value, which has a default value of `{ enableShowMore: false, textLineLimit: 6 }` and is _not required_. When configured, it truncates lengthy texts in annotations only displaying given `textLineLimit` number of lines along with a `Show more` button, which user can click to show/hide the rest of the annotation text. If the prop is initialized partially, Ramp applies default prop values to the rest of properties. **Since the words are not getting broken in the middle in the display, sometimes the lines shown could be +/- 1 of the given `textLineLimit` value** **Introduced in `@samvera/ramp@v4.0.0`**
+
+---
+
 ### `TextualBody` annotations with `highlighting` motivation
 
 These annotations are displayed in a tabular format outside of the Canvas, while displaying a marker (caret) on the time-rail of the player for each Annotation at their respective timestamp. These annotations are parsed in Ramp as time-point annotations, thus always expecting a single time value in the annotation information in the Manifest.
@@ -54,19 +67,6 @@ An example Annotation compatible would like,
 Additionally, any `TextualBody` type information in `body` property with `"purpose": "tagging"` are rendered as tags next to the timestamp information in the display. The above Annotation will be displayed as follows;
 
 <img width="410" alt="Screenshot 2025-05-14 at 3 01 16 PM" src="https://github.com/user-attachments/assets/a5306d24-1400-40d5-a957-4c3ceb55902d" />
-
----
-
-### Props Explained
-There are 2 props the component accepts to adjust the display according to the user preference;
-
-* _showHeading (Boolean)_: this has a default value of `true` and is _not required_. This enables to hide the `Details` heading on top of the component allowing to customize the user interface.
-
-* _headingText (String)_: this has a default value of `Markers` and is _not required_. This value is used in the heading of the component, and enables to customize the text.
-
-* _displayMotivations (Array<String>)_: accepts an Array including a list of [supported motivations](https://iiif.io/api/presentation/3.0/#values-for-motivation) for Annotation type resources in IIIF Presentation 3.0 spec, which has a default value of `[]` in which case will display annotations with motivations `'supplementing'/'commenting'/'tagging'` related to the Canvas and is _not required_. For playlist manifests, Ramp sets this value to `['highlighting']` overwriting any given set of values as this component is intented to markers in playlists. **Introduced in `@samvera/ramp@v4.0.0`**
-
-* _showMoreSettings (Object)_: accepts a JSON object value, which has a default value of `{ enableShowMore: false, textLineLimit: 6 }` and is _not required_. When configured, it truncates lengthy texts in annotations only displaying given `textLineLimit` number of lines along with a `Show more` button, which user can click to show/hide the rest of the annotation text. If the prop is initialized partially, Ramp applies default prop values to the rest of properties. **Since the words are not getting broken in the middle in the display, sometimes the lines shown could be +/- 1 of the given `textLineLimit` value** **Introduced in `@samvera/ramp@v4.0.0`**
 
 ---
 
