@@ -12,8 +12,8 @@ Since this component is disconnected from the central state management system, i
     * _items (Array)_: a list of transcript files for the relevant Canvases. Each item has a,
         * _title (String)_: the name of the transcript file to appear on the select menu. This is used as the filename when downloading the file
         * _url (URL)_: url of the transcript file.
-* _manifestUrl (URL)_: URL of the IIIF Manifest used with the player pointed by the `playerID` prop. `Supplementing` annotations within the Manifest for each Canvas are parsed into a list of transcripts by the component (added support in Ramp **3.0.0**)
-* _showNotes (Boolean)_: this has a default value of `false` and it is _not required_. This enables turn ON/OFF the display of `NOTE` comments in SRT/VTT timed-text transcripts (added support in Ramp **3.2.0**)
+* _manifestUrl (URL)_: URL of the IIIF Manifest used with the player pointed by the `playerID` prop. `Supplementing` annotations within the Manifest for each Canvas are parsed into a list of transcripts by the component _(support from @samvera/ramp **3.0.0** onward)_
+* _showNotes (Boolean)_: this has a default value of `false` and it is _not required_. This enables turn ON/OFF the display of `NOTE` comments in SRT/VTT timed-text transcripts. _(support from @samvera/ramp **3.2.0** onward)_
 
 ** __Either `manifestUrl` or `transcripts` is REQUIRED in the props. If both props are given then `transcripts` prop takes *precedence* over `manifestUrl`__.
 
@@ -151,7 +151,7 @@ In both cases, the component strips the `(machine generated)` text from the labe
 
 ### Searching transcripts
 
-This search within feature is added in version **3.2.0** of Ramp, which enables searching text within a given supported transcript in the Transcript component.
+This search within feature is added in **@samvera/ramp@v3.2.0**, which enables searching text within a given supported transcript in the Transcript component.
 
 This was designed and developed by Patrick Lienau at [Thirdwave, LLC](https://www.thirdwavellc.com/) as a JavaScript search, which was later extended to support content search. This search feature enables searching the transcript as the user is typing-in the query and displaying the matches promptly.
 
