@@ -1,6 +1,6 @@
 This component displays any metadata associated with the resource presented in a given IIIF Manifest via the `metadata` property. By default it displays metadata relevant to the Manifest, and can be customized to show only Canvas metadata or both Manifest and Canvas metadata using the following props. 
 
-From Ramp **3.2.0** onward, this component displays any `rights` and `requiredStatement` properties in either Manifest or Canvas level along with the metadata.
+From **@samvera/ramp@v3.2.0** onward, this component displays any `rights` and `requiredStatement` properties in either Manifest or Canvas level along with the metadata.
 
 This component reads Manifest information from the central state provided by the Contexts, therefore it needs be _always_ wrapped by `IIIFPlayer` component, which implements the state providers.
 
