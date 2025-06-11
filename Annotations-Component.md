@@ -36,7 +36,7 @@ An example Annotation compatible with the component looks as follows;
   }
 ```
 
-### Other `TextualBody` annotations (_future release: `@samvera/ramp@v4.0.0` 💥_ )
+### Other `TextualBody` annotations (_latest release: `@samvera/ramp@v4.0.0` 💥_ )
 
 Other `TextualBody` annotations with motivations `commenting`, `supplementing`, and `tagging` are displayed in this implementation.
 These annotations are displayed similar to transcripts, in a list view with timestamp information. These annotations can either be time-range or time-point annotations, i.e. the annotation can have a start and an end time or a single time respectively in Annotation's `target` in the Manifest.
