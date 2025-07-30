@@ -14,6 +14,7 @@ Since this component is disconnected from the central state management system, i
         * _url (URL)_: url of the transcript file.
 * _manifestUrl (URL)_: URL of the IIIF Manifest used with the player pointed by the `playerID` prop. `Supplementing` annotations within the Manifest for each Canvas are parsed into a list of transcripts by the component _(support from @samvera/ramp **3.0.0** onward)_
 * _showNotes (Boolean)_: this has a default value of `false` and it is _not required_. This enables turn ON/OFF the display of `NOTE` comments in SRT/VTT timed-text transcripts. _(support from @samvera/ramp **3.2.0** onward)_
+* _showMetadata (Boolean)_: this has a default value of `false` and it is _not required_. This enables to turn ON/OFF display of [FADGI guidelines](https://www.digitizationguidelines.gov/guidelines/FADGI_WebVTT_embed_guidelines_v0.1_2024-04-18.pdf) compliant embedded metadata in the header of a given WebVTT file. _(support from **@samvera/ramp@4.0.1**)_
 
 ** __Either `manifestUrl` or `transcripts` is REQUIRED in the props. If both props are given then `transcripts` prop takes *precedence* over `manifestUrl`__.
 
