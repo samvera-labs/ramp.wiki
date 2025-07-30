@@ -141,3 +141,23 @@ This upgrade includes the following changes to the existing component(s);
   - This component has 2 new props in this version, and they are `displayMotivations`, and `showMoreSettings` all of which are optional props. More information can be found in the component's [documentation](https://github.com/samvera-labs/ramp/wiki/Annotations-Component#props-explained)
   - Supports the display of annotations with `commenting`, `supplementing`, `tagging` motivations in addition to `highlighting` annotations. More information in the component's [documentation page](https://github.com/samvera-labs/ramp/wiki/Annotations-Component) NEW❗ 
   - **BREAKING CHANGE**💥 Renamed the component from `MarkersDisplay` to `Annotations`
+
+---
+
+# Upgrading from 4.0.0 to 4.0.1
+
+### Feature changes
+- #### Transcript component:
+    - 1 new prop added to turn ON/OFF display of metadata block at the top of a WEBVTT file in the component. More information can be found in the [documentation](https://github.com/samvera-labs/ramp/wiki/Transcript-Component)
+## Bug Fixes
+* Round time to milliseconds for accurate time calculations by @Dananji in https://github.com/samvera-labs/ramp/pull/835
+* Remove timespan sorting in structured nav by @Dananji in https://github.com/samvera-labs/ramp/pull/842
+* Scope and fix SVG CSS by @Dananji in https://github.com/samvera-labs/ramp/pull/843
+* Change WebVTT validation to allow files with embedded metadata by @Dananji in https://github.com/samvera-labs/ramp/pull/844
+* Browser determined download for files tab by @cjcolvar in https://github.com/samvera-labs/ramp/pull/849
+* Remove untimed search hits and preserve inline styling for search within by @Dananji in https://github.com/samvera-labs/ramp/pull/852
+* Fix shift+tab behavior in annotations and transcript components by @masaball in https://github.com/samvera-labs/ramp/pull/856
+
+## Accessibility Fixes
+* Implement sectioning elements/landmark roles for page navigation by @Dananji in https://github.com/samvera-labs/ramp/pull/827
+* Fix a11y issues around structure and markers form by @Dananji in https://github.com/samvera-labs/ramp/pull/834
