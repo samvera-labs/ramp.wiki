@@ -144,7 +144,7 @@ This upgrade includes the following changes to the existing component(s);
 
 ---
 
-# Upgrading from 4.0.0 to 4.0.1
+# Upgrading from 4.0.0 to 4.0.1 -> 4.0.2
 
 ### Feature changes
 - #### Transcript component:
@@ -161,3 +161,4 @@ This upgrade includes the following changes to the existing component(s);
 ## Accessibility Fixes
 * Implement sectioning elements/landmark roles for page navigation by @Dananji in https://github.com/samvera-labs/ramp/pull/827
 * Fix a11y issues around structure and markers form by @Dananji in https://github.com/samvera-labs/ramp/pull/834
+* Fix voiceover and a11y for cues in transcripts & annotations by @Dananji in https://github.com/samvera-labs/ramp/pull/859 -> **4.0.2**
