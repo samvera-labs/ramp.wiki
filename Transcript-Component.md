@@ -1,4 +1,4 @@
-Renders transcript data related to the A/V content. This component is implemented in a different way than the other components, so that it can be used independent of the `IIIFPlayer` component. In other words, this is not connected to the central state management system.
+Renders transcript data presented as `"supplementing"` annotations in the Canvas related to the A/V content. This component is implemented in a different way than the other components, so that it can be used independent of the `IIIFPlayer` component. In other words, this is not connected to the central state management system.
 
 ---
 
