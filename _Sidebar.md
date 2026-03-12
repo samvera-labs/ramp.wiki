@@ -7,7 +7,7 @@
  - [MediaPlayer](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component)
    - [Player hotkeys](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#player-hotkeys)
    - [Inaccessible resource display](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#inaccessible-resource-display)
-   - [Forced Text Tracks](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#forced-text-tracks-as-subtitlescaptions)
+   - [Forced Text Tracks](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#forced-text-tracks-as-subtitlescaptions) (_next release 🚀_ )
  - [MetadataDisplay](https://github.com/samvera-labs/ramp/wiki/MetadataDisplay-Component)
  - [StructuredNavigation](https://github.com/samvera-labs/ramp/wiki/StructuredNavigation-Component)
  - [SupplementalFiles](https://github.com/samvera-labs/ramp/wiki/SupplementalFiles-Component)
