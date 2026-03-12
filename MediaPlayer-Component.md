@@ -94,7 +94,7 @@ Ramp parser can identify these type of forced subtitle/caption text-tracks in th
   }
 ]
 ```
-Ramp uses the browser's `localStorage` to store user's preference for turning captions/subtitles ON/OFF. This is stored as a boolean flag with the key `startCaptioned`, and toggled when the user turn ON/OFF subtitles/captions in the player.
+Ramp uses the browser's `localStorage` to store user's preference for turning captions/subtitles ON/OFF. This is stored as a boolean flag with the key `startCaptioned`, and toggled when the user turn ON/OFF subtitles/captions in the player. Read more on saved player states [here](https://github.com/samvera-labs/ramp/wiki/Storing-Player-States).
 
 This value is toggled only when the user interacts with the subtitles/captions menu to turn ON/OFF subtitles/captions.
 
@@ -103,10 +103,6 @@ When there is a forced subtitle/caption text-track in a Canvas, Ramp auto-enable
 The following short-clip shows how Ramp auto-enables a forced subtitle/caption when a captions are turned off in the user's browser `localStorage`.
 
 https://github.com/user-attachments/assets/32118949-c4a4-4736-88db-02b389e5f19e
-
-
-
-
 
 [1]: https://www.techtarget.com/whatis/definition/hot-key
 [2]: https://en.wikipedia.org/wiki/Subtitles#Categories
