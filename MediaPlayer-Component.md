@@ -66,5 +66,47 @@ And when `AutoAdvanceToggle` is turned ON, this message is accompanied with a 10
 
 The `Previous`/`Next` buttons and the timer display was added in @samvera/ramp **3.2.0**.
 
-[1]: https://www.techtarget.com/whatis/definition/hot-key
+### Forced Text Tracks as Subtitles/Captions
 
+> Forced subtitles/captions are common on movies and only provide subtitles when the characters speak a foreign or alien language, or a sign, flag, or other text in a scene is not translated in the localization and dubbing process. <sup>[2]</sup>
+
+Ramp parser can identify these type of forced subtitle/caption text-tracks in the `supplementing` annotations by `[forced]` text in the Annotation's `label` property. Then auto-enable the forced caption in the player even when the user has subtitles/captions turned off. Annotation for a forced subtitle/caption can look as follows in the Manifest,
+
+```
+"annotations": [
+  {
+    "id": "https://.../lunchroom_manners/canvas/1/page/2",
+    "type": "AnnotationPage",
+    "items": [
+      {
+        "id": "https://.../lunchroom_manners/canvas/1/annotation/webvtt",
+        "type": "Annotation",
+        "motivation": "supplementing",
+        "body": {
+          "id": "https://.../lunchroom_manners/lunchroom_manners.vtt",
+          "type": "Text",
+          "format": "text/vtt",
+          "label": { "en": [ "WebVTT Transcript [forced]" ] }
+        },
+        "target": "https://.../lunchroom_manners/canvas/1"
+      }
+    ]
+  }
+]
+```
+Ramp uses the browser's `localStorage` to store user's preference for turning captions/subtitles ON/OFF. This is stored as a boolean flag with the key `startCaptioned`, and toggled when the user turn ON/OFF subtitles/captions in the player.
+
+This value is toggled only when the user interacts with the subtitles/captions menu to turn ON/OFF subtitles/captions.
+
+When there is a forced subtitle/caption text-track in a Canvas, Ramp auto-enables the forced text track overriding the behavior specified by this flag. This auto-enabling of the forced text-track doesn't toggle the `startCaptioned` flag in the `localStorage`.
+
+The following short-clip shows how Ramp auto-enables a forced subtitle/caption when a captions are turned off in the user's browser `localStorage`.
+
+https://github.com/user-attachments/assets/32118949-c4a4-4736-88db-02b389e5f19e
+
+
+
+
+
+[1]: https://www.techtarget.com/whatis/definition/hot-key
+[2]: https://en.wikipedia.org/wiki/Subtitles#Categories
