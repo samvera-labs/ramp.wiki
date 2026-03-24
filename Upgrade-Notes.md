@@ -162,3 +162,49 @@ This upgrade includes the following changes to the existing component(s);
 * Implement sectioning elements/landmark roles for page navigation by @Dananji in https://github.com/samvera-labs/ramp/pull/827
 * Fix a11y issues around structure and markers form by @Dananji in https://github.com/samvera-labs/ramp/pull/834
 * Fix voiceover and a11y for cues in transcripts & annotations by @Dananji in https://github.com/samvera-labs/ramp/pull/859 -> **4.0.2**
+
+
+# Upgrading from 4.0.x to 5.0.0
+
+This upgrade includes breaking changes to React version requirements, the build system, and VideoJS dependency management.
+
+### Breaking Changes💥
+
+- **React 19 required**: This version drops support for React 17 and React 18. Both `react` and `react-dom` must be upgraded to `^19.0.0` before installing `@samvera/ramp@5.0.0`. To upgrade ReactJS in your application, please follow the instructions on the [ReactJS official upgrade guide](https://react.dev/blog/2025/04/05/react-19-upgrade-guide) ([related issue](https://github.com/samvera-labs/ramp/issues/638))
+
+- **VideoJS is now bundled**: `video.js` is no longer a peer dependency — it is bundled directly into the library. After upgrading, remove it from your application dependencies:
+  ```
+  yarn remove video.js
+  npm uninstall video.js
+  ```
+
+- **Build system migrated to Vite**: The library is now built using Vite in library mode (previously Rollup). This makes no difference to consumers as the bundle output filenames remain the same (`ramp.esm.js`, `ramp.cjs.js`, `ramp.umd.js`, `ramp.css`) ([related issue](https://github.com/samvera-labs/ramp/issues/837))
+
+### New Features
+- Add show more/less functionality to transcript cues ([related issue](https://github.com/samvera-labs/ramp/issues/841))
+- Add fallback strategy for source selection ([related issue](https://github.com/samvera-labs/ramp/issues/872))
+- Display player controls in error state ([related issue](https://github.com/samvera-labs/ramp/issues/878))
+- Sort markers chronologically on load and updates ([related issue](https://github.com/samvera-labs/ramp/issues/897))
+- Auto-enable forced text tracks (captions). Read more in [documentation](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#forced-text-tracks-as-subtitlescaptions) ([related issue](https://github.com/samvera-labs/ramp/issues/906))
+
+### Bug Fixes
+- Fix search highlights for searches with punctuation in untimed transcripts ([related issue](https://github.com/samvera-labs/ramp/issues/853))
+- Disregard clicked timespan when highlighting timespans ([related issue](https://github.com/samvera-labs/ramp/issues/848))
+- Set player time accurately when switching between canvases ([related issue](https://github.com/avalonmediasystem/avalon/issues/6531))
+- Display inline supplementing annotations in the Transcript component ([related issue](https://github.com/samvera-labs/ramp/issues/857))
+- Change language in collapse/expand button and heading in structure nav ([related issue](https://github.com/avalonmediasystem/avalon/issues/6532))
+- Fix structure nav for multi-sectioned IA manifests ([related issue](https://github.com/samvera-labs/ramp/issues/818))
+- Fix indefinite loading spinner in transcripts tab ([related issue](https://github.com/avalonmediasystem/avalon/issues/6608))
+- Fix missing label parsing in annotations ([related issue](https://github.com/samvera-labs/ramp/issues/879))
+- Fix MIME type for resources ([related issue](https://github.com/samvera-labs/ramp/issues/880))
+- Fix transcript/annotation sync with playback for multi-source Canvas ([related issue](https://github.com/samvera-labs/ramp/issues/884))
+- Fix caption synchronization for multi-source canvases across all browsers ([related issue](https://github.com/samvera-labs/ramp/issues/892))
+- Fix close/expand behavior for cookbook ToC recipes (https://github.com/samvera-labs/ramp/pull/865)
+
+### Improvements
+- Remove deprecation warnings in build logs (https://github.com/samvera-labs/ramp/pull/866)
+- Adjust the big-play-button sizing in video player ([related issue](https://github.com/samvera-labs/ramp/pull/871))
+- Fix layout shift for vertical scrollbar appearance ([related issue](https://github.com/samvera-labs/ramp/issues/808))
+- Change markers table to a table layout ([related issue](https://github.com/samvera-labs/ramp/pull/900))
+- Test on latest node versions by @cjcolvar in https://github.com/samvera-labs/ramp/pull/909
+- Replace `sanitize-html` with `dompurify` for HTML sanitization ([related issue](https://github.com/samvera-labs/ramp/pull/912))
