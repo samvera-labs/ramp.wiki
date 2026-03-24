@@ -24,5 +24,6 @@
  - [3.2.0 -> 3.3.0](https://github.com/samvera-labs/ramp/wiki/Upgrade-Notes#upgrading-from-320-to-330)
  - [3.3.0 -> 4.0.0](https://github.com/samvera-labs/ramp/wiki/Upgrade-Notes#upgrading-from-330-to-400)
  - [4.0.0 -> 4.0.2](https://github.com/samvera-labs/ramp/wiki/Upgrade-Notes#upgrading-from-400-to-401---402)
+ - [4.0.x -> 5.0.0](https://github.com/samvera-labs/ramp/wiki/Upgrade-Notes#upgrading-from-40x-to-500)
 ### [Keyboard Accessibility](https://github.com/samvera-labs/ramp/wiki/Keyboard-Accessibility)
 ### [Known Issues](https://github.com/samvera-labs/ramp/wiki/Known-Issues)
