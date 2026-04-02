@@ -17,6 +17,8 @@ MediaPlayer component provides a player that facilitates playback of both audio 
 * _withCredentials (Boolean)_: this has a default value of `false` and is _not required_. Once this is set to `true` it causes the VideoJS component to include any available `Authentication` and `Cookie` headers with [XHR requests](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/withCredentials). There are special server-side CORS requirements that go along with this option – specifically, the streaming server should include an appropriate [`Access-Control-Allow-Credentials`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Credentials) header, and a non-wildcard [`Access-Control-Allow-Origin`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Origin) specifying the server originating the request. _(supported from @samvera/ramp **3.2.0** onward)_
 
 * _language (String)_: this has a default value of `"en"` and is _not required_. This prop accepts a valid language code from [IANA Language Subtag registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry). If the given language code doesn't match with any of the existing language file with .json extension, Ramp defaults to English language. _(supported from @samvera/ramp **3.3.0** onward)_ 
+
+* _resumeCache (Object)_: this has a default value of `{ enable: false, ttlDays: 30, maxItems: 200 }` and is _not required_. When `resumeCache.enable` is set to `true`, the player saves and restores the playback position for each Canvas using the browser's `localStorage`. The `ttlDays` property sets how many days a saved position is retained before expiring, and `maxItems` limits the number of Canvas positions stored using an LRU eviction strategy. When `resumeCache.enable` is set to `false`, any previously saved positions are cleared from storage. If the prop is initialized partially, Ramp applies default prop values to the rest of the properties. (**support from `@samvera/ramp@5.1.0`**)
 ---
 
 ### How to use the MediaPlayer component?
@@ -66,11 +68,12 @@ And when `AutoAdvanceToggle` is turned ON, this message is accompanied with a 10
 
 The `Previous`/`Next` buttons and the timer display was added in @samvera/ramp **3.2.0**.
 
-### Forced Text Tracks as Subtitles/Captions
+### Forced TextTracks as subtitles/captions
 
 > Forced subtitles/captions are common on movies and only provide subtitles when the characters speak a foreign or alien language, or a sign, flag, or other text in a scene is not translated in the localization and dubbing process. <sup>[2]</sup>
 
-Ramp parser can identify these type of forced subtitle/caption text-tracks in the `supplementing` annotations by `[forced]` text in the Annotation's `label` property. Then auto-enable the forced caption in the player even when the user has subtitles/captions turned off. Annotation for a forced subtitle/caption can look as follows in the Manifest,
+Ramp parser can identify these type of forced subtitle/caption text-tracks in the `supplementing` annotations by `[forced]` text in the Annotation's `label` property. Then auto-enable the forced caption in the player even when the user has subtitles/captions turned off. This feature is enabled in Ramp from **`@samvera/ramp v5.0.0`** onwards.
+Annotation for a forced subtitle/caption can look as follows in the Manifest,
 
 ```
 "annotations": [
@@ -103,6 +106,17 @@ When there is a forced subtitle/caption text-track in a Canvas, Ramp auto-enable
 The following short-clip shows how Ramp auto-enables a forced subtitle/caption when a captions are turned off in the user's browser `localStorage`.
 
 https://github.com/user-attachments/assets/32118949-c4a4-4736-88db-02b389e5f19e
+
+### Resume playback
+
+When the `resumeCache` prop (read more above) is enabled, the player automatically saves the current playback position as a user watches the media. If the user navigates away mid-playback and returns to the same item at a later time, the user is presented with an option to resume playback from the saved position using this saved information.
+
+<img width="831" height="472" alt="Screenshot 2026-04-01 at 2 42 47 PM" src="https://github.com/user-attachments/assets/673f72a8-3392-4be7-93be-5662d856dcd7" />
+
+The saved position expires after a configurable number of days and is cleared automatically when the media ends or restarted from the beginning.
+This feature uses the browser's `localStorage` and creates an entry for each Canvas that is played and saved in an array with the key `playbackPositions`. 
+The array is designed as an LRU cache with a configurable max capacity.
+
 
 [1]: https://www.techtarget.com/whatis/definition/hot-key
 [2]: https://en.wikipedia.org/wiki/Subtitles#Categories
