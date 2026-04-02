@@ -116,7 +116,7 @@ When the `resumeCache` prop (read more above) is enabled, the player automatical
 The saved position expires after a configurable number of days and is cleared automatically when the media ends or restarted from the beginning.
 This feature uses the browser's `localStorage` and creates an entry for each Canvas that is played and saved in an array with the key `playbackPositions`. 
 The array is designed as an LRU cache with a configurable max capacity.
-
+This feature is enabled in Ramp from **`@samvera/ramp v5.1.0`** onwards.
 
 [1]: https://www.techtarget.com/whatis/definition/hot-key
 [2]: https://en.wikipedia.org/wiki/Subtitles#Categories
