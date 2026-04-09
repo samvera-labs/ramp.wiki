@@ -115,12 +115,13 @@ Any information in `start` [property](https://iiif.io/api/presentation/3.0/#star
 - when a starting Canvas is specified, Ramp checks if the saved playback position corresponds to the starting Canvas. If it is then, display resume modal. Otherwise load the starting Canvas into the player and do not display the resume modal
 - when a starting time is specified, Ramp skips the resume modal entirely and respect the user specified start time
 
-For multi-Canvas Manifest,
-<img width="861" height="916" alt="Screenshot 2026-04-08 at 4 03 47 PM" src="https://github.com/user-attachments/assets/2b4d3678-01c0-4210-bb34-fda094a99080" />
-
+<img width="861" height="916" alt="Ramp loads the saved Canvas and display a message" src="https://github.com/user-attachments/assets/2b4d3678-01c0-4210-bb34-fda094a99080" />
 
 The saved position expires after a configurable number of days and is cleared automatically when the media ends or restarted from the beginning.
-This feature uses the browser's `localStorage` and creates an entry for each Manifest, with the information from the last played Canvas. This is saved as an array with the key `playbackPositions` in `localStorage`. The array is designed as an LRU cache with a configurable max capacity. This feature is enabled in Ramp from **`@samvera/ramp v5.1.0`** onwards.
+
+This feature uses the browser's `localStorage` and creates an entry for each Manifest, with the information from the last played Canvas. This is saved in a bounded array with the key `playbackPositions` in `localStorage`. The array is designed as an LRU cache with a configurable max capacity. 
+
+This feature is enabled in Ramp from **`@samvera/ramp v5.1.0`** onwards.
 
 
 [1]: https://www.techtarget.com/whatis/definition/hot-key
