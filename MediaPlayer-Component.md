@@ -109,14 +109,5 @@ https://github.com/user-attachments/assets/32118949-c4a4-4736-88db-02b389e5f19e
 
 ### Resume playback
 
-When the `resumeCache` prop (read more above) is enabled, the player automatically saves the current playback position as a user watches the media. If the user navigates away mid-playback and returns to the same item at a later time, the user is presented with an option to resume playback from the saved position using this saved information.
-
-<img width="831" height="472" alt="Screenshot 2026-04-01 at 2 42 47 PM" src="https://github.com/user-attachments/assets/673f72a8-3392-4be7-93be-5662d856dcd7" />
-
-The saved position expires after a configurable number of days and is cleared automatically when the media ends or restarted from the beginning.
-This feature uses the browser's `localStorage` and creates an entry for each Canvas that is played and saved in an array with the key `playbackPositions`. 
-The array is designed as an LRU cache with a configurable max capacity.
-This feature is enabled in Ramp from **`@samvera/ramp v5.1.0`** onwards.
-
 [1]: https://www.techtarget.com/whatis/definition/hot-key
 [2]: https://en.wikipedia.org/wiki/Subtitles#Categories
