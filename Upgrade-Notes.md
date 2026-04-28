@@ -163,6 +163,7 @@ This upgrade includes the following changes to the existing component(s);
 * Fix a11y issues around structure and markers form by @Dananji in https://github.com/samvera-labs/ramp/pull/834
 * Fix voiceover and a11y for cues in transcripts & annotations by @Dananji in https://github.com/samvera-labs/ramp/pull/859 -> **4.0.2**
 
+---
 
 # Upgrading from 4.0.x to 5.0.0
 
@@ -208,3 +209,21 @@ This upgrade includes breaking changes to React version requirements, the build 
 - Change markers table to a table layout ([related issue](https://github.com/samvera-labs/ramp/pull/900))
 - Test on latest node versions by @cjcolvar in https://github.com/samvera-labs/ramp/pull/909
 - Replace `sanitize-html` with `dompurify` for HTML sanitization ([related issue](https://github.com/samvera-labs/ramp/pull/912))
+
+---
+
+# Upgrading from 5.0.0 to 5.1.0
+
+### New Features
+- #### MediaPlayer component:
+  - AD support via additional text-tracks. More information in the [documentation](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#audio-description-ad-support)
+  - Resume playback support. More information in the [documentation](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#resume-playback). This feature is enabled via a new prop named `resumeCache`, which uses `localStorage` to cache incomplete playback positions for each Manifest. More information in the [documentation](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#props-explained)
+- Adds a new standalone ESM build to the library, so that it can be used in non-React environments ([related issue](https://github.com/samvera-labs/ramp/issues/920))
+
+## Bug Fixes
+* Fix active and inactive tab playback and stalling for player for iPads by @Dananji https://github.com/samvera-labs/ramp/pull/939
+* Avoid text-track duplication for multi-source canvases by @Dananji https://github.com/samvera-labs/ramp/pull/933
+* Change popup menu direction based on player orientation by @Dananji https://github.com/samvera-labs/ramp/pull/937
+
+## Accessibility Fixes
+* Make error and inaccessible message displays keyboard accessible by @Dananji https://github.com/samvera-labs/ramp/pull/929
