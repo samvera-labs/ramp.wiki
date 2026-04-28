@@ -221,9 +221,9 @@ This upgrade includes breaking changes to React version requirements, the build 
 - Adds a new standalone ESM build to the library, so that it can be used in non-React environments ([related issue](https://github.com/samvera-labs/ramp/issues/920))
 
 ## Bug Fixes
-* Fix active and inactive tab playback and stalling for player for iPads by @Dananji https://github.com/samvera-labs/ramp/pull/939
-* Avoid text-track duplication for multi-source canvases by @Dananji https://github.com/samvera-labs/ramp/pull/933
-* Change popup menu direction based on player orientation by @Dananji https://github.com/samvera-labs/ramp/pull/937
+* Fix active and inactive tab playback and stalling for player for iPads in https://github.com/samvera-labs/ramp/pull/939
+* Avoid text-track duplication for multi-source canvases in https://github.com/samvera-labs/ramp/pull/933
+* Change popup menu direction based on player orientation in https://github.com/samvera-labs/ramp/pull/937
 
 ## Accessibility Fixes
 * Make error and inaccessible message displays keyboard accessible by @Dananji https://github.com/samvera-labs/ramp/pull/929
