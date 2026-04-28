@@ -217,7 +217,7 @@ This upgrade includes breaking changes to React version requirements, the build 
 ### New Features
 - #### MediaPlayer component:
   - AD support via additional text-tracks. More information in the [documentation](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#audio-description-ad-support)
-  - Resume playback support. More information in the [documentation](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#resume-playback). This feature is enabled via a new prop named `resumeCache`, which uses `localStorage` to cache incomplete playback positions for each Manifest. More information in the [documentation](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#props-explained)
+  - Resume playback support. This feature is enabled via a new prop named `resumeCache`, which uses `localStorage` to cache incomplete playback positions for each Manifest. Read more about the [new prop](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#props-explained) and the [resume playback feature](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#resume-playback) in the documentation. 
 - Adds a new standalone ESM build to the library, so that it can be used in non-React environments ([related issue](https://github.com/samvera-labs/ramp/issues/920))
 
 ## Bug Fixes
