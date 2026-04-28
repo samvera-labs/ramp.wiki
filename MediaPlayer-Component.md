@@ -18,7 +18,7 @@ MediaPlayer component provides a player that facilitates playback of both audio 
 
 * _language (String)_: this has a default value of `"en"` and is _not required_. This prop accepts a valid language code from [IANA Language Subtag registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry). If the given language code doesn't match with any of the existing language file with .json extension, Ramp defaults to English language. _(supported from @samvera/ramp **3.3.0** onward)_ 
 
-* _resumeCache (Object)_: this has a default value of `{ enable: false, ttlDays: 30, maxItems: 200 }` and is _not required_. When `resumeCache.enable` is set to `true`, the player saves and restores the playback position for each Canvas using the browser's `localStorage`. The `ttlDays` property sets how many days a saved position is retained before expiring, and `maxItems` limits the number of Canvas positions stored using an LRU eviction strategy. When `resumeCache.enable` is set to `false`, any previously saved positions are cleared from storage. If the prop is initialized partially, Ramp applies default prop values to the rest of the properties. (**support from `@samvera/ramp@5.1.0`**)
+* _resumeCache (Object)_: this has a default value of `{ enable: false, ttlDays: 30, maxItems: 200 }` and is _not required_. When `resumeCache.enable` is set to `true`, the player saves and restores the playback position for each Canvas using the browser's `localStorage`. The `ttlDays` property sets how many days a saved position is retained before expiring, and `maxItems` limits the number of Canvas positions stored using an LRU eviction strategy. When `resumeCache.enable` is set to `false`, any previously saved positions are cleared from storage. If the prop is initialized partially, Ramp applies default prop values to the rest of the properties. _(supported from @samvera/ramp **5.1.0** onward)_
 ---
 
 ### How to use the MediaPlayer component?
@@ -68,11 +68,13 @@ And when `AutoAdvanceToggle` is turned ON, this message is accompanied with a 10
 
 The `Previous`/`Next` buttons and the timer display was added in @samvera/ramp **3.2.0**.
 
+---
+
 ### Forced TextTracks as subtitles/captions
 
 > Forced subtitles/captions are common on movies and only provide subtitles when the characters speak a foreign or alien language, or a sign, flag, or other text in a scene is not translated in the localization and dubbing process. <sup>[2]</sup>
 
-Ramp parser can identify these type of forced subtitle/caption text-tracks in the `supplementing` annotations by `[forced]` text in the Annotation's `label` property. Then auto-enable the forced caption in the player even when the user has subtitles/captions turned off. This feature is enabled in Ramp from **`@samvera/ramp v5.0.0`** onwards.
+Ramp parser can identify these type of forced subtitle/caption text-tracks in the `supplementing` annotations by `[forced]` text in the Annotation's `label` property. Then auto-enable the forced caption in the player even when the user has subtitles/captions turned off.
 Annotation for a forced subtitle/caption can look as follows in the Manifest,
 
 ```
@@ -107,6 +109,37 @@ The following short-clip shows how Ramp auto-enables a forced subtitle/caption w
 
 https://github.com/user-attachments/assets/32118949-c4a4-4736-88db-02b389e5f19e
 
+This feature is enabled in Ramp from **`@samvera/ramp v5.0.0`** onward.
+
+---
+### Audio Description (AD) support
+
+To enable text-to-speech for audio description text-tracks, Ramp uses the WebAPI's `speechSynthesis` feature. It is natively supported by all modern browsers.
+
+Ramp reads and parses `supplementing` annotations and identifies the audio-description text-tracks by the `/descriptions` at the end of the Annotation id. Then, Ramp marks this text-track with `kind="descriptions"`. 
+**Important**: Ramp expects only one audio-description text-track because, the AD control in the player's controls is a toggle button.
+
+Then Ramp builds this audio-description text-track into the `<track>` elements in the player. With this, VideoJS is made aware of the audio-description track and starts treating it as a text-track by doing the necessary parsing and attaching necessary events internally.
+
+Ramp at the same time builds a custom toggle button into the player's control-bar. This is set to be turned OFF by default (on page load). When turned ON, it displays a green border at the bottom of the button similar to captions button.
+**Important**: the AD feature can be turned ON in Ramp at the same time as captions unlike in native VideoJS.
+
+<img width="725" height="414" alt="Video player with AD feature turned on, highlighted by red square" src="https://github.com/user-attachments/assets/1e744406-e05c-4a76-8fe8-29e619773b69" />
+
+Behavior of the AD functionality is as follows:
+- When player is paused and AD is toggled `ON`:
+  - cues are read aloud when the timestamp of a cue is made current via seek/scrub user actions
+  - if the user toggles `OFF` the AD button during speech synthesis, speech synthesis is immediately stopped
+- When player is playing and AD is toggled `ON`:
+  - player is paused when the player reaches a cue in the AD track
+  - then the cue is read aloud
+  - if the user toggles `OFF` the AD button during speech synthesis, speech synthesis is immediately stopped
+  - playback is resumed once speech synthesis ends
+
+This feature is enabled in Ramp from **`@samvera/ramp v5.1.0`** onward.
+
+---
+
 ### Resume playback
 
 When the `resumeCache` prop (read more above) is enabled, the player automatically saves the current playback position as a user watches the media. If the user navigates away mid-playback and returns to the same item at a later time, the user is presented with an option to resume playback from the saved playback position.
@@ -121,7 +154,7 @@ The saved position expires after a configurable number of days and is cleared au
 
 This feature uses the browser's `localStorage` and creates an entry for each Manifest, with the information from the last played Canvas. This is saved in a bounded array with the key `playbackPositions` in `localStorage`. The array is designed as an LRU cache with a configurable max capacity. 
 
-This feature is enabled in Ramp from **`@samvera/ramp v5.1.0`** onwards.
+This feature is enabled in Ramp from **`@samvera/ramp v5.1.0`** onward.
 
 
 [1]: https://www.techtarget.com/whatis/definition/hot-key
