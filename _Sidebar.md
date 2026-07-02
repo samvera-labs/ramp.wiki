@@ -10,6 +10,7 @@
    - [Forced Text Tracks](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#forced-texttracks-as-subtitlescaptions) (_**New** in 5.0.0 🚀_ )
    - [Audio Description (AD) support](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#audio-description-ad-support) (_**New** in 5.1.0 🚀_)
    - [Resume Playback](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#resume-playback) (_**New** in 5.1.0 🚀_)
+   - [IIIF Auth 2.0 Support](https://github.com/samvera-labs/ramp/wiki/IIIF-Auth-2.0-support) (_**Next release** 🚀_)
  - [MetadataDisplay](https://github.com/samvera-labs/ramp/wiki/MetadataDisplay-Component)
  - [StructuredNavigation](https://github.com/samvera-labs/ramp/wiki/StructuredNavigation-Component)
  - [SupplementalFiles](https://github.com/samvera-labs/ramp/wiki/SupplementalFiles-Component)
