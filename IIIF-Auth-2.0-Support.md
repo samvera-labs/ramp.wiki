@@ -1,8 +1,6 @@
-### IIIF Auth 2.0 support
-
 Ramp supports the [IIIF Authentication Flow API 2.0](https://iiif.io/api/auth/2.0/) for Canvases with media resource(s) that require authorization before playback. When a Canvas' Annotation `body` declares a `service` block containing an `AuthProbeService2`, Ramp renders a login overlay over the player and drives the probe -> access -> token exchange described by the spec before allowing playback to start.
 
-#### Parsing the auth-related `service`
+### Parsing Auth `service` Structure
 
 Ramp reads and parses `service` property off the first Annotation's `body` for each Canvas. If the `body` property is a `Choice` (multiple source qualities/formats), the auth service is read from the first item in `body.items`, and Ramp assumes auth service information is identical across all choices in a single Canvas.
 
@@ -41,7 +39,7 @@ If no `AuthAccessService2` or no `AuthAccessTokenService2` is found under the pr
 Auth status for the currently active Canvas is tracked in the central state Context providers under `state.auth: { token, status }`. The value of `status` moves through: `idle` -> `probing` -> `login-required` | `authorized` | `error` | `cancelled`.
 Auth state resets to `idle` on logout (see below), which re-triggers the initial probe to display the login prompt.
 
-#### Login flow
+### Auth Flow
 
 Ramp follows the [expected auth flow](https://iiif.io/api/auth/2.0/#workflow-from-the-browser-client-perspective) from a IIIF client detailed in the IIIF Auth spec 2.0.
 
@@ -57,7 +55,7 @@ Ramp follows the [expected auth flow](https://iiif.io/api/auth/2.0/#workflow-fro
 
 Cancelling mid-flow (closing the login tab manually, or clicking `Cancel`) clears the polling interval, closes any open login tab, and sets status to `cancelled`, dismissing the overlay without retrying.
 
-#### Logout
+### Logout
 
 When the parsed access service defines an `AuthLogoutService2`, Ramp displays a logout control once the user is authorized. Per the [logout interaction spec](https://iiif.io/api/auth/2.0/#logout-interaction), the logout action button simply opens a new tab with the results of the HTTP GET request on the logout service’s URI in the browser, which is expected to end the server-side session.
 
