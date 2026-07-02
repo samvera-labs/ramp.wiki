@@ -37,7 +37,7 @@ If no `AuthAccessService2` or no `AuthAccessTokenService2` is found under the pr
 ### Auth State in Ramp
 
 Auth status for the currently active Canvas is tracked in the central state via Context Providers under `state.auth: { token, status }` property. The value of `status` moves through: `idle` -> `probing` -> `login-required` | `authorized` | `error` | `cancelled`.
-Auth state resets to `idle` on logout (see below), which re-triggers the initial probe to display the login prompt.
+Auth state resets to `idle` on logout ([see below](https://github.com/samvera-labs/ramp/wiki/IIIF-Auth-2.0-Support#logout-ui-and-workflow)), which re-triggers the initial probe to display the login prompt.
 
 ### Auth UI and Workflow
 
