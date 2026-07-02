@@ -78,6 +78,6 @@ Both logout actions invoke the same logout sequence in Ramp:
 
 Keyboard accessibility: both logout menu buttons and menu items are reachable via keyboard navigation.
 
-*(support from `@samvera/ramp` — version pending release; implemented in PRs [#959](https://github.com/samvera-labs/ramp/pull/959) and [#979](https://github.com/samvera-labs/ramp/pull/979))*
+*(support from `@samvera/ramp` — version pending release; implemented in PRs [#959](https://github.com/samvera-labs/ramp/pull/959) and [#979](https://github.com/samvera-labs/ramp/pull/979))* 🚀🔥 
 
 ---
