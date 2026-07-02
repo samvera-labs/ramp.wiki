@@ -34,12 +34,12 @@ An example nested auth `service` block looks as follows;
 
 If no `AuthAccessService2` or no `AuthAccessTokenService2` is found under the probe, the Canvas is flagged `restricted: true` and Ramp displays an error state instead of a login prompt, since there's no way to complete the auth flow.
 
-#### Auth state
+### Auth State in Ramp
 
-Auth status for the currently active Canvas is tracked in the central state Context providers under `state.auth: { token, status }`. The value of `status` moves through: `idle` -> `probing` -> `login-required` | `authorized` | `error` | `cancelled`.
+Auth status for the currently active Canvas is tracked in the central state via Context Providers under `state.auth: { token, status }` property. The value of `status` moves through: `idle` -> `probing` -> `login-required` | `authorized` | `error` | `cancelled`.
 Auth state resets to `idle` on logout (see below), which re-triggers the initial probe to display the login prompt.
 
-### Auth Flow
+### Auth UI and Workflow
 
 Ramp follows the [expected auth flow](https://iiif.io/api/auth/2.0/#workflow-from-the-browser-client-perspective) from a IIIF client detailed in the IIIF Auth spec 2.0.
 
@@ -55,7 +55,7 @@ Ramp follows the [expected auth flow](https://iiif.io/api/auth/2.0/#workflow-fro
 
 Cancelling mid-flow (closing the login tab manually, or clicking `Cancel`) clears the polling interval, closes any open login tab, and sets status to `cancelled`, dismissing the overlay without retrying.
 
-### Logout
+### Logout UI and Workflow
 
 When the parsed access service defines an `AuthLogoutService2`, Ramp displays a logout control once the user is authorized. Per the [logout interaction spec](https://iiif.io/api/auth/2.0/#logout-interaction), the logout action button simply opens a new tab with the results of the HTTP GET request on the logout service’s URI in the browser, which is expected to end the server-side session.
 
