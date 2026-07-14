@@ -6,8 +6,8 @@ Ramp reads and parses `service` property off the first Annotation's `body` for e
 
 The nested auth service structure `Probe → AccessService → [Token, Logout]` is then parsed to:
 - `AuthProbeService2` - as the top-level probe service, and it is __required__ for auth to be recognized.
-- `AuthAccessService2` — nested under the probe's `service` array; only services with either `'active'` or `'kiosk'` are used to initiate auth flow.
-- `AuthAccessTokenService2` and `AuthLogoutService2` — nested under the access service's `service` array
+- `AuthAccessService2` - nested under the probe's `service` array; only services with either `'active'` or `'kiosk'` are used to initiate auth flow.
+- `AuthAccessTokenService2` and `AuthLogoutService2` - nested under the access service's `service` array
 
 An example nested auth `service` block looks as follows;
 
@@ -50,8 +50,8 @@ Ramp follows the [expected auth flow](https://iiif.io/api/auth/2.0/#workflow-fro
 `AuthOverlay.js` renders over the `VideoJSPlayer` whenever a Canvas has a non-`restricted` auth service, and drives the flow:
 1. **Request probe** on mount as an unauthenticated `GET` to the probe service's `id`. A `200` sets status to `authorized`; anything else sets `login-required` and the overlay renders the login prompt with descriptive properties available from the parsed access service.
 2. **Request login** when clicked on the `Login` button depending on the access service's `profile`:
-   - `kiosk` — acquires a token immediately without a user interaction
-   - `active` — opens the access service `id` in a new tab and polls every 500ms for the tab to close. If the browser blocks the popup, Ramp falls back to acquiring the token directly without opening a tab.
+   - `kiosk` - acquires a token immediately without a user interaction
+   - `active` - opens the access service `id` in a new tab and polls every 500ms for the tab to close. If the browser blocks the popup, Ramp falls back to acquiring the token directly without opening a tab.
 3. **Token acquisition** appends a `messageId` and the client's `origin` to the token service URL, loads it in a hidden, `iframe`, and listens for a `message` event using [post Message API](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage) where, a successful response resolves `{ accessToken, expiresIn }`.
 4. **Re-probe with the received token** with `Authorization: Bearer <token>`. A `200` marks the Canvas `authorized` and stores the token in central state; otherwise the overlay shows an error using descriptive properties if the probe or token service provides it.
 
@@ -63,7 +63,7 @@ When the parsed access service defines an `AuthLogoutService2`, Ramp displays a 
 
 Because the usable space provided to display a logout menu is different for video vs. audio, Ramp uses two different UI choices:
 
-- **For video players** — `AuthOverlay` renders a persistent "Authenticated" badge in the top-right corner of the player once authenticated successfully. Clicking it opens a keyboard accessible popup menu showing an optional label from the logout service and a "Log out" action.
+- **For video players** - `AuthOverlay` renders a persistent "Authenticated" badge in the top-right corner of the player once authenticated successfully. Clicking it opens a keyboard accessible popup menu showing an optional label from the logout service and a "Log out" action.
 
 <img width="846" height="479" alt="video-logout" src="https://github.com/user-attachments/assets/2c60b453-a6c3-4b6d-8b64-80310fdddb31" />
 
@@ -78,6 +78,6 @@ Both logout actions invoke the same logout sequence in Ramp:
 
 Keyboard accessibility: both logout menu buttons and menu items are reachable via keyboard navigation.
 
-*(support from `@samvera/ramp` — version pending release; related issues [#320](https://github.com/samvera-labs/ramp/issues/320) and [#958](https://github.com/samvera-labs/ramp/issues/958))* 🚀🔥 
+*(support from `@samvera/ramp` - version pending release; related issues [#320](https://github.com/samvera-labs/ramp/issues/320) and [#958](https://github.com/samvera-labs/ramp/issues/958))* 🚀🔥 
 
 ---
