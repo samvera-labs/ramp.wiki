@@ -7,7 +7,7 @@
  - [MediaPlayer](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component)
    - [Player hotkeys](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#player-hotkeys)
    - [Inaccessible resource display](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#inaccessible-resource-display)
-   - [Forced Text Tracks](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#forced-texttracks-as-subtitlescaptions) (_**New** in 5.0.0 🚀_ )
+   - [Forced Text Tracks](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#forced-texttracks-as-subtitlescaptions)
    - [Audio Description (AD) support](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#audio-description-ad-support) (_**New** in 5.1.0 🚀_)
    - [Resume Playback](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#resume-playback) (_**New** in 5.1.0 🚀_)
    - [IIIF Auth 2.0 Support](https://github.com/samvera-labs/ramp/wiki/IIIF-Auth-2.0-support) (_**Next release** 🚀_)
