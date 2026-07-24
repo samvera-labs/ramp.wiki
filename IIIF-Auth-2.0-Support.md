@@ -4,7 +4,7 @@ Ramp supports the [IIIF Authentication Flow API 2.0](https://iiif.io/api/auth/2.
 
 Ramp reads and parses `service` property off the first Annotation's `body` for each Canvas. If the `body` property is a `Choice` (multiple source qualities/formats), the auth service is read from the first item in `body.items`, and Ramp assumes auth service information is identical across all choices in a single Canvas.
 
-The nested auth service structure `Probe → AccessService → [Token, Logout]` is then parsed to:
+The nested auth service structure `Probe -> AccessService -> [Token, Logout]` is then parsed to:
 - `AuthProbeService2` - as the top-level probe service, and it is __required__ for auth to be recognized.
 - `AuthAccessService2` - nested under the probe's `service` array; only services with either `'active'` or `'kiosk'` are used to initiate auth flow.
 - `AuthAccessTokenService2` and `AuthLogoutService2` - nested under the access service's `service` array
@@ -47,7 +47,7 @@ Ramp follows the [expected auth flow](https://iiif.io/api/auth/2.0/#workflow-fro
 
 <img width="846" height="479" alt="login-prompt" src="https://github.com/user-attachments/assets/5be4f72c-8ca5-462a-9536-36cde6771357" />
 
-`AuthOverlay.js` renders over the `VideoJSPlayer` whenever a Canvas has a non-`restricted` auth service, and drives the flow:
+`AuthOverlay.js` renders over the `VideoJSPlayer` whenever a Canvas has a `non-restricted` auth service, and drives the flow:
 1. **Request probe** on mount as an unauthenticated `GET` to the probe service's `id`. A `200` sets status to `authorized`; anything else sets `login-required` and the overlay renders the login prompt with descriptive properties available from the parsed access service.
 2. **Request login** when clicked on the `Login` button depending on the access service's `profile`:
    - `kiosk` - acquires a token immediately without a user interaction
