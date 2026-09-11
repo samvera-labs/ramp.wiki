@@ -32,13 +32,10 @@ Customizing display of Metadata in the component:
 | default prop values  | only Manifest metadata  |
 | `displayOnlyCanvasMetadata=true` with other default props  | only Canvas metadata  |
 | `displayOnlyCanvasMetadata=true && displayTitle=false` with other default props  | only Canvas metadata w/o title |
-| `displayOnlyCanvasMetadata=true` with other default props  | only Canvas metadata  |
 | `displayOnlyCanvasMetadata=true && displayAllMetadata=true` with other default props | both Canvas and Manifest metadata  |
 | `displayAllMetadata=true` with other default props  | both Canvas and Manifest metadata  |
 | `displayAllMetadata=true && displayTitle=false` with other default props  | both Canvas and Manifest metadata w/o displaying title in both Manifest and Canvas metadata  |
 | `displayOnlyRangeMetadata=true` with other default props  | only Range metadata  |
-| `displayOnlyRangeMetadata=true && displayTitle=false` with other default props  | only Range metadata w/o title |
-| `displayOnlyRangeMetadata=true` with other default props  |  only Range metadata  |
 | `displayOnlyRangeMetadata=true && displayAllMetadata=true` with other default props | both Range and Manifest metadata  |
 
 ---
