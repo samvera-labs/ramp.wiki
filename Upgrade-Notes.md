@@ -246,8 +246,9 @@ This upgrade adds support for providing IIIF Authorization Flow API 2.0, parsing
 
 - ### Parsing IIIF Presentation 4.0 Manifests:
   - Ramp parses Presentation 4.0 Manifests alongside Presentation 3.0 Manifests ([related issue](https://github.com/samvera-labs/ramp/issues/980))
-  - Reads the `provides` property on `supplementing` Annotations to decide where each Annotation is displayed
-  - Values `transcript`, `closedCaptions`/`subtitles`, and `audioDescription` from the [IIIF accessibility registry](https://iiif.io/api/registry/accessibility/) are supported ([related issue](https://github.com/samvera-labs/ramp/issues/1009))
+  - Reads the `provides` property on `supplementing` Annotations to decide where each Annotation is displayed ([related issue](https://github.com/samvera-labs/ramp/issues/1009))
+  - Values `transcript`, `closedCaptions`/`subtitles`, and `audioDescription` from the [IIIF accessibility registry](https://iiif.io/api/registry/accessibility/) are supported
+  - Read more in the [documentation](https://github.com/samvera-labs/ramp/wiki/IIIF-Presentation-API-4.0-Support)
 
 - ### MediaPlayer component:
   - Introduces a new prop called `showWaveform`, which has a default value of `false` and is _not required_
