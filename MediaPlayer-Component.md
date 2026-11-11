@@ -19,6 +19,8 @@ MediaPlayer component provides a player that facilitates playback of both audio 
 * _language (String)_: this has a default value of `"en"` and is _not required_. This prop accepts a valid language code from [IANA Language Subtag registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry). If the given language code doesn't match with any of the existing language file with .json extension, Ramp defaults to English language. _(supported from @samvera/ramp **3.3.0** onward)_ 
 
 * _resumeCache (Object)_: this has a default value of `{ enable: false, ttlDays: 30, maxItems: 200 }` and is _not required_. When `resumeCache.enable` is set to `true`, the player saves and restores the playback position per Manifest using the browser's `localStorage`, storing the most recently active Canvas URL and playback time for each Manifest. The `ttlDays` property sets how many days a saved position is retained before expiring, and `maxItems` limits the number of  Manifest entries stored using an LRU eviction strategy. When `resumeCache.enable` is set to `false`, any previously saved positions are cleared from storage. If the prop is initialized partially, Ramp applies default prop values to the rest of the properties. (**support from `@samvera/ramp@5.1.0`**)
+
+* _showWaveform (Boolean)_: this has a default value of `false` and is _not required_. When this is set to `true` and the current Canvas has a waveform referenced via `seeAlso` or `accompanyingCanvas` property a toggle control is added to the player's control-bar to turn ON/OFF waveform display panel. When the toggle is ON, a panel is shown beneath the player similar to track-scrubber to display the waveform data. This panel supports displaying both image and binary waveform information. (**support from `@samvera/ramp@5.2.0`**).
 ---
 
 ### How to use the MediaPlayer component?
@@ -156,6 +158,21 @@ This feature uses the browser's `localStorage` and creates an entry for each Man
 
 This feature is enabled in Ramp from **`@samvera/ramp v5.1.0`** onward.
 
+---
+
+### Waveform Display
+
+When `showWaveform` is turned ON (set to `true`) in the props, the `MediaPlayer` component displays a toggle control in the player's control bar that allows a waveform panel to be shown/hidden beneath the player. Even when this is turned ON in props, Ramp checks for the availability of waveform information for the current Canvas referenced either via `seeAlso` or `accompanyingCanvas` before adding the player control.
+
+<img width="1071" height="120" alt="Screenshot 2026-11-11 at 9 15 11 AM" src="https://github.com/user-attachments/assets/d9fd26aa-dca5-4e6b-a23a-db85e910ea9f" />
+
+For audio players, when the current Manifest doesn't have a resume playback position (enabled via [`resumeCache`](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#resume-playback)), the waveform panel is shown on page load. For all other scenarios, waveform panel is collapsed on page load.
+
+The waveform display panel supports both binary and image format waveform information. When both formats are given, binary representation takes precedence because it can provide a more granular and accurate dataset. Both data formats provide seeking the media in the waveform display where it shows the playback progress for the media.
+
+<img width="1071" height="120" alt="Screenshot 2026-11-11 at 9 29 57 AM" src="https://github.com/user-attachments/assets/2487e9b5-3640-46b2-9db6-84bd9b1b9744" />
+
+This feature is enabled in Ramp from **`@samvera/ramp v5.2.0`** onward.
 
 [1]: https://www.techtarget.com/whatis/definition/hot-key
 [2]: https://en.wikipedia.org/wiki/Subtitles#Categories
