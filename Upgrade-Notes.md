@@ -233,7 +233,7 @@ This upgrade includes breaking changes to React version requirements, the build 
 
 This upgrade adds support for providing IIIF Authorization Flow API 2.0, parsing IIIF Presentation 4.0 Manifests, displaying waveform information, and displaying structure navigation for items that span multiple Canvases. It does not change React version requirements, and does not require any new peer dependencies to be installed in your application.
 
-## Breaking Changes💥
+## Breaking Change 💥
 
 - #### MetadataDisplay component:
   - The misspelled `sectionHeaading` prop is renamed to `sectionHeading`. If your application passes `sectionHeaading`, rename it to `sectionHeading` after upgrading, otherwise the heading falls back to the default value `'Section Details'` (https://github.com/samvera-labs/ramp/pull/963)
