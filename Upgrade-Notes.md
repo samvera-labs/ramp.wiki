@@ -214,8 +214,8 @@ This upgrade includes breaking changes to React version requirements, the build 
 
 # Upgrading from 5.0.0 to 5.1.0
 
-### New Features
-- #### MediaPlayer component:
+## New Features
+- ### MediaPlayer component:
   - AD support via additional text-tracks. More information in the [documentation](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#audio-description-ad-support)
   - Resume playback support. This feature is enabled via a new prop named `resumeCache`, which uses `localStorage` to cache incomplete playback positions for each Manifest. Read more about the [new prop](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#props-explained) and the [resume playback feature](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#resume-playback) in the documentation. 
 - Adds a new standalone ESM build to the library, so that it can be used in non-React environments ([related issue](https://github.com/samvera-labs/ramp/issues/920))
@@ -227,3 +227,58 @@ This upgrade includes breaking changes to React version requirements, the build 
 
 ## Accessibility Fixes
 * Make error and inaccessible message displays keyboard accessible by @Dananji https://github.com/samvera-labs/ramp/pull/929
+
+
+# Upgrading from 5.1.0 to 5.2.0
+
+This upgrade adds support for providing IIIF Authorization Flow API 2.0, parsing IIIF Presentation 4.0 Manifests, displaying waveform information, and displaying structure navigation for items that span multiple Canvases. It does not change React version requirements, and does not require any new peer dependencies to be installed in your application.
+
+## Breaking Changes💥
+
+- #### MetadataDisplay component:
+  - The misspelled `sectionHeaading` prop is renamed to `sectionHeading`. If your application passes `sectionHeaading`, rename it to `sectionHeading` after upgrading, otherwise the heading falls back to the default value `'Section Details'` (https://github.com/samvera-labs/ramp/pull/963)
+
+## New Features
+- ### IIIF Authentication Flow API 2.0:
+  - Ramp reads `AuthProbeService2` services on each Canvas' media resource(s), and displays a login overlay over the player before allowing playback
+  - Once successfully logged-in, the media playback is made available and the player displays a logout option in the player control bar for audio and in a drop-down on the top-right corder for video when an `AuthLogoutService2` is available
+  - Read more in the [documentation](https://github.com/samvera-labs/ramp/wiki/IIIF-Auth-2.0-Support) ([related issue](https://github.com/samvera-labs/ramp/issues/320))
+
+- ### Parsing IIIF Presentation 4.0 Manifests:
+  - Ramp parses Presentation 4.0 Manifests alongside Presentation 3.0 Manifests ([related issue](https://github.com/samvera-labs/ramp/issues/980))
+  - Reads the `provides` property on `supplementing` Annotations to decide where each Annotation is displayed
+  - Values `transcript`, `closedCaptions`/`subtitles`, and `audioDescription` from the [IIIF accessibility registry](https://iiif.io/api/registry/accessibility/) are supported ([related issue](https://github.com/samvera-labs/ramp/issues/1009))
+
+- ### MediaPlayer component:
+  - Introduces a new prop called `showWaveform`, which has a default value of `false` and is _not required_
+  - When set to `true`, it adds a button to the player's control bar to show/hide a waveform panel for Canvases that reference a waveform dataset via `seeAlso`
+  - For multi-source Canvases, waveforms from each resource are combined into a single waveform spanning across the full Canvas
+  - More information can be found in the component's [documentation](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#props-explained) ([related issue](https://github.com/samvera-labs/ramp/issues/998))
+
+- ### MetadataDisplay component:
+  - Introduces a new prop called `displayOnlyRangeMetadata`, which has a default value of `false` and is _not required_
+  - When set to `true`, the component displays metadata for the active Range in `StructuredNavigation` instead of the Manifest metadata
+  - More information can be found in the component's [documentation](https://github.com/samvera-labs/ramp/wiki/MetadataDisplay-Component) (https://github.com/samvera-labs/ramp/pull/1014)
+
+- ### StructuredNavigation component:
+  - Supports Range items that span across multiple Canvases. Each Canvas part of such a Range is displayed as a separate entry in the structure ([related issue](https://github.com/samvera-labs/ramp/issues/993))
+  - Supports `hh:mm:ss` and `hh:mm:ss.ms` time formats in media fragments of structure items ([related issue](https://github.com/samvera-labs/ramp/issues/332))
+
+## Bug Fixes
+- Fix UX for invalid structure timespan items ([related issue](https://github.com/samvera-labs/ramp/issues/999))
+- Fix captions overlap for multi-Canvas items ([related issue](https://github.com/samvera-labs/ramp/issues/946))
+- Fix handling of unavailable source fallback logic, and restore playback state after fallback ([related issue](https://github.com/samvera-labs/ramp/issues/953))
+- Fix playhead and duration updates when switching sources in multi-source Canvases (https://github.com/samvera-labs/ramp/pull/1016)
+- Fix transcript content search for untimed text (https://github.com/samvera-labs/ramp/pull/1003) -> also released in **5.1.1**
+- Handle HLS streaming errors in VideoJS (https://github.com/samvera-labs/ramp/pull/947, https://github.com/avalonmediasystem/avalon/issues/5001)
+
+## Improvements
+- Documentation moved from Styleguidist to Storybook. The new Storybook docs include
+  - a start guide and a code playground ([related issue](https://github.com/samvera-labs/ramp/issues/956)) for Ramp
+  - examples for each component for their different use-cases and customizations as stories
+  - an interactive prop table for each story for observing how components change with different prop values
+- Node.js bump from 20 to 24 in development, and CircleCI tests on Node.js 26 (https://github.com/samvera-labs/ramp/pull/988)
+- GitHub Actions workflow for the publish and release process ([related issue](https://github.com/samvera-labs/ramp/issues/1005))
+
+## Developer notes
+- Node.js version: `package.json` now declares an `engines` field requiring Node.js `^20.19 || ^22.12 || >=24`. This only affects environments that build Ramp from source (https://github.com/samvera-labs/ramp/pull/988)
