@@ -1,6 +1,6 @@
 Ramp adds support for parsing and playing [IIIF Presentation API 4.0](https://iiif.io/api/presentation/4.0/) Manifests alongside [IIIF Presentation API 3.0](https://iiif.io/api/presentation/3.0/) Manifests. No changes are needed in your application to use a v4.0 Manifest. Once Ramp reads a Manifest URL from the `IIIFPlayer` component's `manifestUrl` prop as usual, it detects the version and adjusts how the Manifest is read and parsed.
 
-Presentation 4.0 support in Ramp covers both audio/video use-cases Ramp already supports for Presentation 3.0. However, it is not a complete implementation of the 4.0 specification. See [Limitations](#limitations) for what is not supported.
+Presentation 4.0 support in Ramp covers both audio/video use-cases Ramp already supports for Presentation 3.0. However, it is not a complete implementation of the 4.0 specification. See [limitations](#limitations) below for what is not supported.
 
 ### Detecting the IIIF Presentation API Version
 
