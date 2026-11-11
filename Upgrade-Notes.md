@@ -274,10 +274,10 @@ This upgrade adds support for providing IIIF Authorization Flow API 2.0, parsing
 - Handle HLS streaming errors in VideoJS (https://github.com/samvera-labs/ramp/pull/947, https://github.com/avalonmediasystem/avalon/issues/5001)
 
 ## Improvements
-- Documentation moved from Styleguidist to Storybook. The new Storybook docs include
-  - a start guide and a code playground ([related issue](https://github.com/samvera-labs/ramp/issues/956)) for Ramp
-  - examples for each component for their different use-cases and customizations as stories
-  - an interactive prop table for each story for observing how components change with different prop values
+- Documentation moved from Styleguidist to Storybook ([related issue](https://github.com/samvera-labs/ramp/issues/956)). The new Storybook docs include,
+  - a start guide and a code playground in CodeSandbox
+  - examples for each component for their different use-cases and customization as stories
+  - an interactive prop table for each story for observing how components react to prop value changes
 - Node.js bump from 20 to 24 in development, and CircleCI tests on Node.js 26 (https://github.com/samvera-labs/ramp/pull/988)
 - GitHub Actions workflow for the publish and release process ([related issue](https://github.com/samvera-labs/ramp/issues/1005))
 
