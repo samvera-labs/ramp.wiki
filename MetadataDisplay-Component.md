@@ -24,7 +24,7 @@ There are 2 props the component accepts to adjust the display according to the u
 
 * _displayAllMetadata (Boolean)_: this has a default value of `false` and is _not required_. Setting this to `true` indicates Ramp to read and display metadata relevant for both current Canvas and Manifest.
 
-* _displayOnlyRangeMetadata (Boolean)_: this has a default value of `false` and is _not required_. Setting this to `true` indicates Ramp to display metadata only for the current active Range in `StructuredNavigation` component instead of Manifest metadata. _(supported from @samvera/ramp **NEXT RELEASE** onward 🚀 )_
+* _displayOnlyRangeMetadata (Boolean)_: this has a default value of `false` and is _not required_. Setting this to `true` indicates Ramp to display metadata only for the current active Range in `StructuredNavigation` component instead of Manifest metadata. _(supported from @samvera/ramp **5.2.0** onward 🚀 )_
 
 Customizing display of Metadata in the component:
 | Prop values  | Display in UI |
