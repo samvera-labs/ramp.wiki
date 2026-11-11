@@ -166,7 +166,7 @@ In this example Ramp:
 - displays `lunchroom_manners_poster.jpg` as the poster image from `placeholderContainer`
 - adds `lunchroom_manners.vtt` as a subtitles track and an audio description track in the `MediaPlayer`, and lists it in the `Transcript` component, based on the listed `provides` values
 
-A full sample Manifest is available in the Ramp repository at [`public/manifests/prod/lunchroom-manners-v4.json`](https://github.com/samvera-labs/ramp/blob/main/public/manifests/prod/lunchroom-manners-v4.json), and can be loaded in the [demo site](https://ramp.avalonmediasystem.org/).
+A full sample Manifest is available in the Ramp repository at [`public/manifests/prod/lunchroom-manners-v4.json`](https://github.com/samvera-labs/ramp/blob/main/public/manifests/prod/lunchroom-manners-v4.json), and can be loaded in the [demo site](https://ramp.avalonmediasystem.org/?iiif-content=https://ramp.avalonmediasystem.org/manifests/prod/lunchroom-manners-v4.json).
 
 ### Limitations
 
@@ -177,4 +177,4 @@ A full sample Manifest is available in the Ramp repository at [`public/manifests
 
 This is supported in Ramp from **`@samvera/ramp v5.2.0`** onward 🚀🔥.
 
-Note: Related issues [#980](https://github.com/samvera-labs/ramp/issues/980) and [#1009](https://github.com/samvera-labs/ramp/issues/1009)).
+Note: Related issues [#980](https://github.com/samvera-labs/ramp/issues/980) and [#1009](https://github.com/samvera-labs/ramp/issues/1009).
