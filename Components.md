@@ -1,5 +1,3 @@
-# Components
-
 Ramp exports the following components for displaying a IIIF resource and related information,
 
 * AutoAdvanceToggle: renders `behavior` property of a given Manifest
