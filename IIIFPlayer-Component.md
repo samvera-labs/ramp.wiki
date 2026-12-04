@@ -24,7 +24,7 @@ The following props are accepted by the `IIIFPlayer` component, while some are _
 ---
 
 ### How to use the IIIFPlayer component?
-```
+```jsx
 import { IIIFPlayer, MediaPlayer } from '@samvera/ramp';
 import 'video.js/dist/video-js.css';
 import '@samvera/ramp/dist/ramp.css';
