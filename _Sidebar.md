@@ -1,7 +1,7 @@
 ### [Home](https://github.com/samvera-labs/ramp/wiki)
 ### [Components](https://github.com/samvera-labs/ramp/wiki/Components)
- - [AutoAdvanceToggle](https://github.com/samvera-labs/ramp/wiki/AutoAdvanceToggle-Component)
  - [IIIFPlayer](https://github.com/samvera-labs/ramp/wiki/IIIFPlayer-Component)
+ - [AutoAdvanceToggle](https://github.com/samvera-labs/ramp/wiki/AutoAdvanceToggle-Component)
  - [Annotations](https://github.com/samvera-labs/ramp/wiki/Annotations-Component)
    - [Highlighting annotations display](https://github.com/samvera-labs/ramp/wiki/Annotations-Component#textualbody-annotations-with-highlighting-motivation)
    - [Other annotations display](https://github.com/samvera-labs/ramp/wiki/Annotations-Component#other-textualbody-annotations-latest-release-samverarampv400--)
