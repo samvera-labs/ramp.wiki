@@ -73,7 +73,7 @@ Additionally, any `TextualBody` type information in `body` property with `"purpo
 ### How to use the Annotations component?
 
 Using with the IIIFPlayer to display `highlighting` annotations:
-```
+```jsx
 import {
   IIIFPlayer,
   Annotations
