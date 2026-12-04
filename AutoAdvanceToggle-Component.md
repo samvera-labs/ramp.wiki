@@ -13,7 +13,7 @@ When behavior is not specified in the Manifest, this is set to not auto-advance 
 ---
 
 ### How to use AutoAdvanceToggle Component?
-```
+```jsx
 import {
   IIIFPlayer,
   AutoAdvanceToggle
