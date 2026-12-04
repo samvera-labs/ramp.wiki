@@ -43,7 +43,7 @@ Customizing display of Metadata in the component:
 ### How to use the MetadataDisplay component?
 
 Using with the IIIFPlayer:
-```
+```jsx
 import {
   IIIFPlayer,
   MetadataDisplay
@@ -60,7 +60,7 @@ This will display the MetdataDataDisplay component with the default props, where
 ![Screenshot from 2023-06-05 16-15-13](https://github.com/samvera-labs/ramp/assets/1331659/495054c6-85a1-4144-b9ea-ffec7a17d041)
 
 If it is preferred to not to display the header for the panel, it can be turned off by setting `showHeading` prop to `false` as follows;
-```
+```jsx
 <IIIFPlayer manifestUrl=manifestUrl manifest=manifest>
     <MetadataDisplay showHeading={false} />
 </IIIFPlayer>
