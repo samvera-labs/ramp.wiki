@@ -25,7 +25,7 @@ MediaPlayer component provides a player that facilitates playback of both audio 
 
 ### How to use the MediaPlayer component?
 
-```
+```jsx
 import { IIIFPlayer, MediaPlayer } from '@samvera/ramp';
 import 'video.js/dist/video-js.css';
 import '@samvera/ramp/dist/ramp.css';
@@ -79,7 +79,7 @@ The `Previous`/`Next` buttons and the timer display was added in @samvera/ramp *
 Ramp parser can identify these type of forced subtitle/caption text-tracks in the `supplementing` annotations by `[forced]` text in the Annotation's `label` property. Then auto-enable the forced caption in the player even when the user has subtitles/captions turned off.
 Annotation for a forced subtitle/caption can look as follows in the Manifest,
 
-```
+```js static
 "annotations": [
   {
     "id": "https://.../lunchroom_manners/canvas/1/page/2",
