@@ -6,7 +6,7 @@ To read player state from a component in the host application, use the exported 
 
 ### How the components fit together
 
-`IIIFPlayer` is the wrapper for everything else, and it is _required_. It loads the Manifest (from either `manifestUrl` or `manifest` props) and holds the state the other components share and use to communicate with each other. Render the other components as its children so that, they can read and update the state.
+`IIIFPlayer` is the wrapper for everything else, and it is _required_ to be imported and used a parent component. It loads the Manifest (from either `manifestUrl` or `manifest` props) and holds the state the other components share and use to communicate with each other. Render the other components as its children so that, they can read and update the state.
 
 The exception to this is the `Transcript` component, which can also be used on its own outside of `IIIFPlayer` component (read more in `Transcript` related [docs](https://github.com/samvera-labs/ramp/wiki/Transcript-Component)).
 
