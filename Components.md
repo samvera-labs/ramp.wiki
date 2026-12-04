@@ -1,4 +1,4 @@
-Ramp is a library of React component for display audio/video resources from a [IIIF Presentation 3.0 API](https://iiif.io/api/presentation/3.0/) or a [IIIF Presentation 4.0 API](https://iiif.io/api/presentation/4.0/) (supported from `@samvera/ramp@5.2.0` onwards) Manifest. Each component handles one set of data related to the main IIIF resource. Import only the components the application needs and arrange them on the page in a desired layout.
+Ramp is a library of React component for displaying audio/video resources from a [IIIF Presentation 3.0 API](https://iiif.io/api/presentation/3.0/) or a [IIIF Presentation 4.0 API](https://iiif.io/api/presentation/4.0/) (supported from `@samvera/ramp@5.2.0` onwards) Manifest. Each component handles one set of data related to the main IIIF resource. Import only the components the application needs and arrange them on the page in a desired layout.
 
 To read player state from a component in the host application, use the exported [hooks](https://github.com/samvera-labs/ramp/wiki/Hooks) in Ramp.
 
