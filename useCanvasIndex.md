@@ -1,12 +1,12 @@
-`useCanvasIndex` is a read-only custom React hook that returns the zero-based index of the Canvas currently loaded in Ramp. It allows a host application to react to Canvas changes in Ramp and keep its own UI/code in sync with Canvas changes, such as a "now playing" label or a URL with Canvas information. To acheive this historically, the host application would have had to rely on `data-*` attributes on the DOM elements, which is not a concrete approach.
+`useCanvasIndex` is a read-only custom React hook that returns the zero-based index of the Canvas currently loaded in Ramp. It allows a host application to react to Canvas changes in Ramp and keep its own UI/code in sync with Canvas changes, such as a "now playing" label or a URL with Canvas information. To achieve this historically, the host application would have had to rely on `data-*` attributes on the DOM elements, which is not a robust approach.
 
 This is planned to be included in the **next `@samvera/ramp` release**.
 
 > [!IMPORTANT]
-> - The hook must be called from a component that is rendered inside the `IIIFPlayer` because this hook reads Ramp's internal state that is exposed/wrapped by the `IIIFPlayer` component.
-> - The returned index is **zero-based**. To show this in a human-readable position display `canvasIndex + 1`
-> - To retrieve the Canvas itself (e.g. the Canvas Object or the Canvas `id`/`label`), use the index returned by the hook with a copy of the Manifest in the host application's component (e.g. `manifest.items[canvasIndex]`)
-> - The hook is **read-only**, therefore it doesn't provide a way to change the active Canvas in Ramp. To do this use Ramp components.
+> - The hook must be called from a component that is rendered inside `IIIFPlayer` because this hook reads Ramp's internal state that is exposed/wrapped by the `IIIFPlayer` component.
+> - The returned index is **zero-based**. To show this in a human-readable position display, use `canvasIndex + 1`.
+> - To retrieve the Canvas itself (e.g. the Canvas Object or the Canvas `id`/`label`), use the index returned by the hook with a copy of the Manifest in the host application's component (e.g. `manifest.items[canvasIndex]`).
+> - The hook is **read-only**, therefore it doesn't provide a way to change the active Canvas in Ramp. To do this, use Ramp components.
 
 
 > [!NOTE]
@@ -24,24 +24,24 @@ The `useCanvasIndex` hook doesn't accept any arguments.
 
 ## Return value
 
-The `useCanvasIndex` hook returns an object with exactly one property,
+The `useCanvasIndex` hook returns an object with exactly one property:
 * _canvasIndex (Number)_: a 0-based index for the active Canvas in the Manifest's `items` array. It is `0` until the Manifest loads, and stays `0` for single-Canvas Manifests.
 
 ---
 
 ## When does the return value `canvasIndex` change?
 
-`canvasIndex` value updates whenever Ramp switches the active Canvas, including when,
-- a user selects an item or section from another Canvas in `StructuredNavigation` component
+`canvasIndex` value updates whenever Ramp switches the active Canvas, including when:
+- a user selects an item or section from another Canvas in the `StructuredNavigation` component
 - a user clicks on the previous/next buttons in the `MediaPlayer` component
 - the player auto-advances to the next Canvas at the end of the current Canvas
-- a Manifest loads with a starting Canvas, set by either a `start` property in Manifest or `startCanvasId` prop in `IIIFPlayer`
+- a Manifest loads with a starting Canvas, set by either a `start` property in the Manifest or the `startCanvasId` prop in `IIIFPlayer`
 that points to a different Canvas
-- Ramp restores a saved playback poistion on a different Canvas on page load
+- Ramp restores a saved playback position on a different Canvas on page load
 
 ---
 
-## How to use `useCanvasIndex` hook?
+## How to use the `useCanvasIndex` hook?
 
 ### In a React application
 
@@ -94,7 +94,7 @@ const App = () => {
 ```
 ### With the standalone bundle (in a plain JS application)
 
-The standlone bundle exposes the hook as `RampIIIF.useCanvasIndex`. The following example expects the Manifest URL to be fed as a query param in the URL with the key `iiif-content`.
+The standalone bundle exposes the hook as `RampIIIF.useCanvasIndex`. The following example expects the Manifest URL to be fed as a query param in the URL with the key `iiif-content`.
 
 ```html
 <!DOCTYPE html>
