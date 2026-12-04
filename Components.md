@@ -1,4 +1,4 @@
-Components
+# Components
 
 Ramp exports the following components for displaying a IIIF resource and related information,
 
