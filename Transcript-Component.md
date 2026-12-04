@@ -182,7 +182,7 @@ Once matches are returned from either JavaScript/Content search, then they are t
 
 ![Screenshot 2024-07-17 at 4 15 49 PM](https://github.com/user-attachments/assets/a045d87d-cf50-4a03-856d-09a26434502c)
 
-**NOTE**
-For timed transcripts (`.vtt` and `.srt`), auto-scrolling with playback is disabled when a search is performed as the search results navigation gets priority for auto-scrolling as the user navigates through the matches.
+> [!NOTE]
+> For timed transcripts (`.vtt` and `.srt`), auto-scrolling with playback is disabled when a search is performed as the search results navigation gets priority for auto-scrolling as the user navigates through the matches.
 
 
