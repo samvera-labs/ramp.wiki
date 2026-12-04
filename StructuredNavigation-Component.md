@@ -14,7 +14,7 @@ The following props were added to the component in `@samvera/ramp@v3.3.0` to add
 ### How to use the StructuredNavigation component?
 
 Using with the IIIFPlayer with default props:
-```
+```jsx
 import {
   IIIFPlayer,
   MediaPlayer,
@@ -33,7 +33,7 @@ import '@samvera/ramp/dist/ramp.css';
 
 
 When `showAllSectionsButton` prop is turned on as follows;
-```
+```jsx
 <IIIFPlayer manifestUrl=manifestUrl manifest=manifest>
     <MediaPlayer />
     <StructuredNavigation showAllSectionsButton={true} />
