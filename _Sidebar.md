@@ -20,6 +20,7 @@
    - [Machine Generated Transcript Use](https://github.com/samvera-labs/ramp/wiki/Transcript-Component#using-with-machine-generated-transcripts)
    - [Searching Transcripts](https://github.com/samvera-labs/ramp/wiki/Transcript-Component#using-with-machine-generated-transcripts)
 ### [Hooks](https://github.com/samvera-labs/ramp/wiki/Hooks)
+ - [useCanvasIndex](https://github.com/samvera-labs/ramp/wiki/useCanvasIndex) (**Next release**)
 ### [Implementation Details](https://github.com/samvera-labs/ramp/wiki/Implementation-Details)
  - [Video.js Customizations](https://github.com/samvera-labs/ramp/wiki/Video.js-Customizations)
  - [Storing Player States](https://github.com/samvera-labs/ramp/wiki/Storing-Player-States)
