@@ -35,7 +35,7 @@ Since this component is disconnected from the central state management system, i
 This component can be used,
 
 Method 1. With the IIIFPlayer (from this component library);
-```
+```jsx
 import React from 'react';
 import { IIIFPlayer, MediaPlayer, Transcript } from "@samvera/ramp";
 import 'video.js/dist/video-js.css';
@@ -71,7 +71,7 @@ export default App;
 
 Method 2. With a different player;
 
-```
+```jsx
 import React from 'react';
 import { Transcript } from "@samvera/ramp";
 import "@samvera/ramp/dist/ramp.css";
@@ -105,7 +105,7 @@ When using with an external player, the player element should have,
 
 Transcript component can identify machine generated transcripts and display a message when it is indicated in the data passed into the component.
 * With a IIIF Manifest: the component looks for `(machine generated)` suffix to the label of the `supplementing` Annotation to identify the transcript as machine generated.
-> ```
+> ```js static
 > "annotations": [
 >   {
 >     "id": "https://.../lunchroom_manners/canvas/1/page/2",
@@ -129,7 +129,7 @@ Transcript component can identify machine generated transcripts and display a me
 > ```
 
 * With individual transcript files: when the transcripts are listed in the props adding `(machine generated)` to the end of the `title` will indicate the transcript component the file is machine generated. 
-> ```
+> ```jsx
 > <Transcript
 >   playerID="iiif-media-player"
 >   transcripts={[
@@ -162,7 +162,7 @@ Search within feature is turned on by default in the Transcript component when a
 ![Screenshot 2024-07-17 at 4 07 31 PM](https://github.com/user-attachments/assets/295e8ea3-8f1d-44b1-8754-a930ad269c05)
 
 Ramp parses the values provided under `services` property either at Manifest or Canvas level(s) to be used in content search when it can (see the below section for different implementations). The expected value for `services` property is as follows;
-  ```
+  ```js static
     service: [
       {
         type: "SearchService2",
