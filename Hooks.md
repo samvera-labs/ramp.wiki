@@ -14,5 +14,5 @@ At the moment Ramp only has a single hook that is exported.
 
 ---
 
-### Exported hook(s)
+### List of hook(s)
 * useCanvasIndex: returns the index of the Canvas currently loaded in Ramp (**Next `@samvera/ramp` release**)
