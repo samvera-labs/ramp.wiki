@@ -1,4 +1,5 @@
-### [Components](https://github.com/samvera-labs/ramp/wiki)
+### [Home](https://github.com/samvera-labs/ramp/wiki)
+### [Components](https://github.com/samvera-labs/ramp/wiki/Components)
  - [AutoAdvanceToggle](https://github.com/samvera-labs/ramp/wiki/AutoAdvanceToggle-Component)
  - [IIIFPlayer](https://github.com/samvera-labs/ramp/wiki/IIIFPlayer-Component)
  - [Annotations](https://github.com/samvera-labs/ramp/wiki/Annotations-Component)
