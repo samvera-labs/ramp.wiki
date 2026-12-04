@@ -16,7 +16,7 @@ The component accepts the following props to adjust the display according to the
 
 ### How to use the SupplementalFiles component?
 
-```
+```jsx
 import {
   IIIFPlayer,
   SupplementalFiles
@@ -34,7 +34,7 @@ This will display the SupplementalFiles component with the default props as belo
 ![Screenshot from 2023-07-24 14-46-24](https://github.com/samvera-labs/ramp/assets/1331659/c5e0db3b-8260-4188-ae1a-b5d383dbe2d2)
 
 If it is preferred to not to display the header for the panel, it can be turned off by setting `showHeading` prop to `false` as follows;
-```
+```jsx
 <IIIFPlayer manifestUrl=manifestUrl manifest=manifest>
     <SupplementalFiles showHeading={false} />
 </IIIFPlayer>
