@@ -1,6 +1,6 @@
 Ramp exports custom React hook(s) that let components in a host application to read Ramp's internal state, so parts of the host application that rely on Ramp's state can stay in sync with what is displayed in Ramp components on the page. For an example, a "now playing" label can update when the player moves to the next Canvas.
 
-Hooks complement the exported [components](https://github.com/samvera-labs/ramp/wiki/Components): the components render the main IIIF resource in the player and its related information using other components, and hooks let external code react to component re-renders.
+Hooks complement the exported [components](https://github.com/samvera-labs/ramp/wiki/Components), where the components render the main IIIF resource and its related information, while the hooks let external code react to component re-renders.
 
 At the moment Ramp only has a single hook that is exported.
 
