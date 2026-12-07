@@ -5,7 +5,7 @@ This is planned to be included in the **next `@samvera/ramp` release**.
 > [!IMPORTANT]
 > - The hook must be called from a component that is rendered inside `IIIFPlayer` because this hook reads Ramp's internal state that is exposed/wrapped by the `IIIFPlayer` component.
 > - The returned index is **zero-based**. To show this in a human-readable position display, use `canvasIndex + 1`.
-> - To retrieve the Canvas itself (e.g. the Canvas Object or the Canvas `id`/`label`), use the index returned by the hook with a copy of the Manifest in the host application's component (e.g. `manifest.items[canvasIndex]`).
+> - To retrieve the Canvas itself (e.g. the Canvas Object or the Canvas `id`/`label`), use the index returned by the hook with a copy of the Manifest in the host application (e.g. `manifest.items[canvasIndex]`).
 > - The hook is **read-only**, therefore it doesn't provide a way to change the active Canvas in Ramp. To do this, use Ramp components.
 
 
