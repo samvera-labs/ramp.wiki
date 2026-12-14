@@ -117,7 +117,7 @@ This feature can be enabled via `structurePlayback` prop in the component, which
 When structure-only playback is toggled ON, the player:
 - plays the timespans in the order they are listed in `structures`, not in time order. Reason: the Ranges in `structures` are listed in the playback order intended by the author of the Manifest.
 - skips the gaps between timespans in the same Canvas.
-- loads the referenced Canvas when the next timespan is in a different Canvas (e.g. the [Multi-Canvas Ranges](#multi-canvas-ranges) above), and starts playback at that timespan's start time.
+- loads the referenced Canvas when the next timespan is in a different Canvas (e.g. the [multi-Canvas Ranges](#multi-canvas-ranges) above), and starts playback at that timespan's start time.
 - pauses after the last timespan in `structures` is finished playing.
 
 When structure-only playback is toggled OFF, the player follows the default order of Canvases in the Manifest `items` and plays each Canvas from start to end.
