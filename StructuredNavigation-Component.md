@@ -115,10 +115,10 @@ The `structures` in a IIIF Manifest can often provide a flow of playback that co
 This feature can be enabled via `structurePlayback` prop in the component, which is not enabled by default ([read above](https://github.com/samvera-labs/ramp/wiki/StructuredNavigation-Component#props-explained)). When enabled with appropriate prop format (Object format), a keybaord accessible toggle is displayed on top of the `StructuredNavigation` component.
 
 When structure-only playback is toggled ON, the player:
-- plays the timespans in the order they are listed in `structures`, not in time order (Assumption: the Ranges in `structures` are in the order author of the Manifest intended them to be played)
-- skips the gaps between timespans in the same Canvas
-- loads the referenced Canvas when the next timespan is in a different Canvas (e.g. the [Ranges spanning multiple Canvases](#ranges-spanning-multiple-canvases) above), and starts playback at that timespan's start time
-- pauses after the last timespan in `structures` is finished playing
+- plays the timespans in the order they are listed in `structures`, not in time order. Reason: the Ranges in `structures` are listed in the playback order intended by the author of the Manifest.
+- skips the gaps between timespans in the same Canvas.
+- loads the referenced Canvas when the next timespan is in a different Canvas (e.g. the [Ranges spanning multiple Canvases](#ranges-spanning-multiple-canvases) above), and starts playback at that timespan's start time.
+- pauses after the last timespan in `structures` is finished playing.
 
 When structure-only playback is toggled OFF, the player follows the default order of Canvases in the Manifest `items` and plays each Canvas from start to end.
 
@@ -137,21 +137,22 @@ The feature can be enabled using the `structurePlayback` prop as follows for dif
 <StructuredNavigation structurePlayback />
 ```
 
-The toggle is not displayed with the feature enabled when,
-- a playlist Manifest is loaded
-- `structures` has no timespans to play, e.g. component displays the default [table of contents](#table-of-contents)
+Even when the feature is enabled, the toggle is not displayed if,
+- a playlist Manifest is loaded.
+- `structures` has no timespans to play, e.g. component displays the default [table of contents](#table-of-contents).
 
-When structure-only playback is enabled and toggled ON and the first timespan in the Canvas starts with a non-zero time, Ramp displays a notice with two buttons:
-- **Got it**: which dismisses the notice. Playback starts at the first timespan when the user plays the media.
-- **Turn off**: toggles structure-only playback OFF. Playback starts at `0` as usual.
+When structure-only playback is enabled and toggled ON and the first timespan in the Canvas starts with a non-zero time, Ramp displays a notice above the structure. The notice is announced to screen readers, and is dismissed once playback starts.
 
 <img width="913" height="504" alt="Screenshot 2026-12-14 at 11 21 52 AM" src="https://github.com/user-attachments/assets/7391fb20-5c77-4b75-80d6-14de7dc98cf7" />
+
+The notice has two buttons:
+- **Got it**: which dismisses the notice. Playback starts at the first timespan when the user plays the media.
+- **Turn off**: toggles structure-only playback OFF. Playback starts at `0` as usual.
 
 When the `structurePlayback` Boolean shorthand is used to enable the feature in the background (no toggle UI), the notice is displayed without the buttons. It lets the user know why playback doesn't start at the beginning of the media.
 
 <img width="929" height="414" alt="Screenshot 2026-12-14 at 11 22 46 AM" src="https://github.com/user-attachments/assets/802091b0-cec0-4aa6-aa81-196d83821445" />
 
-The notice is announced to screen readers, and is dismissed once playback starts.
 
 When this feature is enabled, some user actions taken prior to starting playback can change the behavior as follows,
 
