@@ -8,6 +8,7 @@ The following props were added to the component in `@samvera/ramp@v3.3.0` to add
 `StructuredNavigation` component accepts the following props to customize the UI when displaying collapsible structures;
 - _showAllSectionsButton (Boolean)_: this has a default value of `false` and is _not required_. This allows to display the collapse/expand all sections button above the structure for manifests with collapsible structures. If the given Manifest doesn't have collapsible structures, this button will not be displayed event if it's turned on via this prop. _(supported from @samvera/ramp **3.3.0** onward)_
 - _sectionsHeading (String)_: this has a default value of `Sections` and is _not required_. This allows to customize the text that is shown next to collapse/expand all sections button at the top of collapsible structures. This heading is only displayed when `showAllSectionsButton=true`. _(supported from @samvera/ramp **3.3.0** onward)_
+- _structurePlayback (Boolean|Object)_: this has a default value of `false` and is _not required_. This prop allows to enable/disable structure driven playback feature. It can be turned ON using Boolean shorthand to be enabled in the background as well as with a UI component using the Object format (read more [below](structure-only-playback). For both of these cases, Ramp displays a notice for structure-only playback when the loaded media has a first timespan starting from non-zero timestamp for a11y compliance. _(from @samvera/ramp **next release** )_
 
 ---
 
@@ -65,7 +66,8 @@ Try this with the following Manifests:
 
 <img width="929" height="956" alt="Screenshot 2026-12-10 at 3 23 06 PM" src="https://github.com/user-attachments/assets/37e55c8e-d37e-43e1-87d2-e28c4778dd20" />
 
-This will be available in Ramp from **`next release of @samvera/ramp`**.
+Related issue [#1029](https://github.com/samvera-labs/ramp/issues/1029).
+This will be available in Ramp from **`next release of @samvera/ramp`** 🚀.
 
 ---
 
@@ -101,5 +103,65 @@ Try this with the [cross-Canvas Range sample Manifest](https://ramp.avalonmedias
 
 <img width="502" height="173" alt="Screenshot 2026-12-10 at 3 40 38 PM" src="https://github.com/user-attachments/assets/6cc6ed9c-f333-4832-9ee7-be347fa1d3d9" />
 
-This will be available in Ramp from **`next release of @samvera/ramp`**.
+Related issue [#993](https://github.com/samvera-labs/ramp/issues/993).
+This will be available in Ramp from **`next release of @samvera/ramp`** 🚀.
+
+---
+
+### Structure-only playback
+
+The `structures` in a IIIF Manifest can often provide a flow of playback that covers parts of the referencing media. For an example, a recording of a stage performance might have Ranges for each act, but not for the applause and breaks in-between acts. Structure-only playback lets the user play only parts described in `structures`.
+
+This feature can be enabled via `structurePlayback` prop in the component, which is not enabled by default ([read above](https://github.com/samvera-labs/ramp/wiki/StructuredNavigation-Component#props-explained)). When enabled with appropriate prop format (Object format), a keybaord accessible toggle is displayed on top of the `StructuredNavigation` component.
+
+When structure-only playback is toggled ON, the player:
+- plays the timespans in the order they are listed in `structures`, not in time order (Assumption: the Ranges in `structures` are in the order author of the Manifest intended them to be played)
+- skips the gaps between timespans in the same Canvas
+- loads the referenced Canvas when the next timespan is in a different Canvas (e.g. the [Ranges spanning multiple Canvases](#ranges-spanning-multiple-canvases) above), and starts playback at that timespan's start time
+- pauses after the last timespan in `structures` is finished playing
+
+When structure-only playback is toggled OFF, the player follows the default order of Canvases in the Manifest `items` and plays each Canvas from start to end.
+
+#### How to enable it?
+
+The feature can be enabled using the `structurePlayback` prop as follows for different use-cases;
+
+```jsx
+// Display toggle in the UI, and toggled ON when the page loads
+<StructuredNavigation structurePlayback={{ toggleOn: true, label: 'Play structure only' }} />
+
+// Display toggle in the UI, toggled ON/OFF based on the Manifest's behavior ("auto-advance" -> ON)
+<StructuredNavigation structurePlayback={{ label: 'Play structure only' }} />
+
+// In the background, thus no toggle in the UI and always toggled ON
+<StructuredNavigation structurePlayback />
+```
+
+The toggle is not displayed with the feature enabled when,
+- a playlist Manifest is loaded
+- `structures` has no timespans to play, e.g. component displays the default [table of contents](#table-of-contents)
+
+When structure-only playback is enabled and toggled ON and the first timespan in the Canvas starts with a non-zero time, Ramp displays a notice with two buttons:
+- **Got it**: which dismisses the notice. Playback starts at the first timespan when the user plays the media.
+- **Turn off**: toggles structure-only playback OFF. Playback starts at `0` as usual.
+
+<img width="913" height="504" alt="Screenshot 2026-12-14 at 11 21 52 AM" src="https://github.com/user-attachments/assets/7391fb20-5c77-4b75-80d6-14de7dc98cf7" />
+
+When the `structurePlayback` Boolean shorthand is used to enable the feature in the background (no toggle UI), the notice is displayed without the buttons. It lets the user know why playback doesn't start at the beginning of the media.
+
+<img width="929" height="414" alt="Screenshot 2026-12-14 at 11 22 46 AM" src="https://github.com/user-attachments/assets/802091b0-cec0-4aa6-aa81-196d83821445" />
+
+The notice is announced to screen readers, and is dismissed once playback starts.
+
+When this feature is enabled, some user actions taken prior to starting playback can change the behavior as follows,
+
+| User action | Where playback starts |
+| --- | --- |
+| Plays the media (no changes) | At the start of the first timespan in the current Canvas |
+| Clicks a structure item before playing | At the clicked item. The notice is dismissed and Ramp doesn't jump to the first timespan. |
+| Has a saved playback position and picks **resume** in the [resume playback](https://github.com/samvera-labs/ramp/wiki/MediaPlayer-Component#resume-playback) prompt | At the saved position. The notice is not displayed. If the saved position is in a gap between timespans, the player plays until it reaches the next timespan, and structure-only playback continues from there. |
+| Seeks using the player's progress bar | At the selected time. The user's choice takes priority over structure-only playback. |
+
+Related issue [#1010](https://github.com/samvera-labs/ramp/issues/1010).
+This will be available in Ramp from **`next release of @samvera/ramp`** 🚀.
 
