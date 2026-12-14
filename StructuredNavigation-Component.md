@@ -71,7 +71,7 @@ This will be available in Ramp from **`next release of @samvera/ramp`** 🚀.
 
 ---
 
-### Ranges spanning multiple Canvases
+### Multi-Canvas Ranges
 
 A given Range in `structures` can point to parts of more than one Canvas according to the definition of Range. A common example of this, is a recording that starts on side A of a tape and ends on side B, where each side is on a separate Canvas. This would be presented in IIIF as follows:
 
@@ -117,7 +117,7 @@ This feature can be enabled via `structurePlayback` prop in the component, which
 When structure-only playback is toggled ON, the player:
 - plays the timespans in the order they are listed in `structures`, not in time order. Reason: the Ranges in `structures` are listed in the playback order intended by the author of the Manifest.
 - skips the gaps between timespans in the same Canvas.
-- loads the referenced Canvas when the next timespan is in a different Canvas (e.g. the [Ranges spanning multiple Canvases](#ranges-spanning-multiple-canvases) above), and starts playback at that timespan's start time.
+- loads the referenced Canvas when the next timespan is in a different Canvas (e.g. the [Multi-Canvas Ranges](#multi-canvas-ranges) above), and starts playback at that timespan's start time.
 - pauses after the last timespan in `structures` is finished playing.
 
 When structure-only playback is toggled OFF, the player follows the default order of Canvases in the Manifest `items` and plays each Canvas from start to end.
