@@ -49,7 +49,7 @@ On page load, the first `sequence` Range is selected by default, and the order l
 
 Try this with the [cross-Canvas Range sample Manifest](https://ramp.avalonmediasystem.org/?iiif-content=https://ramp.avalonmediasystem.org/manifests/prod/cross-canvas-range.json) in the demo site.
 
-<img width="1068" height="606" alt="Screenshot 2026-12-14 at 4 15 56 PM" src="https://github.com/user-attachments/assets/38ddc5d5-6eac-45a2-bc0b-53597863cd78" />
+<img width="1068" height="606" alt="Screenshot 2026-12-14 at 4 19 12 PM" src="https://github.com/user-attachments/assets/f9fba902-5199-4220-a736-fdd7785341c6" />
 
 When the user selects a different order,
 - the player loads the first Canvas in the new order.
